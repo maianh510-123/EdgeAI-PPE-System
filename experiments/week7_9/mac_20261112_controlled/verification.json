@@ -1,0 +1,10 @@
+{
+  "completed_workers": 9,
+  "timed_calls": 1269,
+  "calls_per_case": 423,
+  "model_and_input_provenance": "verified",
+  "script_hash": "matches protocol",
+  "baseline_candidate_predictions": "identical JSONL for all 3 blocks (423 predictions)",
+  "quality": "pending labels and per-class limits",
+  "latex": "source inspected, not compiled"
+}

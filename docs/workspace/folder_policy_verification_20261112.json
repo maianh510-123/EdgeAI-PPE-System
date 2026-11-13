@@ -1,0 +1,308 @@
+{
+  "ignore_cases_passed": 74,
+  "keep_cases": 37,
+  "ignore_cases": 37,
+  "markdown_links_checked": 58,
+  "broken_links": [],
+  "isolated_git_metadata_only": true,
+  "existing_package_contents_changed": false,
+  "git_index_modified": false,
+  "cases": [
+    {
+      "path": "src/inference/inference_wrapper.py",
+      "ignored": false
+    },
+    {
+      "path": "scripts/week7_9/evaluate.py",
+      "ignored": false
+    },
+    {
+      "path": "tests/test_smoke.py",
+      "ignored": false
+    },
+    {
+      "path": "configs/default.yaml",
+      "ignored": false
+    },
+    {
+      "path": "README.md",
+      "ignored": false
+    },
+    {
+      "path": "AGENTS.md",
+      "ignored": false
+    },
+    {
+      "path": ".env.example",
+      "ignored": false
+    },
+    {
+      "path": "docs/WORKSPACE_LAYOUT.md",
+      "ignored": false
+    },
+    {
+      "path": "docs/logs/2026-11-12.log",
+      "ignored": false
+    },
+    {
+      "path": "docs/benchmarks/report.tex",
+      "ignored": false
+    },
+    {
+      "path": "docs/reports/final.pdf",
+      "ignored": false
+    },
+    {
+      "path": "docs/agents/README.md",
+      "ignored": false
+    },
+    {
+      "path": "docs/agents/messages/.gitkeep",
+      "ignored": false
+    },
+    {
+      "path": "docs/agents/status/.gitkeep",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/incoming/README.md",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/README.md",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/2026-11-12_demo_v1/README.md",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/2026-11-12_demo_v1/sample.jsonl",
+      "ignored": false
+    },
+    {
+      "path": "datasets/README.md",
+      "ignored": false
+    },
+    {
+      "path": "datasets/construction-ppe/data.yaml",
+      "ignored": false
+    },
+    {
+      "path": "datasets/new/data.yml",
+      "ignored": false
+    },
+    {
+      "path": "datasets/new/README.md",
+      "ignored": false
+    },
+    {
+      "path": "datasets/new/LICENSE",
+      "ignored": false
+    },
+    {
+      "path": "datasets/new/input_manifest.json",
+      "ignored": false
+    },
+    {
+      "path": "models/README.md",
+      "ignored": false
+    },
+    {
+      "path": "models/active_model_set.json",
+      "ignored": false
+    },
+    {
+      "path": "models/yolo11n/yolo11n_best.export_info.json",
+      "ignored": false
+    },
+    {
+      "path": "experiments/week7_9/run/summary.json",
+      "ignored": false
+    },
+    {
+      "path": "experiments/week7_9/run/timing.csv",
+      "ignored": false
+    },
+    {
+      "path": "experiments/week7_9/run/protocol.json",
+      "ignored": false
+    },
+    {
+      "path": "archive/README.md",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/yolo11n_best.onnx",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo11n_best.onnx",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo11n_best.pt",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/yolo26n_best.onnx",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo26n_best.onnx",
+      "ignored": false
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo26n_best.pt",
+      "ignored": false
+    },
+    {
+      "path": ".venv/lib/example.py",
+      "ignored": true
+    },
+    {
+      "path": "src/__pycache__/x.pyc",
+      "ignored": true
+    },
+    {
+      "path": ".pytest_cache/result",
+      "ignored": true
+    },
+    {
+      "path": ".env",
+      "ignored": true
+    },
+    {
+      "path": ".env.local",
+      "ignored": true
+    },
+    {
+      "path": ".DS_Store",
+      "ignored": true
+    },
+    {
+      "path": ".migration-backups/example/file",
+      "ignored": true
+    },
+    {
+      "path": "archive/legacy/code/anything.py",
+      "ignored": true
+    },
+    {
+      "path": "archive/old/results.json",
+      "ignored": true
+    },
+    {
+      "path": "handoff.zip",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/incoming/quoc_hao/hao_week7_9_20261112/README.md",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/incoming/quoc_hao/package/source.py",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/incoming/quoc_hao/package/image.jpg",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/incoming/quoc_hao/package/labels.txt",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/incoming/repository_snapshot",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/new/model.onnx",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/new/model.pt",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/outgoing/quoc_hao/new/best.onnx",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/new_unapproved.pt",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/handoff_to_maianh/new_unapproved.onnx",
+      "ignored": true
+    },
+    {
+      "path": "team_exchange/outgoing/mai_anh/package.zip",
+      "ignored": true
+    },
+    {
+      "path": "datasets/construction-ppe/images/test/image1.jpeg",
+      "ignored": true
+    },
+    {
+      "path": "datasets/construction-ppe/labels/test/image1.txt",
+      "ignored": true
+    },
+    {
+      "path": "datasets/test_videos/video.mp4",
+      "ignored": true
+    },
+    {
+      "path": "datasets/new/labels.cache",
+      "ignored": true
+    },
+    {
+      "path": "models/yolo11n/yolo11n_best.pt",
+      "ignored": true
+    },
+    {
+      "path": "models/yolo26n/yolo26n_best.onnx",
+      "ignored": true
+    },
+    {
+      "path": "models/new/model.engine",
+      "ignored": true
+    },
+    {
+      "path": "ppe-research/datasets/anything",
+      "ignored": true
+    },
+    {
+      "path": "data/images/input.jpg",
+      "ignored": true
+    },
+    {
+      "path": "experiments/training/detect/weights/best.pt",
+      "ignored": true
+    },
+    {
+      "path": "experiments/week7_9/run/predictions.jsonl",
+      "ignored": true
+    },
+    {
+      "path": "experiments/week6/video_results/run/frames.jsonl",
+      "ignored": true
+    },
+    {
+      "path": "experiments/week6/run/plot.png",
+      "ignored": true
+    },
+    {
+      "path": "experiments/week7_9/run/stdout.log",
+      "ignored": true
+    },
+    {
+      "path": "docs/agents/messages/message.md",
+      "ignored": true
+    },
+    {
+      "path": "docs/agents/status/agent.json",
+      "ignored": true
+    }
+  ]
+}

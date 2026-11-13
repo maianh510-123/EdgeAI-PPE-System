@@ -7,6 +7,7 @@ Reports end-to-end predict() time per sampled frame (including Ultralytics
 pre/postprocessing), excluding video decode, model loading and disk writes.
 """
 import argparse
+import hashlib
 import json
 import sys
 import time
@@ -18,13 +19,9 @@ import cv2
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 from inference.inference_wrapper import UnifiedInferenceWrapper
+from model_paths import MODEL_SETS, model_paths, output_root
 
-MODEL_PATHS = {
-    "yolo11n_pt": ROOT / "models/yolo11n/yolo11n_best.pt",
-    "yolo11n_onnx": ROOT / "models/yolo11n/yolo11n_best.onnx",
-    "yolo26n_pt": ROOT / "models/yolo26n/yolo26n_best.pt",
-    "yolo26n_onnx": ROOT / "models/yolo26n/yolo26n_best.onnx",
-}
+MODEL_KEYS = [f"{name}_{backend}" for name in model_paths() for backend in ("pt", "onnx")]
 EXTENSIONS = {".mp4", ".mov", ".avi", ".mkv", ".m4v"}
 
 
@@ -86,11 +83,18 @@ def process_video(wrapper, path, output_dir, max_frames, stride):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--video-dir", default="datasets/test_videos")
-    parser.add_argument("--out", default="experiments/week6/video_results")
+    parser.add_argument("--out", default=None)
+    parser.add_argument("--model-set", choices=MODEL_SETS, default="week6-5class")
+    parser.add_argument("--conf", type=float, default=0.25)
     parser.add_argument("--max-frames", type=int, default=150, help="Maximum sampled frames per video")
     parser.add_argument("--stride", type=int, default=1, help="Sample every Nth source frame")
-    parser.add_argument("--models", nargs="+", choices=list(MODEL_PATHS), default=list(MODEL_PATHS))
+    parser.add_argument("--models", nargs="+", choices=MODEL_KEYS, default=MODEL_KEYS)
     args = parser.parse_args()
+    selected_paths = {
+        f"{name}_{backend}": path
+        for name, paths in model_paths(args.model_set).items()
+        for backend, path in zip(("pt", "onnx"), paths)
+    }
     if args.max_frames < 1 or args.stride < 1:
         parser.error("--max-frames and --stride must be >= 1")
     video_dir = Path(args.video_dir).resolve()
@@ -99,14 +103,16 @@ def main():
     videos = sorted(p for p in video_dir.iterdir() if p.is_file() and p.suffix.lower() in EXTENSIONS)
     if not videos:
         parser.error(f"No supported video files in {video_dir}")
-    missing = [str(MODEL_PATHS[key]) for key in args.models if not MODEL_PATHS[key].is_file()]
+    missing = [str(selected_paths[key]) for key in args.models if not selected_paths[key].is_file()]
     if missing:
-        parser.error("Missing model files: " + ", ".join(missing))
-    out_dir = Path(args.out).resolve()
+        parser.error("Missing model files: " + ", ".join(missing) + ". Run scripts/week6/export_models.py first.")
+    out_dir = Path(args.out).resolve() if args.out else output_root(args.model_set) / "video_results"
     results = []
+    class_names = {}
     for model_key in args.models:
         print(f"\nLoading {model_key}...", flush=True)
-        wrapper = UnifiedInferenceWrapper(MODEL_PATHS[model_key], device="cpu", imgsz=640, conf=0.25, iou=0.7)
+        wrapper = UnifiedInferenceWrapper(selected_paths[model_key], device="cpu", imgsz=640, conf=args.conf, iou=0.7)
+        class_names[model_key] = wrapper.model.names
         for video in videos:
             print(f"  Processing {video.name}...", flush=True)
             try:
@@ -119,7 +125,12 @@ def main():
                 print(f"    ERROR: {error}", flush=True)
             results.append(item)
     out_dir.mkdir(parents=True, exist_ok=True)
-    summary = {"created_utc": datetime.now(timezone.utc).isoformat(), "results": results}
+    summary = {"created_utc": datetime.now(timezone.utc).isoformat(),
+               "model_set": args.model_set, "confidence_threshold": args.conf,
+               "checkpoints": {key: str(selected_paths[key]) for key in args.models},
+               "checkpoint_sha256": {key: hashlib.sha256(selected_paths[key].read_bytes()).hexdigest() for key in args.models},
+               "class_names": class_names,
+               "results": results}
     destination = out_dir / "video_summary.json"
     destination.write_text(json.dumps(summary, indent=2), encoding="utf-8")
     print(f"\nSaved summary: {destination}")

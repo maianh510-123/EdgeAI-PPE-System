@@ -1,0 +1,10 @@
+{
+  "pytorch_count": 3,
+  "onnx_count": 3,
+  "matches_iou_ge_0_99": 3,
+  "unmatched_pytorch": 0,
+  "unmatched_onnx": 0,
+  "mean_matched_iou": 0.9999994151345636,
+  "max_confidence_difference": 6.556510925292969e-07,
+  "match_note": "Greedy matching on one image; not full validation or mAP equivalence"
+}

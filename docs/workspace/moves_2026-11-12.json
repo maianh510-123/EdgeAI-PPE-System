@@ -1,0 +1,82 @@
+[
+  {
+    "old": "AGENTS.md",
+    "new": "docs/PROJECT_INSTRUCTIONS.md",
+    "compatibility_symlink": false
+  },
+  {
+    "old": "logs",
+    "new": "docs/logs",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "reports",
+    "new": "docs/reports",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "references",
+    "new": "docs/references",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "scripts/week7_9/README.md",
+    "new": "docs/benchmarks/README.md",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "scripts/week6/RERUN.md",
+    "new": "docs/benchmarks/WEEK6_RERUN.md",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "experiments/week7_9/mac_20261112_controlled/RESULTS.md",
+    "new": "docs/benchmarks/mac_20261112_controlled/RESULTS.md",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "experiments/week7_9/mac_20261112_controlled/EVIDENCE.md",
+    "new": "docs/benchmarks/mac_20261112_controlled/EVIDENCE.md",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "experiments/week7_9/mac_20261112_controlled/writeup.tex",
+    "new": "docs/benchmarks/mac_20261112_controlled/writeup.tex",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "experiments/week5/week5_comparison_generated.tex",
+    "new": "docs/benchmarks/week5_comparison_generated.tex",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "directory_structure.txt",
+    "new": "docs/workspace/directory_structure.txt",
+    "compatibility_symlink": false
+  },
+  {
+    "old": "new_structure.txt",
+    "new": "docs/workspace/new_structure.txt",
+    "compatibility_symlink": false
+  },
+  {
+    "old": "handoff_to_maianh",
+    "new": "team_exchange/outgoing/mai_anh/handoff_to_maianh",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "handoff_to_maianh 2.zip",
+    "new": "team_exchange/outgoing/mai_anh/handoff_to_maianh 2.zip",
+    "compatibility_symlink": false
+  },
+  {
+    "old": "experiments/week6/week6_5class_full_20261105",
+    "new": "team_exchange/incoming/quoc_hao/week6_5class_full_20261105",
+    "compatibility_symlink": true
+  },
+  {
+    "old": "experiments/week6/week6_5class_full_20261105_sync_manifest.json",
+    "new": "team_exchange/incoming/quoc_hao/week6_5class_full_20261105_sync_manifest.json",
+    "compatibility_symlink": true
+  }
+]

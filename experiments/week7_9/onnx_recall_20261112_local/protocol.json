@@ -1,0 +1,37 @@
+{
+  "command": [
+    "scripts/week7_9/evaluate.py",
+    "--out",
+    "experiments/week7_9/onnx_recall_20261112_local"
+  ],
+  "script_sha256": "7dd245d2a7c24f5c8a9a93b4696f6570f5a4339305612950d703aee6b35a21a3",
+  "manifest_sha256": "279f607da5beca8368c1c836c43da09e9be06b5be0f24ad1150ff80cb5c52009",
+  "frozen_copy_sha256": "9e6f4cfc7012b1ef046873c95b1621c88c507cbff03ddb999122acb22f49368e",
+  "model": "models/yolo11n/yolo11n_best.onnx",
+  "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+  "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+  "package": "team_exchange/incoming/quoc_hao/hao_week7_9_20261112/handoff",
+  "cases": {
+    "baseline_auto": 0,
+    "candidate_threads4": 4
+  },
+  "confidence": 0.17617617617617617,
+  "nms_iou": 0.7,
+  "matching_iou": 0.5,
+  "matching": "same-class descending IoU greedy one-to-one; index ties descending",
+  "preprocessing": "square 640 letterbox, rounded padding, RGB FP32 NCHW /255; same tensor/NMS as speed harness",
+  "box_mapping": "subtract integer left/top letterbox border, divide by isotropic gain, clip to original image",
+  "runtime": "CPUExecutionProvider FP32, batch1, sequential, all graph optimizations, inter-op1, OpenCV1",
+  "label_counts": {
+    "helmet": 222,
+    "no_helmet": 49,
+    "person": 271,
+    "vest": 230,
+    "no_vest": 58
+  },
+  "hash_validation": "all 208 source images and labels checked before inference; byte-identical temporary copies rechecked in each worker",
+  "temporary_input_cache": "/private/tmp/ppe_onnx_recall_5jjlk1ot",
+  "cache_note": "verified original encoded bytes staged outside cloud-backed workspace; no image or label transformation",
+  "quality_acceptance": "pending team agreement; received criteria are PROPOSED",
+  "speed_measurement": false
+}

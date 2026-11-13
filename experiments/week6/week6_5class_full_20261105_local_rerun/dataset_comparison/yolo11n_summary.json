@@ -1,0 +1,33 @@
+{
+  "model": "yolo11n",
+  "model_set": "week6-5class",
+  "class_names": {
+    "0": "helmet",
+    "1": "no_helmet",
+    "2": "person",
+    "3": "vest",
+    "4": "no_vest"
+  },
+  "images_processed": 141,
+  "pytorch_detections": 736,
+  "onnx_detections": 736,
+  "matched_detections": 736,
+  "unmatched_pytorch": 0,
+  "unmatched_onnx": 0,
+  "images_with_unmatched_detections": 0,
+  "mean_matched_iou": 0.9999994609095397,
+  "min_matched_iou": 0.9999956145771594,
+  "max_confidence_difference": 3.606081008911133e-06,
+  "config": {
+    "image_size": 640,
+    "confidence_threshold": 0.25,
+    "nms_iou_threshold": 0.7,
+    "matching_iou_threshold": 0.99,
+    "device": "cpu"
+  },
+  "pt_checkpoint": "/Users/khuenguyen/Documents/bk/bk_2026-2027/261/ce_project/models/yolo11n/yolo11n_best.pt",
+  "onnx_checkpoint": "/Users/khuenguyen/Documents/bk/bk_2026-2027/261/ce_project/models/yolo11n/yolo11n_best.onnx",
+  "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+  "onnx_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+  "note": "Same-class, one-to-one greedy box matching on test images. Evaluates output consistency only; not ground-truth accuracy, mAP equivalence, or runtime speed."
+}

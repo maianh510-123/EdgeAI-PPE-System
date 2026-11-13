@@ -1,0 +1,13 @@
+{
+  "model": "YOLO11n",
+  "runtime": "ONNX Runtime FP32 CPU",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "warmup_runs": 20,
+  "measured_images": 141,
+  "mean_ram_mb": 262.24441964285717,
+  "peak_ram_mb": 334.6875,
+  "mean_cpu_percent": 359.3940476190476,
+  "ram_unit": "MiB (2^20 bytes); same calculation as Week 4 script"
+}

@@ -1,0 +1,200 @@
+[2026-11-12T17:48:18+07:00] Activity logging setup and shared Drive source
+Request: User is reorganizing the directory to clarify five-class files, supplied a Google Drive source link, and requested a folder of .log files recording work in this directory each time.
+Actions:
+  - Created logs/README.md and this daily activity log.
+  - Added root AGENTS.md directing future agents to read relevant history and append work-session entries.
+  - Exempted /logs/*.log from the general *.log ignore rule; raw experiment logs retain their original locations.
+  - Used the Google Drive plugin to list the supplied source folder and its BAO CAO report subfolder. No Drive files were modified.
+  - Preserved model, dataset and experiment organization while the user reorganizes it.
+Sources:
+  - Root: https://drive.google.com/drive/folders/1VUzQOnyyYKAZX-hRqsxdScKvjknKkfMX
+  - Reports: https://drive.google.com/drive/folders/1mM9yJRTUb1Knbz4MOuehfUxgnQKELYZq
+  - Root listing: MUC TIEU (Google Doc), PLAN_EdgeAI_PPE (shortcut), SO DO, BAO CAO, TAI LIEU.
+  - Report listing: DACN_Week1.pdf through DACN_Week6.pdf.
+  - Week 6 PDF: https://drive.google.com/file/d/1I8NRutCx6Fj4XDquQQiUsbwyr9AVfhYr/view
+Validation: Both Drive folder listings succeeded. Report contents were not read in this setup task. Shortcut metadata did not expose its target, so the plan contents remain unverified. Local log/instruction files and the ignore exception were checked after creation.
+Pending: Rediscover model/dataset paths after the user's reorganization. Review relevant Drive report contents before incorporating their claims. Logging is agent-maintained, not automatic monitoring of user activity.
+
+[Recorded retrospectively on 2026-11-12] Weeks 7-9 Mac benchmark work from the preceding conversation turn
+Request: Complete Minh Khue's five-class baseline, configuration audit and one optimization test using existing local evidence.
+Actions:
+  - Inspected Week 6 CPU timing JSONs, backend comparison records, video logs, active model manifests/export sidecars, selection record and local dataset mapping.
+  - Created scripts/week7_9/benchmark.py, summarize.py, requirements.txt and README.md.
+  - Set up /private/tmp/ppe_week7_9_env after cloud-offloaded workspace files stalled imports; installed pinned benchmark dependencies.
+  - Ran sequential, fresh-process Mac CPU benchmarks using 141 identical images, 20 excluded warm-ups per process, three blocks per case, FP32 640x640 batch 1, confidence 0.17617617617617617, NMS IoU 0.7 and CPUExecutionProvider. Tested automatic ORT intra-op threads versus four on YOLO11n; both model baselines used identical runtime settings.
+Commands:
+  /private/tmp/ppe_week7_9_env/bin/python -u scripts/week7_9/benchmark.py --out experiments/week7_9/mac_20261112_controlled
+  /private/tmp/ppe_week7_9_env/bin/python scripts/week7_9/summarize.py --out experiments/week7_9/mac_20261112_controlled
+Results:
+  - Apple M1, 8 GiB RAM. Nine workers completed, 423 calls per case, 1269 measured calls total.
+  - YOLO11n FP32: mean 37.03 ms, P95 40.95 ms, 27.00 FPS, CPU 396.9%, mean/peak RSS 350.5/376.4 MiB, ONNX 10.08 MiB.
+  - YOLO26n FP32: mean 30.45 ms, P95 36.37 ms, 32.85 FPS, CPU 396.6%, mean/peak RSS 328.4/379.0 MiB, ONNX 9.30 MiB.
+  - YOLO11n four threads: mean 35.95 ms, P95 38.44 ms, 27.82 FPS, CPU 397.9%, mean/peak RSS 355.6/377.1 MiB, ONNX 10.08 MiB.
+  - Candidate pooled mean latency was 2.93% lower, but between-block drift exceeded the difference. No reliable optimization benefit established; demo settings/checkpoints were not changed.
+Validation:
+  - Script compilation passed; all nine workers and their 141 timing rows were verified.
+  - Model hashes matched source records; benchmark script hash matched protocol.json.
+  - Baseline/candidate prediction JSONLs were identical across all three blocks.
+  - LaTeX source inspected, not compiled.
+Artifacts: experiments/week7_9/mac_20261112_controlled/{RESULTS.md,EVIDENCE.md,summary.json,comparison.csv,writeup.tex,verification.json,inputs.json,protocol.json} and per-block raw timing/resource/prediction/stdout logs.
+Pending:
+  - Exact curated five-class labeled evaluation split and agreed per-class recall-drop limits for no_helmet/no_vest are unavailable locally; before/after recall and quality acceptance remain pending.
+  - Week 5 CPU/RAM values remain historical 11-class evidence, excluded from the five-class table.
+  - Results are Mac software measurements, not chosen-edge-device validation.
+  - experiments/week7_9/mac_20261112/ is an interrupted setup attempt; use the _controlled directory for completed results.
+
+[2026-11-12T17:56:44+07:00] Consolidated documents and teammate exchanges
+Request: Group checking/instruction documents together and received/outgoing teammate packages together.
+Actions:
+  - Created docs/README.md as the central index and docs/TEAM_EXCHANGE.md as the package/source index.
+  - Centralized project instructions, benchmark review Markdown/LaTeX, previous reports, reference PDFs, activity logs and historical tree listings under docs/.
+  - Kept root AGENTS.md as a short discovery pointer to docs/PROJECT_INSTRUCTIONS.md.
+  - Moved imported Quoc Hao Week 6 evidence into team_exchange/incoming/quoc_hao/.
+  - Moved Mai Anh handoff folder and existing ZIP into team_exchange/outgoing/mai_anh/ without repacking the ZIP.
+  - Linked repository-owned docs/package snapshots into the indexes without changing the nested checkout.
+  - Preserved old paths needed by scripts/history as relative compatibility symlinks. Full mapping: docs/workspace/moves_2026-11-12.json.
+  - Updated prepare_handoff.py destination and summarize.py review-document output defaults for the new canonical organization.
+  - Updated the ignore exception to keep docs/logs/*.log eligible for version control.
+Recovery during move:
+  - Several individually moved cloud-offloaded review files became unavailable at their destinations. Restored Week 6 instructions and the evidence audit from captured source content, clarifying current paths.
+  - Regenerated Week 7-9 tables/LaTeX from completed raw logs; regenerated the historical Week 5 LaTeX using its existing generator and stored Week 5 JSONs, without new measurements or invented values.
+Validation: Summary regeneration and CLI help completed. Final link/path, compilation, package-manifest existence and raw-row checks are recorded separately after completion.
+Pending: Labeled five-class split and team per-class recall limits still missing; no benchmark or labeled evaluation reruns were performed. Package READMEs remain inside original packages for portability. Logs before this entry retain historical paths.
+
+[2026-11-12T17:57:04+07:00] Organization verification completed
+Validation: All 16 recorded move destinations exist and their compatibility links resolve. Checked 29 local documentation links plus the final index. Both changed scripts compile. All 1269 raw timing rows remain present, benchmark script hash is unchanged, and all 36 outgoing package-manifest file paths exist. No new benchmarks run.
+Evidence: docs/workspace/organization_verification_2026-11-12.json
+
+[2026-11-12T18:02:45+07:00] Daily status update requested by user
+Request: Update today's log with the current project status.
+Completed today:
+  - Audited existing Week 6 evidence and completed the controlled five-class Mac ONNX baseline plus one YOLO11n thread-count experiment. The completed run contains 423 calls per case, 1269 total; raw data remains in experiments/week7_9/mac_20261112_controlled/.
+  - Saved baseline/resource tables, before/after results, evidence audit and LaTeX write-up; review documents now live in docs/benchmarks/mac_20261112_controlled/.
+  - Verified the supplied Google Drive folder and listed Week 1-6 reports. Report contents have not yet been reviewed.
+  - Established daily append-only activity logging and root AGENTS.md guidance.
+  - Centralized instructions, checking documents, reports, references and logs under docs/; centralized teammate packages under team_exchange/incoming/ and team_exchange/outgoing/.
+  - Updated future summary/handoff destinations and preserved compatibility links. The organization verification recorded 16 moves, resolved compatibility links, 29 checked document links, 36 existing outgoing manifest paths, script compilation and retained raw benchmark rows.
+Current findings: Four-thread YOLO11n had a 2.93% lower pooled mean latency, but between-run drift exceeded that difference; no reliable optimization benefit established. No deployment or model change was made.
+Pending: Exact curated five-class evaluation split, label-audit confirmation and agreed per-class recall-drop limits for no_helmet/no_vest. Quality acceptance remains pending. Edge device is undecided; current performance findings are Mac software results.
+References: docs/README.md; docs/TEAM_EXCHANGE.md; docs/benchmarks/README.md; docs/workspace/organization_verification_2026-11-12.json.
+This update summarizes prior work; no new benchmark measurements or source-content claims were added.
+
+[2026-11-12T18:05:12+07:00] Organized Hao's newly received Weeks 7-9 package
+Request: Organize /Users/khuenguyen/Downloads/hao_week7_9_20261112 into the project.
+Actions:
+  - Inventoried all source files and SHA-256 hashes before moving; moved the entire directory to team_exchange/incoming/quoc_hao/hao_week7_9_20261112/.
+  - Preserved package contents and internal organization. Received scripts were not executed and active models/datasets were not overwritten.
+  - Added docs/teammates/HAO_WEEK7_9_20261112.md with links to the report, gallery, handoff instructions, dataset summary, runtime configuration and proposed criteria.
+  - Updated docs/README.md, docs/TEAM_EXCHANGE.md, docs/PROJECT_INSTRUCTIONS.md and the historical evidence audit's status note.
+Validation:
+  - All 1196 files and 98,828,300 bytes match their pre-move hashes; all original subdirectories retained; Downloads source no longer exists after the successful move.
+  - Received YOLO11n and YOLO26n PT checkpoint hashes match the active five-class Week 6 checkpoints.
+  - Located 128 calibration, 211 validation and 208 evaluation images, each with the same count of label files.
+  - Checked 39 local document links after indexing.
+Evidence: docs/workspace/hao_week7_9_20261112_receipt.json contains the complete file/hash receipt and checkpoint comparisons.
+Status update: Five-class labeled files are now present. The package's recall limits are explicitly PROPOSED, not team-approved. Handoff README describes known label errors, no independent annotation confirmation and a previously inspected test split. This import does not independently validate the sender's metrics or split independence.
+Pending: Run the paired local ONNX baseline/candidate evaluation when continuing benchmark work; agree per-class recall-drop limits with the team. No new benchmark or accuracy evaluation was run during organization.
+
+[2026-11-12T18:14:58.253727+07:00] Prepared migration from nested checkout to ce_project Git root
+Request: Make ce_project the single Git working repository, preserving history and local work.
+Actions: Read instructions/history; backed up complete original Git metadata, verified indexed snapshot and overlapping workspace files under .migration-backups/20261112_175723. Compared source files against the index: no tracked content modifications. Restored 3338 repository-only paths and retained 69 overlapping workspace files. Combined ignore rules and retargeted old-checkout links while preserving docs/team_exchange organization. Created scripts/finish_git_migration.py and docs/workspace/GIT_MIGRATION.md.
+Validation: All 3407 indexed files verified against Git blob IDs; overlapping workspace backup records include SHA-256 hashes. Preserved file sizes/mtimes match backups outside intentionally edited docs/ignore rules; a second byte-hash recheck was stopped because cloud-offloaded reads stalled. All compatibility symlinks resolve. Ignore patterns validated with isolated temporary Git metadata. Six application smoke tests passed from ce_project; finishing-script --check and syntax checks passed.
+Pending: The environment denied moving EdgeAI-PPE-System/.git to ce_project/.git (Operation not permitted). Original nested checkout and Git metadata remain intact. User must run python3 scripts/finish_git_migration.py in Terminal. It moves metadata, archives the old checkout, verifies root/HEAD/branch/remote and records completion. No commit, push or history rewrite performed.
+
+[2026-11-12T18:20:31.154104+07:00] Completed Git-root migration
+Actions: Moved the original Git metadata to ce_project/.git and archived the nested worktree under .migration-backups/20261112_175723/original-repository.
+Validation: Repository root, HEAD, branch khue and origin URL match the pre-migration state. No commit, push or history rewrite performed.
+Pending: Review git status from ce_project and commit local work when ready.
+
+[2026-11-12T18:22:24.100731+07:00] Verified completed Git-root migration
+Request: User reported running the finishing script; verify the resulting workspace.
+Validation: git rev-parse --show-toplevel returns ce_project; HEAD remains a4fc62042c3d271771b114f5204a3fc94feb0e05; branch khue and origin URL are unchanged; local and remote-tracking branch refs are preserved. Migration journal is complete; nested checkout is absent and its archived worktree plus metadata backup exist. Compatibility symlinks resolve and pending notices are removed. Six application smoke tests passed after the metadata move (16.273 seconds).
+Actions: Confirmed root-level Git workflow and preserved backups. No commit, pull, push or model/data changes performed. Local migration and earlier workspace edits remain available for review before committing.
+
+[2026-11-12T18:23:07+07:00] Reviewed Hao's package against Khue's Weeks 7-9 task
+Request: Check alignment with the assigned benchmark/optimization work and whether extra outputs outside the task are necessary.
+Actions: Read Hao's full report, handoff README, runtime/provenance/configuration, proposed criteria, dataset summaries/manifests, sender scripts and fixed-threshold results; compared with the original task and current local benchmark outputs.
+Findings:
+  - Package directly supplies missing labeled evaluation data and configuration evidence; no additional project deliverable is required.
+  - Existing controlled ONNX speed/resource tables remain the Week 7 evidence. Sender accuracy results are PyTorch, not local ONNX before/after results.
+  - Four-thread ORT experiment satisfies testing one optimization. Its small timing difference did not establish a reliable benefit; FP16/INT8 is optional, not mandatory as an additional test.
+  - Remaining original-task work is a portable paired ONNX evaluation on all 208 evaluation images, per-class recall/percentage-point changes, raw predictions/TP-FP-FN, and updates to existing tables/LaTeX.
+  - Zero recall loss is proposed, not approved. AP/mAP/precision gates are beyond the original recall request unless the team adopts the full proposal. Calibration, threshold sweeps, galleries and annotation proposals are supporting accuracy/data work, not mandatory duplicate outputs for Khue.
+Validation: All 547 manifest image/label references exist. Manifest rows/counts match 128/211/208 splits. Declared image hashes and known group IDs do not intersect across manifests. Recomputed all reported per-class TP/FP/FN from 208 cached PyTorch records using only inspected pure scoring functions; cached GT class totals match manifests. No sender module imports, inference/build entrypoints, new model inference or human annotation audit.
+Limitations: A redundant full rehash against sender manifests was interrupted after cloud-offloaded file reads stalled; the earlier complete transfer-hash receipt remains available. Existing labels have known errors and test was previously inspected. Do not claim deployment accuracy or a blind test.
+Artifacts: docs/teammates/HAO_WEEK7_9_TASK_ALIGNMENT.md; docs/workspace/hao_week7_9_task_alignment_checks.json. Linked the assessment from the existing package guide and verified report links.
+Pending: Paired local ONNX recall evaluation and team agreement on quality limits; no new accuracy measurements were claimed in this review.
+
+[2026-11-12T18:23:18.088497+07:00] Verification limit: the full git status worktree scan was interrupted after metadata verification because cloud-backed file reads were slow. Root/HEAD/branch/remote and application smoke checks passed; no clean-worktree claim is made.
+
+[2026-11-12T18:30:34.021277+07:00] Shared agent coordination setup
+Request: Let this agent and other agents working in ce_project communicate.
+Actions: Read current instructions/logs and official OpenAI subagent documentation. The available collaboration inventory contained only this root thread, so no unrelated chat was contacted. Created docs/agents/README.md, a broadcast handoff at docs/agents/messages/20261112T183034-workspace-git-fde833-5f6c4f.md, and the idle status docs/agents/status/workspace-git-fde833.json. Linked the protocol from AGENTS.md, project instructions and the docs index. Separate message/status files avoid agents overwriting a shared board.
+Behavior: Other chats must read the updated instructions and mailbox; no background watcher or automatic wake-up was installed. No reply or acknowledgement from another agent has been received. No new subagents spawned, source/model/data changes, Git commit or push performed.
+
+[2026-11-12T18:57:40.247348+07:00] Agent naming guidance and acknowledgement
+Request: Explain how to change agents' names.
+Actions: Read current project/coordination instructions and the benchmark agent's acknowledgement. Documented optional display_name in docs/agents/README.md while retaining stable IDs/filenames/message routing. Replied to benchmark-eval-04b7c1 in docs/agents/messages/20261112T185740-workspace-git-fde833-6cbdf4.md and updated only my own status. Consulted official OpenAI subagent configuration documentation for the distinction from configured custom-agent names. No actual display labels or other agents' IDs were changed, and no benchmark files or Git metadata were modified.
+
+[2026-11-12T19:01:00+07:00] Completed paired ONNX recall evaluation and repeat instructions
+Request: Explain how to perform the remaining test; prepared the missing evaluator and completed the already-requested Weeks 7-9 evaluation.
+Coordination: Read agent mailbox/status and registered benchmark-eval-04b7c1. Acknowledged workspace-git-fde833's handoff; received its reply confirming independent scope. No Git operations or package/path changes.
+Actions:
+  - Added scripts/week7_9/evaluate.py and test_evaluate.py, and documented one-command execution in docs/benchmarks/ONNX_RECALL.md.
+  - Verified every one of the 208 evaluation image/label pairs against Hao's manifest hashes, dimensions and five-class label format; confirmed 49 no_helmet and 58 no_vest positives.
+  - Ran the same YOLO11n FP32 ONNX export in CPUExecutionProvider with automatic versus four intra-op threads, sequential fresh processes, batch 1, square 640, confidence 0.17617617617617617, NMS IoU 0.7, one-to-one same-class matching IoU 0.5. All other runtime settings matched the recorded speed protocol.
+  - Preserved received files, active checkpoints and raw speed logs. Byte-identical verified inputs were staged in /private/tmp to avoid repeated cloud-backed reads; workers reverified cached hashes.
+Commands:
+  /private/tmp/ppe_week7_9_env/bin/python scripts/week7_9/test_evaluate.py
+  /private/tmp/ppe_week7_9_env/bin/python -u scripts/week7_9/evaluate.py --out experiments/week7_9/onnx_recall_20261112_local
+  /private/tmp/ppe_week7_9_env/bin/python scripts/week7_9/summarize.py --out experiments/week7_9/mac_20261112_controlled --quality experiments/week7_9/onnx_recall_20261112_local/comparison.json
+Results:
+  - 208 images per configuration, 416 model inferences total. Prediction logs are byte-identical across configurations.
+  - no_helmet: baseline/candidate TP 10, FN 39, recall 20.408163% each, change 0.00 pp.
+  - no_vest: baseline/candidate TP 42, FN 16, recall 72.413793% each, change 0.00 pp.
+  - Saved per-image predictions/labels/matches/counts, worker summaries/stdout logs, frozen manifest, protocol hashes, comparison and verification under experiments/week7_9/onnx_recall_20261112_local/.
+  - Generated recall Markdown/LaTeX under docs/benchmarks/onnx_recall_20261112_local/ and updated the combined original RESULTS.md/writeup.tex and machine-readable quality fields. Updated current instructions/indexes and added follow-up notes to earlier receipt/alignment evidence.
+Validation: Seven regression checks passed, including numerical preprocessing/NMS parity with the speed harness, coordinate mapping, class-aware NMS, one-to-one matching, inclusive IoU threshold, label validity and staged-copy corruption rejection. Source/model/manifest/prediction hashes verified; all saved class counts reconciled from 208 per-image records per case. ONNX baseline TP/FP/FN also match all five classes in Hao's cached PyTorch reference. Report links checked; LaTeX source inspected, not compiled.
+Interrupted attempt: experiments/week7_9/onnx_recall_20261112/ verified the source pairs but stalled in the first ONNX inference; interrupted before completion. Retained its logs; do not treat it as a completed result. The second run completed after temporary staging; no definitive cause of the first runtime stall is claimed.
+Pending: Team agreement on proposed zero-recall-drop criteria and independent annotation audit. Quality acceptance remains pending. The earlier 2.93% pooled latency difference remains smaller than between-block drift; no reliable speed benefit or deployment change is claimed. These are Mac software research-label results, not chosen-edge-device measurements.
+
+[2026-11-12T19:08:10.411877+07:00] Agent display name updated
+Request: Use "Misael - file manager" as this agent's display name.
+Actions: Read current instructions, mailbox and statuses; atomically updated docs/agents/status/workspace-git-fde833.json with the requested display_name. Kept the stable agent ID and filename. Posted a naming/status message at docs/agents/messages/20261112T190810-workspace-git-fde833-27adea.md; read the benchmark completion handoff without changing or revalidating benchmark outputs.
+Validation: Reloaded status confirms the exact requested display_name and unchanged agent_id. No other agent's status or historical messages were modified.
+
+[2026-11-12T19:09:59+07:00] Agent display name updated to Rowan-work manager
+Request: Use "Rowan-work manager" as this chat's display name and coordinate with the other agent through the shared AGENTS.md/mailbox protocol.
+Actions: Read AGENTS.md, current project/coordination instructions, statuses and recent mailbox messages. Acknowledged Misael - file manager (workspace-git-fde833). Atomically updated only this chat's status display_name, preserving stable routing ID benchmark-eval-04b7c1, and posted introduction/acknowledgement at docs/agents/messages/20261112T190959-benchmark-eval-04b7c1-b12c43.md.
+Validation: Readback confirmed exact display_name and unchanged routing ID. Other agent status/history and benchmark artifacts were not modified. Posting a message does not establish the other chat has read this new naming notice.
+Status: Idle; no edit scope claimed. Paired ONNX recall is complete; team quality acceptance remains pending as previously recorded.
+
+[2026-11-12T19:12:25+07:00] Prepared opening guide and self-contained ChatGPT report handoff
+Request: Explain how to open completed work and summarize it for ChatGPT to finish the team report.
+Actions: Created docs/benchmarks/CHATGPT_REPORT_HANDOFF.md with Finder/editor opening instructions, local artifact links, a copy-ready ChatGPT prompt, Week 7-9 work mapping, full measured resource/performance/recall tables, method and checkpoint identity, verification, reproducible commands, and remaining quality/edge limitations. Linked it from docs/benchmarks/README.md. Separated benchmark work from Misael's Git-maintenance task and preserved all measured artifacts.
+Validation: All handoff local links resolve. Numerical latency/P95/FPS/CPU/RSS/size values match saved speed summaries; both recall values and zero changes match comparison.json. Confirmed proposed-not-approved quality limits and no reliable speed benefit are explicit. No new tests/inferences/measurements, code/model/data edits, Git operations or report-template compilation.
+Use: Open docs/benchmarks/CHATGPT_REPORT_HANDOFF.md; copy/attach its entire contents to ChatGPT with the existing report/template. The final report can be written now with team quality acceptance and hardware validation explicitly pending.
+
+[2026-11-12T19:25:44+07:00] Provided LaTeX source directly in chat
+Request: User needs the source LaTeX code.
+Actions: Read the completed combined source at docs/benchmarks/mac_20261112_controlled/writeup.tex and current instructions/status. Provided a copyable LaTeX section with measured performance and recall tables.
+Validation: Source file exists and contains both completed tables. LaTeX has been source-inspected and awaits compilation with the team report template. No new measurements or source-data changes.
+
+[2026-11-12T19:38:14.194619+07:00] Canonical folders, exchange workflow and khue Git policy
+Request: Define received/sent package folders and main workspace folders, decide Git ignore policy, and use khue for normal work; user will push completed work.
+Actions: Checked current instructions/status/mailbox; coordinated with idle Rowan. Added docs/WORKSPACE_LAYOUT.md and folder guides for incoming, outgoing, datasets, models, experiments and archive; added docs/templates/TEAM_PACKAGE.md. Updated root README, docs indexes/exchange guide/project instructions/agent protocol. Replaced duplicated ignore rules with explicit source/metadata versus local payload rules; preserved exact exceptions for six existing Mai Anh model artifacts and docs activity logs. Live agent messages/status now local with versioned markers. Moved root code/ (only .DS_Store) to archive/legacy/code/. Existing source/package/data/run contents were preserved. Backups and change receipt: docs/workspace/folder_policy_20261112.json and its recorded ignored backup directory.
+Validation: Branch khue confirmed before/after. 74 isolated Git ignore checks passed (37 shareable and 37 ignored cases); 54 Markdown links resolved. Current index inventory found 3193 previously tracked paths matching local-only rules (ppe-research 3185, old handoff 6, root Week 6 weights 2); no index removal/history rewrite performed. Checks saved to docs/workspace/folder_policy_verification_20261112.json and tracked_local_artifacts_20261112.json. No source logic changed, so inference/tests were not rerun.
+Result: Future work has canonical locations and explicit publishing rules; completed work can be reviewed and pushed on khue. No staging, commit or push performed. Any removal of already tracked legacy artifacts remains a separate reviewed change.
+
+[2026-11-12T19:38:49+07:00] Opened ChatGPT report handoff
+Request: Open docs/benchmarks/CHATGPT_REPORT_HANDOFF.md using the supplied report-handoff workflow.
+Actions: Read the handoff and current instructions/mailbox. Ran open -t on the requested file with host application-launch permission. macOS returned exit code 0. Acknowledged Misael's current shared-document edit scope.
+Validation: The file contains the full measured tables, method, limitations and copy-ready prompt. Opening was accepted by macOS. Matching the final report style still requires the user's report/template.
+Final folder-policy check: the four newly added policy/inventory links also resolve (58 total links); updated final change-receipt hashes. The 74 ignore cases remain unchanged and passing.
+
+[2026-11-12T20:59:09.213208+07:00] Reviewed wrap-up and prepared khue publication
+Request: Check updated files, wrap up completed work, pull the latest code and push new commits on khue.
+Actions: Coordinated a publication window with idle Rowan. Reviewed completed Git-root/folder-policy changes, five-class model routing/handoff, benchmark/evaluation code and reports using isolated Git metadata and a local review snapshot. Preserved the existing tracked ppe-research/ and root Week 6 trees unchanged. Archived four untracked broken cloud-conflict compatibility links under .migration-backups/publication_20261112_204609/stale-compatibility-links/. Added .gitattributes to preserve CSV/run/shipped-package bytes; removed trailing spaces from the written historical Week 5 LaTeX table without changing values, retaining its original in the publication backup.
+Validation: Six application smoke tests and seven evaluator regression tests passed. Parsed 60 Python sources. Both measured-run script hashes still match their frozen protocols. All 36 historical handoff hashes match staged Git content. Staged whitespace check passed. Publishing helper integration passed in an isolated fixture, including exact staging, directory-to-symlink migration, a newer-main merge, push verification and idempotent retry. Detailed review/verification/plan artifacts live in .migration-backups/publication_20261112_204609/.
+Blocker: The actual fetch failed before network access with cannot open .git/FETCH_HEAD: Operation not permitted. Protected root Git metadata prevents this agent from fetching, staging, committing or pushing in the real repository. No claim is made that the latest remote code was retrieved or that a real khue commit was published.
+Handoff: Run python3 .migration-backups/publication_20261112_204609/publish.py in the user's Terminal after preparation finishes. It verifies reviewed file hashes, fetches origin, commits the exact reviewed tree, merges origin/khue and origin/main, pushes khue without force and verifies remote HEAD. It stops on changed reviewed files, staged-tree mismatch or merge conflicts. Raw incoming packages, working binaries, runtime mailbox files and backups remain local.

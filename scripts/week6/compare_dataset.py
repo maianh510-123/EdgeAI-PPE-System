@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import json
 import sys
 from datetime import datetime, timezone
@@ -19,18 +20,9 @@ import cv2
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT / "src"))
 from inference.inference_wrapper import UnifiedInferenceWrapper
+from model_paths import MODEL_SETS, MODEL_NAMES, model_paths, output_root
 
 IMAGE_EXTENSIONS = {".jpg", ".jpeg", ".png", ".bmp"}
-DEFAULT_MODELS = {
-    "yolo11n": (
-        "models/yolo11n/yolo11n_best.pt",
-        "models/yolo11n/yolo11n_best.onnx",
-    ),
-    "yolo26n": (
-        "models/yolo26n/yolo26n_best.pt",
-        "models/yolo26n/yolo26n_best.onnx",
-    ),
-}
 
 
 def box_iou(a: list[float], b: list[float]) -> float:
@@ -78,6 +70,8 @@ def run_model(name: str, pt_path: Path, onnx_path: Path, images: list[Path], arg
     onnx_wrapper = UnifiedInferenceWrapper(
         onnx_path, imgsz=args.imgsz, conf=args.conf, iou=args.nms_iou, device="cpu"
     )
+    if pt_wrapper.model.names != onnx_wrapper.model.names:
+        raise ValueError("PT and ONNX class mappings differ; export ONNX from the selected PT checkpoint.")
 
     rows = []
     all_iou, all_conf_delta = [], []
@@ -112,6 +106,8 @@ def run_model(name: str, pt_path: Path, onnx_path: Path, images: list[Path], arg
     matched = sum(r["matched"] for r in rows)
     summary = {
         "model": name,
+        "model_set": args.model_set,
+        "class_names": pt_wrapper.model.names,
         "images_processed": len(rows),
         "pytorch_detections": pt_count,
         "onnx_detections": onnx_count,
@@ -133,6 +129,8 @@ def run_model(name: str, pt_path: Path, onnx_path: Path, images: list[Path], arg
         },
         "pt_checkpoint": str(pt_path),
         "onnx_checkpoint": str(onnx_path),
+        "pt_sha256": hashlib.sha256(pt_path.read_bytes()).hexdigest(),
+        "onnx_sha256": hashlib.sha256(onnx_path.read_bytes()).hexdigest(),
         "note": (
             "Same-class, one-to-one greedy box matching on test images. "
             "Evaluates output consistency only; not ground-truth accuracy, "
@@ -158,8 +156,9 @@ def main():
         default=Path("datasets/construction-ppe/images/test"),
         help="Test-image directory, relative to project root",
     )
-    parser.add_argument("--models", nargs="+", choices=list(DEFAULT_MODELS), default=list(DEFAULT_MODELS))
-    parser.add_argument("--out", type=Path, default=Path("experiments/week6/dataset_comparison"))
+    parser.add_argument("--models", nargs="+", choices=MODEL_NAMES, default=list(MODEL_NAMES))
+    parser.add_argument("--model-set", choices=MODEL_SETS, default="week6-5class")
+    parser.add_argument("--out", type=Path, default=None)
     parser.add_argument("--imgsz", type=int, default=640)
     parser.add_argument("--conf", type=float, default=0.25)
     parser.add_argument("--nms-iou", type=float, default=0.7)
@@ -175,15 +174,14 @@ def main():
         parser.error(f"Expected {args.expected_images} images, found {len(images)} in {images_dir}. "
                      "Use --expected-images N if you intentionally test a different set.")
 
-    output_dir = (ROOT / args.out).resolve() if not args.out.is_absolute() else args.out
+    output_dir = (ROOT / args.out).resolve() if args.out else output_root(args.model_set) / "dataset_comparison"
     output_dir.mkdir(parents=True, exist_ok=True)
     summaries = []
     for name in args.models:
-        relative_pt, relative_onnx = DEFAULT_MODELS[name]
-        pt, onnx = ROOT / relative_pt, ROOT / relative_onnx
+        pt, onnx = model_paths(args.model_set)[name]
         for model_path in (pt, onnx):
             if not model_path.is_file():
-                parser.error(f"Missing model: {model_path}")
+                parser.error(f"Missing model: {model_path}. Run scripts/week6/export_models.py first.")
         summaries.append(run_model(name, pt, onnx, images, args, output_dir))
 
     combined = {

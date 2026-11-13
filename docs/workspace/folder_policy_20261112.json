@@ -1,0 +1,79 @@
+{
+  "date": "2026-11-12T19:35:08.018488+07:00",
+  "branch": "khue",
+  "backup": ".migration-backups/folder_policy_20261112_193508",
+  "files": {
+    ".gitignore": {
+      "before_sha256": "c9752cfcbf74c8d372d8116c7876391c5c56c88319c7a723267969e30844aa64",
+      "after_sha256": "3eb2c1fa7901d21b7b33480a8de4886009a3cb3db32df1874e55d74cffdc6392"
+    },
+    "docs/WORKSPACE_LAYOUT.md": {
+      "new_file": true,
+      "after_sha256": "15dc053bd89adfe12c63e390a2b3e74f02d69ed374e025897e0c8f5d000341e3"
+    },
+    "team_exchange/incoming/README.md": {
+      "new_file": true,
+      "after_sha256": "d639b8ce399795a9346b1b91af9f838679ceaec41add9dae5ad0eb836747be94"
+    },
+    "team_exchange/outgoing/README.md": {
+      "new_file": true,
+      "after_sha256": "6d973e2357bff09c874ea687b07b72aad08d745f61594cf97c503ffd4eea6cb8"
+    },
+    "datasets/README.md": {
+      "new_file": true,
+      "after_sha256": "84a49d1ca066c03edb00bb407be45352037732a71c439ed0ce1957dc0b66b121"
+    },
+    "models/README.md": {
+      "before_sha256": "7ee614e81725ef9a7ce290036bab6b3f94966b81d21c95fa9e6f27de3880cc91",
+      "after_sha256": "c1896a6849a417fc987c94e292ab461fe6d9b3dec83c3a9bef8469731cb2af11"
+    },
+    "experiments/README.md": {
+      "new_file": true,
+      "after_sha256": "420165397bd81c979e7ea091bd8772a5e63d113d1d264265b02d8c581c10caa1"
+    },
+    "archive/README.md": {
+      "new_file": true,
+      "after_sha256": "81d03dde1f66493a10581c664b253a64cf473cbf1ff277634df7ba8e2c135e8a"
+    },
+    "docs/templates/TEAM_PACKAGE.md": {
+      "new_file": true,
+      "after_sha256": "89bec136d5759518a9829101ff922b5708572fad8cd44632e1c96b706e07a470"
+    },
+    "README.md": {
+      "before_sha256": "f8467bb01eae42e90186452d393cd8609fbefb6c3b6a0727457b6a20e4a8a695",
+      "after_sha256": "91009c26457c3bd82724af5a5e42d0f21ac7a5933ba934fd2d00dfb897aa2e4c"
+    },
+    "docs/PROJECT_INSTRUCTIONS.md": {
+      "before_sha256": "d98c8d8272f7a4c6a224b4f32a983a2b0850f20166cf131cd68a9dae9f7ccc51",
+      "after_sha256": "99ef81f78f8a5992ed63a0181cd78e5319b1b555f7dbbf1cf6b30a228e7239f3"
+    },
+    "docs/README.md": {
+      "before_sha256": "4446ad0bb92b6a65408876776579887b9e9112cf5b5113fb67c290524b152161",
+      "after_sha256": "cacf4fb8edd3aa93e5fe1801392907130b2feb5effe638adbe337e72d40b70ff"
+    },
+    "docs/TEAM_EXCHANGE.md": {
+      "before_sha256": "1d8ef36cc4c1483f313aeffdc69432a6b09cf87d18279e20a9012bcc6874f06c",
+      "after_sha256": "b2cbc67b7e13ecd526d2ecf87ee553aa55a702244aa8b30424a4cd6eae12d155"
+    },
+    "docs/agents/README.md": {
+      "before_sha256": "0c5cc9362955802f36e990ccdea7b5f26a12a3766cfbbba533b5f715621a9f04",
+      "after_sha256": "3d20fa601ebd9d9ec36a1c0517e4ebb2485bb899378fbed83bd52ec968597c99"
+    },
+    "docs/agents/messages/.gitkeep": {
+      "new_file": true,
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "docs/agents/status/.gitkeep": {
+      "new_file": true,
+      "after_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  },
+  "moves": [
+    {
+      "from": "code/",
+      "to": "archive/legacy/code/",
+      "contents": "Finder metadata only; no code or model files"
+    }
+  ],
+  "policy": "Received payloads local; selected outgoing handoffs shareable; exact existing six model exceptions preserved. No index removal or Git write operations."
+}

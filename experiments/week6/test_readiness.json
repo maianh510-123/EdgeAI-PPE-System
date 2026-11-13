@@ -1,0 +1,125 @@
+{
+  "folder": "/Users/khuenguyen/Documents/bk/bk_2026-2027/261/ce_project/EdgeAI-PPE-System/week6_5class_full_20261105",
+  "files": 98,
+  "python_scripts": [],
+  "dataset_configs": [],
+  "label_text_files": [],
+  "models": {
+    "yolo11n_pt": {
+      "path": "models/yolo11n/week6_5class_full_20261105/best.pt",
+      "classes": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "inference_ok": true,
+      "detections": 3
+    },
+    "yolo11n_onnx": {
+      "path": "models/yolo11n/week6_5class_full_20261105/best.onnx",
+      "classes": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "inference_ok": true,
+      "detections": 3
+    },
+    "yolo26n_pt": {
+      "path": "models/yolo26n/week6_5class_full_20261105/best.pt",
+      "classes": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "inference_ok": true,
+      "detections": 3
+    },
+    "yolo26n_onnx": {
+      "path": "models/yolo26n/week6_5class_full_20261105/best.onnx",
+      "classes": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "inference_ok": true,
+      "detections": 3
+    }
+  },
+  "dataset": {
+    "names": {
+      "0": "helmet",
+      "1": "gloves",
+      "2": "vest",
+      "3": "boots",
+      "4": "goggles",
+      "5": "none",
+      "6": "Person",
+      "7": "no_helmet",
+      "8": "no_goggle",
+      "9": "no_gloves",
+      "10": "no_boots"
+    },
+    "train": {
+      "images": 1132,
+      "missing_labels": 0
+    },
+    "val": {
+      "images": 143,
+      "missing_labels": 0
+    },
+    "test": {
+      "images": 141,
+      "missing_labels": 0
+    }
+  },
+  "training": {
+    "yolo11n": {
+      "configured_dataset": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/data.yaml",
+      "base_checkpoint_matches_friend": true,
+      "uploaded_weight_matches_local": true
+    },
+    "yolo26n": {
+      "configured_dataset": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/data.yaml",
+      "base_checkpoint_matches_friend": true,
+      "uploaded_weight_matches_local": true
+    }
+  },
+  "videos": {
+    "multiple_workers.mp4": {
+      "decodes": true,
+      "frames": 486
+    },
+    "ppe_equipment.mp4": {
+      "decodes": true,
+      "frames": 503
+    },
+    "worker_safety_gear.mp4": {
+      "decodes": true,
+      "frames": 289
+    },
+    "workers_walking.mp4": {
+      "decodes": true,
+      "frames": 315
+    }
+  },
+  "dependencies": {
+    "torch": "2.15.0",
+    "ultralytics": "8.4.202",
+    "onnx": "1.23.2",
+    "onnxruntime": "1.31.1",
+    "opencv-python": "5.0.0.93",
+    "numpy": "2.5.4"
+  },
+  "curated_dataset_found": false,
+  "inference_tests_ready": true,
+  "exact_training_ready": false
+}

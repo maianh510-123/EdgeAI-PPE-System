@@ -1,27 +1,96 @@
-__pycache__/
-*.py[cod]
+# Python environments, caches and build output
 .venv/
 venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+.cache/
+
+# Local settings and OS files
 .env
 .env.*
 !.env.example
-*.egg-info/
-build/
-dist/
-.pytest_cache/
-.coverage
-htmlcov/
-outputs/
+.DS_Store
+Thumbs.db
 *.log
+*.tmp
+
+# Recovery snapshots and local archive
+/.migration-backups/
+/archive/**
+!/archive/README.md
+
+# Downloaded/compressed bundles (record links and hashes in docs)
+*.zip
+*.7z
+*.rar
+*.tar
+*.tar.gz
+*.tgz
+
+# Received originals stay local; receipts and guides live in docs/teammates
+/team_exchange/incoming/*
+!/team_exchange/incoming/README.md
+
+# Working datasets: version metadata, not image/video/label payloads
+/datasets/**
+!/datasets/**/
+!/datasets/**/README.md
+!/datasets/**/*.yaml
+!/datasets/**/*.yml
+!/datasets/**/LICENSE*
+!/datasets/**/*manifest*.json
+
+# Working model binaries; keep README, active manifests and export sidecars
 *.pt
 *.pth
 *.onnx
 *.engine
+*.tflite
+*.safetensors
+*.ckpt
+*.torchscript
+
+# Legacy local research tree and synthetic-app data placeholders
+/ppe-research/
 /data/images/*
 !/data/images/.gitkeep
 /data/videos/*
 !/data/videos/.gitkeep
 /data/datasets/*
 !/data/datasets/.gitkeep
-.DS_Store
-Thumbs.db
+
+# Keep run summaries, CSV metrics, protocols and manifests; raw streams stay local
+/outputs/
+/experiments/training/
+/experiments/**/*.jsonl
+/experiments/**/*.mp4
+/experiments/**/*.mov
+/experiments/**/*.avi
+/experiments/**/*.jpg
+/experiments/**/*.jpeg
+/experiments/**/*.png
+
+# Live agent mailbox/status is local; its protocol and directory markers are shared
+/docs/agents/messages/*
+!/docs/agents/messages/.gitkeep
+/docs/agents/status/*
+!/docs/agents/status/.gitkeep
+
+# Deliberately shipped Mai Anh model files (existing approved handoff only)
+!/team_exchange/outgoing/mai_anh/handoff_to_maianh/yolo11n_best.onnx
+!/team_exchange/outgoing/mai_anh/handoff_to_maianh/yolo26n_best.onnx
+!/team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo11n_best.onnx
+!/team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo11n_best.pt
+!/team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo26n_best.onnx
+!/team_exchange/outgoing/mai_anh/handoff_to_maianh/week6_5class_full_20261105/yolo26n_best.pt
+
+# Intentional daily activity history
+!/docs/logs/*.log

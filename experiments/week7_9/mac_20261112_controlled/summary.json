@@ -1,0 +1,733 @@
+{
+  "cases": {
+    "yolo11n_fp32": {
+      "case": "yolo11n_fp32",
+      "calls": 423,
+      "mean_ms": 37.03152760756501,
+      "p95_ms": 40.9530333,
+      "fps": 27.004016971628097,
+      "inference_mean_ms": 35.739615250591015,
+      "cpu_percent": 396.94623792518723,
+      "mean_rss_mib": 350.4686975671141,
+      "peak_rss_mib": 376.421875,
+      "model_mib": 10.078855514526367,
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "source": "yolo11n_fp32_block[0-2]{.json,_timings.jsonl,_resources.jsonl}"
+    },
+    "yolo26n_fp32": {
+      "case": "yolo26n_fp32",
+      "calls": 423,
+      "mean_ms": 30.445193243498817,
+      "p95_ms": 36.36914519999999,
+      "fps": 32.845907464014445,
+      "inference_mean_ms": 29.174349888888887,
+      "cpu_percent": 396.6202322458708,
+      "mean_rss_mib": 328.4290523373984,
+      "peak_rss_mib": 378.984375,
+      "model_mib": 9.298999786376953,
+      "model_sha256": "726b4ac2dbce30202120011e728af12305b1a65ef59daa4cd0770f598ed06e29",
+      "source": "yolo26n_fp32_block[0-2]{.json,_timings.jsonl,_resources.jsonl}"
+    },
+    "yolo11n_threads4": {
+      "case": "yolo11n_threads4",
+      "calls": 423,
+      "mean_ms": 35.94682179432624,
+      "p95_ms": 38.4358128,
+      "fps": 27.81887104572448,
+      "inference_mean_ms": 34.70003753427896,
+      "cpu_percent": 397.85341502546305,
+      "mean_rss_mib": 355.6161099137931,
+      "peak_rss_mib": 377.125,
+      "model_mib": 10.078855514526367,
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "source": "yolo11n_threads4_block[0-2]{.json,_timings.jsonl,_resources.jsonl}"
+    }
+  },
+  "blocks": [
+    {
+      "case": "yolo11n_fp32",
+      "block": 0,
+      "model": "models/yolo11n/yolo11n_best.onnx",
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "model_bytes": 10568446,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 0,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 4.8948393749960815,
+      "process_cpu_s": 19.343796655999995,
+      "cpu_percent": 395.18756743709247,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 319.12264784946234,
+      "peak_rss_mib": 374.921875,
+      "mean_ms": 34.706920531914896,
+      "p95_ms": 39.578042,
+      "pipeline_fps": 28.81269742962202,
+      "loop_fps": 28.805848200098062,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:40:30Z"
+    },
+    {
+      "case": "yolo11n_fp32",
+      "block": 1,
+      "model": "models/yolo11n/yolo11n_best.onnx",
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "model_bytes": 10568446,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 0,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 5.210617999997339,
+      "process_cpu_s": 20.736183936,
+      "cpu_percent": 397.9601639577222,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 374.21275252525254,
+      "peak_rss_mib": 376.3125,
+      "mean_ms": 36.94709786524823,
+      "p95_ms": 38.079583,
+      "pipeline_fps": 27.065725260672824,
+      "loop_fps": 27.060129911667293,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:41:06Z"
+    },
+    {
+      "case": "yolo11n_fp32",
+      "block": 2,
+      "model": "models/yolo11n/yolo11n_best.onnx",
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "model_bytes": 10568446,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 0,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 5.562346082995646,
+      "process_cpu_s": 22.112775799999998,
+      "cpu_percent": 397.54404832162095,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 355.7943691037736,
+      "peak_rss_mib": 376.421875,
+      "mean_ms": 39.44056442553192,
+      "p95_ms": 42.218958,
+      "pipeline_fps": 25.35460672445773,
+      "loop_fps": 25.34901602599731,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:41:20Z"
+    },
+    {
+      "case": "yolo26n_fp32",
+      "block": 0,
+      "model": "models/yolo26n/yolo26n_best.onnx",
+      "model_sha256": "726b4ac2dbce30202120011e728af12305b1a65ef59daa4cd0770f598ed06e29",
+      "pt_sha256": "d61bec1284c2c1383118fc50f47bdb851f14ce987838802b07ed4e5b0d42375c",
+      "model_bytes": 9750708,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 0,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 3.953964125001221,
+      "process_cpu_s": 15.757168232,
+      "cpu_percent": 398.5157106602512,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 376.52919407894734,
+      "peak_rss_mib": 376.8125,
+      "mean_ms": 28.0341674964539,
+      "p95_ms": 29.306417,
+      "pipeline_fps": 35.670757839571735,
+      "loop_fps": 35.66041459720034,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:40:42Z"
+    },
+    {
+      "case": "yolo26n_fp32",
+      "block": 1,
+      "model": "models/yolo26n/yolo26n_best.onnx",
+      "model_sha256": "726b4ac2dbce30202120011e728af12305b1a65ef59daa4cd0770f598ed06e29",
+      "pt_sha256": "d61bec1284c2c1383118fc50f47bdb851f14ce987838802b07ed4e5b0d42375c",
+      "model_bytes": 9750708,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 0,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 4.079281541002274,
+      "process_cpu_s": 16.16200012,
+      "cpu_percent": 396.1972214359349,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 342.4270833333333,
+      "peak_rss_mib": 378.15625,
+      "mean_ms": 28.923401035460994,
+      "p95_ms": 30.850458,
+      "pipeline_fps": 34.574080647499535,
+      "loop_fps": 34.56491016439049,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:40:53Z"
+    },
+    {
+      "case": "yolo26n_fp32",
+      "block": 2,
+      "model": "models/yolo26n/yolo26n_best.onnx",
+      "model_sha256": "726b4ac2dbce30202120011e728af12305b1a65ef59daa4cd0770f598ed06e29",
+      "pt_sha256": "d61bec1284c2c1383118fc50f47bdb851f14ce987838802b07ed4e5b0d42375c",
+      "model_bytes": 9750708,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 0,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 4.848550707996765,
+      "process_cpu_s": 19.172642344,
+      "cpu_percent": 395.43037700685204,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 276.82625679347825,
+      "peak_rss_mib": 378.984375,
+      "mean_ms": 34.37801119858156,
+      "p95_ms": 38.392,
+      "pipeline_fps": 29.088360993996652,
+      "loop_fps": 29.08085497949877,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:41:26Z"
+    },
+    {
+      "case": "yolo11n_threads4",
+      "block": 0,
+      "model": "models/yolo11n/yolo11n_best.onnx",
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "model_bytes": 10568446,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 4,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 4.826330458003213,
+      "process_cpu_s": 19.192804352,
+      "cpu_percent": 397.66867434810086,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 345.8075747282609,
+      "peak_rss_mib": 376.296875,
+      "mean_ms": 34.22144324113476,
+      "p95_ms": 35.869042,
+      "pipeline_fps": 29.22144437198905,
+      "loop_fps": 29.21474217874746,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:40:48Z"
+    },
+    {
+      "case": "yolo11n_threads4",
+      "block": 1,
+      "model": "models/yolo11n/yolo11n_best.onnx",
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "model_bytes": 10568446,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 4,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 5.008333417004906,
+      "process_cpu_s": 19.9236104,
+      "cpu_percent": 397.80918603288126,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 344.0341796875,
+      "peak_rss_mib": 375.34375,
+      "mean_ms": 35.511898631205675,
+      "p95_ms": 37.4085,
+      "pipeline_fps": 28.15957576318551,
+      "loop_fps": 28.15307773265645,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:41:00Z"
+    },
+    {
+      "case": "yolo11n_threads4",
+      "block": 2,
+      "model": "models/yolo11n/yolo11n_best.onnx",
+      "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "model_bytes": 10568446,
+      "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+      "calls": 141,
+      "warmups": 20,
+      "confidence": 0.17617617617617617,
+      "nms_iou": 0.7,
+      "max_det": 300,
+      "intra_op_threads": 4,
+      "inter_op_threads": 1,
+      "execution_mode": "ORT_SEQUENTIAL",
+      "graph_optimization": "ORT_ENABLE_ALL",
+      "provider": [
+        "CPUExecutionProvider"
+      ],
+      "input_shape": [
+        1,
+        3,
+        640,
+        640
+      ],
+      "input_type": "tensor(float)",
+      "outputs": [
+        {
+          "shape": [
+            1,
+            9,
+            8400
+          ],
+          "type": "tensor(float)"
+        }
+      ],
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      },
+      "wall_s": 5.374296957998013,
+      "process_cpu_s": 21.392955312,
+      "cpu_percent": 398.0605366468087,
+      "cpu_percent_one_core_is_100": true,
+      "mean_rss_mib": 375.3636642156863,
+      "peak_rss_mib": 377.125,
+      "mean_ms": 38.107123510638296,
+      "p95_ms": 39.96725,
+      "pipeline_fps": 26.24181276030535,
+      "loop_fps": 26.235989767957317,
+      "environment": {
+        "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+        "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+        "machine": "arm64",
+        "logical_cpus": 8,
+        "processor": "arm",
+        "onnxruntime": "1.31.1",
+        "numpy": "2.5.4",
+        "opencv": "5.0.0",
+        "psutil": "7.2.2",
+        "env_threads": {
+          "OMP_NUM_THREADS": null,
+          "OPENBLAS_NUM_THREADS": null,
+          "VECLIB_MAXIMUM_THREADS": null
+        }
+      },
+      "measured_utc": "2026-11-12T10:41:13Z"
+    }
+  ],
+  "prediction_check": {
+    "images": 141,
+    "shape_matches": true,
+    "class_ids_identical": true,
+    "max_box_abs_difference_px": 0.0,
+    "max_confidence_abs_difference": 0.0,
+    "note": "Same row/order comparison on 640x640 detections; no ground-truth labels."
+  },
+  "quality_decision": "paired recall measured; acceptance pending team agreement on proposed limits",
+  "quality": {
+    "no_helmet": {
+      "before_recall": 0.20408163265306123,
+      "after_recall": 0.20408163265306123,
+      "delta_pp": 0.0,
+      "limit_pp": null,
+      "proposed_limit_pp": 0.0,
+      "baseline_tp": 10,
+      "baseline_fn": 39,
+      "candidate_tp": 10,
+      "candidate_fn": 39
+    },
+    "no_vest": {
+      "before_recall": 0.7241379310344828,
+      "after_recall": 0.7241379310344828,
+      "delta_pp": 0.0,
+      "limit_pp": null,
+      "proposed_limit_pp": 0.0,
+      "baseline_tp": 42,
+      "baseline_fn": 16,
+      "candidate_tp": 42,
+      "candidate_fn": 16
+    }
+  },
+  "quality_source": {
+    "path": "/Users/khuenguyen/Documents/bk/bk_2026-2027/261/ce_project/experiments/week7_9/onnx_recall_20261112_local/comparison.json",
+    "sha256": "c60948e022f7952c1c2ad725a9cdf1339bb433b93d2dbe5a8ba21488f591c3c9"
+  }
+}
