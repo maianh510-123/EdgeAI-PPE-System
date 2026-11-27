@@ -1,0 +1,19 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+Metric & 11n PT/MPS & 11n ORT/CPU & 26n PT/MPS & 26n ORT/CPU \\
+\hline
+File MiB & 5.21 & 10.08 & 5.13 & 9.30 \\
+Mean inference ms & 11.33 & 61.00 & 10.41 & 44.51 \\
+P95 inference ms & 14.19 & 101.36 & 14.12 & 51.30 \\
+Inference FPS & 88.27 & 16.39 & 96.03 & 22.47 \\
+Mean predict-call ms & 21.15 & 67.90 & 18.13 & 50.67 \\
+Predict-call FPS & 47.29 & 14.73 & 55.16 & 19.74 \\
+Mean RSS MiB & 499.63 & 262.24 & 614.32 & 210.39 \\
+Peak RSS MiB & 609.30 & 334.69 & 677.02 & 409.16 \\
+CPU \% & 70.13 & 359.39 & 77.34 & 319.46 \\
+\hline\end{tabular}
+\caption{Historical 11-class Week 4/5 configurations. CPU/RSS use published isolated resource runs. Different providers and checkpoints preclude a controlled runtime speedup claim.}
+\label{tab:ch4-historical}
+\end{table}

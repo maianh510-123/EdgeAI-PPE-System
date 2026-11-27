@@ -1,0 +1,221 @@
+% Include in the parent document body. Preamble packages: tabularx, placeins, and url (or hyperref).
+\section{Edge Device Comparison for PPE Monitoring}
+\label{chap:optimization}
+
+\subsection{Summary of previous work}
+Both five-class models, YOLO11n and YOLO26n, were exported to ONNX and
+verified to run in FP32 on a Mac CPU at $640\times640$. YOLO11n, the
+reference model for the first board test, averaged 37.03~ms per image
+(P95: 40.95~ms, 27.00 derived FPS). YOLO26n was faster on the same workload
+at 30.45~ms per image. A separate YOLO11n thread-setting experiment
+showed no reliable speed gain and left violation-class recall unchanged.
+These results establish the software baseline. Raspberry Pi and Jetson
+performance, along with the effect of FP16 and INT8 on PPE accuracy,
+remain open~\cite{ppeweek7,ppesoftwarelogs}.
+
+\subsection{Edge deployment feasibility}
+\label{sec:ch4-edge-feasibility}
+
+This comparison identifies which device to borrow or evaluate first for a
+single-camera workload with local PPE
+detection and concurrent event delivery. The proposed test uses a shared 720p,
+30~FPS USB camera and the existing $640\times640$ detector. The application
+may sample frames to match the detector's processing rate. Device selection
+requires agreed targets for camera coverage, processed FPS, P95 alert latency,
+detection quality and total cost.
+
+\subsubsection{Candidate configurations and compatibility}
+\begin{table}[htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}XX@{}}
+\hline
+Candidate & Deployment path & Main feasibility question \\
+\hline
+Raspberry Pi 5 (8 GB) &
+64-bit Raspberry Pi OS, Arm CPU and ONNX Runtime CPU. The four-core Cortex-A76
+shares processing with capture, NMS and communication. &
+Can the same FP32 artifact sustain the selected detector rate with networking
+active and without thermal throttling? \\
+Pi 5 (8 GB) + AI HAT+ (13 TOPS) &
+Hailo-8L, HailoRT and a custom INT8 HEF. Pi CPU remains responsible for
+application tasks and any host-side postprocessing. &
+Can the custom five-class model be compiled while preserving violation
+recall? Verify PCIe and cooler fit, plus host-side pipeline overhead. \\
+Jetson Orin Nano Super (8 GB) &
+JetPack with TensorRT on the NVIDIA GPU. Start with ORT CPU if compatible,
+then build TensorRT FP32 and FP16-enabled engines on the same device. &
+Does the accelerated pipeline meet the targets with enough thermal margin to
+justify the kit cost? \\
+\hline
+\end{tabularx}
+\caption{Candidate hardware and deployment paths based on product and runtime
+documentation~\cite{edgePi,edgeHat,edgeJetson,edgeOrt,edgeHailoExport,edgeTrt}.}
+\label{tab:edge-paths}
+\end{table}
+
+The common reference is the five-class YOLO11n model in FP32 ONNX,
+with a fixed $640\times640$ input and batch size one. ONNX Runtime provides
+a Linux ARM64 CPU package. Check the OS, Python and runtime versions together
+and verify that the model produces usable detections on the board~\cite{edgeOrt}.
+
+For Jetson, build an engine from the verified ONNX in the board's JetPack
+environment. Save parser/build logs and check output shape, score and box
+semantics, including any precision changes or unsupported operators. Use
+\texttt{trtexec} where available for engine timing, then measure the actual
+Python application with transfers and host NMS included. Record precision
+settings, including TF32 if enabled, before comparing the FP32 and FP16-enabled
+engines on that board. The original Jetson Nano uses the retired JetPack~4
+line, so the shortlist uses the Orin Nano Super~\cite{edgeTrt,edgeJetson,edgeNano}.
+
+For the AI HAT+, compile the same trained YOLO11n model for
+\texttt{hailo8l} using a supported Linux x86-64 host and the matching Hailo
+compiler and runtime. Ultralytics documents custom YOLO11 detection export,
+but the project's HEF build remains unverified. Start with the 128 training-only
+calibration images after checking their representativeness. Confirm RGB/layout,
+input scaling, box coordinates, five-class order, score cutoff and the location
+of NMS so the application applies filtering once. Compare the compiled model
+against the labeled evaluation split before making an accuracy claim. Check PCIe access and cooler clearance when fitting the AI HAT+~\cite{edgeHat,edgeHailoExport}.
+
+\subsubsection{Published measurements and planning implications}
+\begin{table}[htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}p{0.24\linewidth}X@{}}
+\hline
+Published platform & Reported result & Workload and measurement boundary \\
+\hline
+Pi 5 CPU~\cite{edgePiBench} & 6.79 FPS (YOLO11n), 7.79 FPS (YOLO26n) &
+Stock ONNX models, 640-pixel input, Ultralytics 8.4.14. Published alongside
+COCO validation scores. Per-frame P95 and full live pipeline FPS absent. \\
+Hailo-8L~\cite{edgeHailoBench} & 157 FPS at batch 1 &
+Vendor YOLO11n quantized HEF, $640\times640$, tested with an Intel Core
+i5-9400 host and PCIe Gen~3 $\times4$. This describes the vendor accelerator
+setup. Pi 5 exposes PCIe Gen~2 $\times1$ in its published specification~\cite{edgePi}. \\
+Orin Nano Super~\cite{edgeJetBench} & 7.53 ms FP32, 4.57 ms FP16,
+3.80 ms INT8 &
+Stock YOLO26n at 640 with TensorRT. Ultralytics reports inference time
+without preprocessing or postprocessing. This uses a different checkpoint and
+output pipeline from the project's YOLO11n. \\
+\hline
+\end{tabularx}
+\caption{External measurements for deployment planning. Project on-board
+performance remains unmeasured.}
+\label{tab:edge-published}
+\end{table}
+
+At 10 processed FPS, a sequential detector has a mean budget of 100~ms per
+frame. At 15 FPS, the budget is 66.7~ms. The published Pi CPU result suggests
+that higher rates may require acceleration. The PPE checkpoint, postprocessing
+and event delivery all affect measured throughput and alert latency.
+\FloatBarrier
+
+\subsection{Provisional selection: NVIDIA Jetson}
+The NVIDIA Jetson platform was selected for the temporary PPE prototype.
+The decision prioritizes inference throughput for a single camera while
+the application also handles video capture, postprocessing, and event delivery.
+In the published Orin Nano Super benchmark, TensorRT FP16 ran stock YOLO26n
+at 4.57~ms per image at a 640-pixel input. This result covers model inference
+and motivates testing the accelerated Jetson path with the project
+checkpoint~\cite{edgeJetBench}.
+
+The exact Jetson kit remains to be confirmed. The published Orin result
+applies to the Orin Nano Super. If the original Jetson Nano is the available
+board, compatibility with the custom ONNX export must be checked against its
+JetPack~4 and TensorRT versions~\cite{edgeNano}. The first board test will use
+the existing five-class YOLO11n FP32 model at $640\times640$ as the reference.
+A supported TensorRT configuration can then be evaluated for detector
+throughput, alert latency, and violation-class recall.
+
+\subsection{Conclusion}
+The FP32 Mac benchmark established a software reference for the PPE detector.
+The comparison reviewed runtime compatibility, model conversion and published
+performance for Raspberry Pi 5 on CPU, Pi 5 with AI HAT+, and Jetson Orin Nano
+Super. Jetson was selected for the temporary prototype. The exact kit and
+on-device performance remain to be confirmed.
+% Generated by IEEEtran.bst, version: 1.14 (2015/08/26)
+% References: if the parent report already has a bibliography, merge the
+% entries below into it and copy only the section above into the report body.
+\begin{thebibliography}{10}
+\providecommand{\url}[1]{#1}
+\csname url@samestyle\endcsname
+\providecommand{\newblock}{\relax}
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\BIBentrySTDinterwordspacing}{\spaceskip=0pt\relax}
+\providecommand{\BIBentryALTinterwordstretchfactor}{4}
+\providecommand{\BIBentryALTinterwordspacing}{\spaceskip=\fontdimen2\font plus
+\BIBentryALTinterwordstretchfactor\fontdimen3\font minus
+  \fontdimen4\font\relax}
+\providecommand{\BIBforeignlanguage}[2]{{%
+\expandafter\ifx\csname l@#1\endcsname\relax
+\typeout{** WARNING: IEEEtran.bst: No hyphenation pattern has been}%
+\typeout{** loaded for the language `#1'. Using the pattern for}%
+\typeout{** the default language instead.}%
+\else
+\language=\csname l@#1\endcsname
+\fi
+#2}}
+\providecommand{\BIBdecl}{\relax}
+\BIBdecl
+
+\bibitem{ppeweek7}
+P.~N.~M. Anh, T.~Q. Hao, and N.~M. Khue, ``Week 7 progress report: Real-time
+  personal protective equipment monitoring system using edge ai and iots,''
+  \url{https://drive.google.com/file/d/1vG1_KSC9E9tr5r3fP73SBj2doYHC5Dd4/view},
+  2026, sections 1.1--1.5 and 2.6--2.9; reviewed 19 November 2026.
+
+\bibitem{ppesoftwarelogs}
+{PPE project team}, ``Completed five-class mac benchmark and paired onnx recall
+  records,'' 2026, measured 12 November 2026. Local source:
+  experiments/week7\_9/mac\_20261112\_controlled and
+  experiments/week7\_9/onnx\_recall\_20261112\_local; archived with this
+  chapter's evidence package.
+
+\bibitem{edgePi}
+{Raspberry Pi}, ``{Raspberry Pi 5 specifications},''
+  \url{https://www.raspberrypi.com/products/raspberry-pi-5/}, accessed 19
+  November 2026.
+
+\bibitem{edgeHat}
+------, ``{AI HAT documentation},''
+  \url{https://www.raspberrypi.com/documentation/accessories/ai-hat-plus.html},
+  accessed 19 November 2026.
+
+\bibitem{edgeJetson}
+{NVIDIA}, ``{Jetson Orin Nano Super Developer Kit User Guide},''
+  \url{https://docs.nvidia.com/jetson/orin-nano-devkit/user-guide/index.html},
+  accessed 19 November 2026.
+
+\bibitem{edgeOrt}
+{Microsoft}, ``{ONNX Runtime Python platform support},''
+  \url{https://onnxruntime.ai/docs/get-started/with-python}, accessed 19
+  November 2026.
+
+\bibitem{edgeHailoExport}
+{Ultralytics}, ``{Hailo export for Ultralytics YOLO models},''
+  \url{https://docs.ultralytics.com/integrations/hailo}, accessed 19 November
+  2026.
+
+\bibitem{edgeTrt}
+{NVIDIA}, ``{Installing TensorRT},''
+  \url{https://docs.nvidia.com/deeplearning/tensorrt/latest/installing-tensorrt/installing.html},
+  accessed 19 November 2026.
+
+\bibitem{edgeNano}
+------, ``{Jetson frequently asked questions},''
+  \url{https://developer.nvidia.com/embedded/faq}, accessed 19 November 2026.
+
+\bibitem{edgePiBench}
+{Ultralytics}, ``{Raspberry Pi object detection benchmark},''
+  \url{https://www.ultralytics.com/blog/raspberry-pi-object-detection},
+  accessed 19 November 2026.
+
+\bibitem{edgeHailoBench}
+{Hailo}, ``{Hailo-8L Model Zoo object detection benchmarks},''
+  \url{https://github.com/hailo-ai/hailo_model_zoo/blob/master/docs/public_models/HAILO8L/HAILO8L_object_detection.rst},
+  accessed 19 November 2026.
+
+\bibitem{edgeJetBench}
+{Ultralytics}, ``{NVIDIA Jetson setup and benchmarks},''
+  \url{https://docs.ultralytics.com/guides/nvidia-jetson}, accessed 19 November
+  2026.
+
+\end{thebibliography}

@@ -1,0 +1,25 @@
+% Chapter include. Define \chfourroot relative to the report build directory.
+% Requires tabularx, placeins and URL support. Merge references.bib.
+\providecommand{\chfourroot}{.}
+\chapter{Edge Device Comparison for PPE Monitoring}
+\label{chap:optimization}
+
+\section{Summary of previous work}
+Both five-class models, YOLO11n and YOLO26n, were exported to ONNX and
+verified to run in FP32 on a Mac CPU at $640\times640$. YOLO11n, the
+reference model for the first board test, averaged 37.03~ms per image
+(P95: 40.95~ms, 27.00 derived FPS). YOLO26n was faster on the same workload
+at 30.45~ms per image. A separate YOLO11n thread-setting experiment
+showed no reliable speed gain and left violation-class recall unchanged.
+These results establish the software baseline. Raspberry Pi and Jetson
+performance, along with the effect of FP16 and INT8 on PPE accuracy,
+remain open~\cite{ppeweek7,ppesoftwarelogs}.
+
+\input{\chfourroot/edge_feasibility}
+
+\section{Conclusion}
+The FP32 Mac benchmark established a software reference for the PPE detector.
+The comparison reviewed runtime compatibility, model conversion and published
+performance for Raspberry Pi 5 on CPU, Pi 5 with AI HAT+, and Jetson Orin Nano
+Super. The temporary device choice remains open for discussion. The existing
+YOLO11n FP32 model provides a reference for the first board test.

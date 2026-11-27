@@ -5,6 +5,7 @@ Start here for workspace instructions, benchmark findings, reports and work hist
 ## Instructions and history
 
 - [Canonical folders, Git ignore rules and khue workflow](WORKSPACE_LAYOUT.md)
+- [November 27 cleanup and which five-class files to use](workspace/CLEANUP_2026-11-27.md)
 - [Folder-policy checks](workspace/folder_policy_verification_20261112.json)
 - [Existing tracked local-artifact inventory](workspace/tracked_local_artifacts_20261112.json)
 
@@ -12,7 +13,7 @@ Start here for workspace instructions, benchmark findings, reports and work hist
 
 - [Project working instructions](PROJECT_INSTRUCTIONS.md)
 - [Activity logging instructions](logs/README.md)
-- [Today's work log](logs/2026-11-12.log)
+- [November 27 work log](logs/2026-11-27.log)
 - [Teammate packages and shared Drive sources](TEAM_EXCHANGE.md)
 - [Hào's new Weeks 7–9 package: receipt and entry points](teammates/HAO_WEEK7_9_20261112.md)
 - [Directory move record](workspace/moves_2026-11-12.json)
@@ -34,6 +35,8 @@ Start here for workspace instructions, benchmark findings, reports and work hist
 ## Reports and references
 
 - [Previous local reports](reports/previous_reports/)
+- [Week 10 Chapter 4 handoff](reports/week10/README.md)
+- [November 27 YOLO11n video test](../train_27_11_2026/README.md)
 - [Local Week 6 report folder](reports/week6/) (currently empty)
 - [Research PDFs](references/)
 - [Repository documentation](repository_docs/)

@@ -1,0 +1,94 @@
+\section{Edge deployment feasibility}
+\label{sec:ch4-edge-feasibility}
+
+This comparison identifies which device to borrow or evaluate first for a
+single-camera workload with local PPE
+detection and concurrent event delivery. The proposed test uses a shared 720p,
+30~FPS USB camera and the existing $640\times640$ detector. The application
+may sample frames to match the detector's processing rate. Device selection
+requires agreed targets for camera coverage, processed FPS, P95 alert latency,
+detection quality and total cost.
+
+\subsection{Candidate configurations and compatibility}
+\begin{table}[htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}XX@{}}
+\hline
+Candidate & Deployment path & Main feasibility question \\
+\hline
+Raspberry Pi 5 (8 GB) &
+64-bit Raspberry Pi OS, Arm CPU and ONNX Runtime CPU. The four-core Cortex-A76
+shares processing with capture, NMS and communication. &
+Can the same FP32 artifact sustain the selected detector rate with networking
+active and without thermal throttling? \\
+Pi 5 (8 GB) + AI HAT+ (13 TOPS) &
+Hailo-8L, HailoRT and a custom INT8 HEF. Pi CPU remains responsible for
+application tasks and any host-side postprocessing. &
+Can the custom five-class model be compiled while preserving violation
+recall? Verify PCIe and cooler fit, plus host-side pipeline overhead. \\
+Jetson Orin Nano Super (8 GB) &
+JetPack with TensorRT on the NVIDIA GPU. Start with ORT CPU if compatible,
+then build TensorRT FP32 and FP16-enabled engines on the same device. &
+Does the accelerated pipeline meet the targets with enough thermal margin to
+justify the kit cost? \\
+\hline
+\end{tabularx}
+\caption{Candidate hardware and deployment paths based on product and runtime
+documentation~\cite{edgePi,edgeHat,edgeJetson,edgeOrt,edgeHailoExport,edgeTrt}.}
+\label{tab:edge-paths}
+\end{table}
+
+The common reference is the five-class YOLO11n model in FP32 ONNX,
+with a fixed $640\times640$ input and batch size one. ONNX Runtime provides
+a Linux ARM64 CPU package. Check the OS, Python and runtime versions together
+and verify that the model produces usable detections on the board~\cite{edgeOrt}.
+
+For Jetson, build an engine from the verified ONNX in the board's JetPack
+environment. Save parser/build logs and check output shape, score and box
+semantics, including any precision changes or unsupported operators. Use
+\texttt{trtexec} where available for engine timing, then measure the actual
+Python application with transfers and host NMS included. Record precision
+settings, including TF32 if enabled, before comparing the FP32 and FP16-enabled
+engines on that board. The original Jetson Nano uses the retired JetPack~4
+line, so the shortlist uses the Orin Nano Super~\cite{edgeTrt,edgeJetson,edgeNano}.
+
+For the AI HAT+, compile the same trained YOLO11n model for
+\texttt{hailo8l} using a supported Linux x86-64 host and the matching Hailo
+compiler and runtime. Ultralytics documents custom YOLO11 detection export,
+but the project's HEF build remains unverified. Start with the 128 training-only
+calibration images after checking their representativeness. Confirm RGB/layout,
+input scaling, box coordinates, five-class order, score cutoff and the location
+of NMS so the application applies filtering once. Compare the compiled model
+against the labeled evaluation split before making an accuracy claim. Check PCIe access and cooler clearance when fitting the AI HAT+~\cite{edgeHat,edgeHailoExport}.
+
+\subsection{Published measurements and planning implications}
+\begin{table}[htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{0.23\linewidth}p{0.24\linewidth}X@{}}
+\hline
+Published platform & Reported result & Workload and measurement boundary \\
+\hline
+Pi 5 CPU~\cite{edgePiBench} & 6.79 FPS (YOLO11n), 7.79 FPS (YOLO26n) &
+Stock ONNX models, 640-pixel input, Ultralytics 8.4.14. Published alongside
+COCO validation scores. Per-frame P95 and full live pipeline FPS absent. \\
+Hailo-8L~\cite{edgeHailoBench} & 157 FPS at batch 1 &
+Vendor YOLO11n quantized HEF, $640\times640$, tested with an Intel Core
+i5-9400 host and PCIe Gen~3 $\times4$. This describes the vendor accelerator
+setup. Pi 5 exposes PCIe Gen~2 $\times1$ in its published specification~\cite{edgePi}. \\
+Orin Nano Super~\cite{edgeJetBench} & 7.53 ms FP32, 4.57 ms FP16,
+3.80 ms INT8 &
+Stock YOLO26n at 640 with TensorRT. Ultralytics reports inference time
+without preprocessing or postprocessing. This uses a different checkpoint and
+output pipeline from the project's YOLO11n. \\
+\hline
+\end{tabularx}
+\caption{External measurements for deployment planning. Project on-board
+performance remains unmeasured.}
+\label{tab:edge-published}
+\end{table}
+
+At 10 processed FPS, a sequential detector has a mean budget of 100~ms per
+frame. At 15 FPS, the budget is 66.7~ms. The published Pi CPU result suggests
+that higher rates may require acceleration. The PPE checkpoint, postprocessing
+and event delivery all affect measured throughput and alert latency.
+\FloatBarrier

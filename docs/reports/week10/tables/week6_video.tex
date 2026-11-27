@@ -1,0 +1,26 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+Model/backend & Video & Mean ms & P95 ms & FPS \\
+\hline
+11n\_pt & Multiple workers & 57.57 & 61.10 & 17.37 \\
+11n\_pt & PPE equipment & 54.22 & 60.72 & 18.44 \\
+11n\_pt & Safety gear & 49.54 & 55.38 & 20.19 \\
+11n\_pt & Walking & 50.72 & 55.93 & 19.72 \\
+11n\_onnx & Multiple workers & 51.74 & 61.98 & 19.33 \\
+11n\_onnx & PPE equipment & 77.18 & 130.98 & 12.96 \\
+11n\_onnx & Safety gear & 73.53 & 116.04 & 13.60 \\
+11n\_onnx & Walking & 66.48 & 81.78 & 15.04 \\
+26n\_pt & Multiple workers & 58.07 & 83.79 & 17.22 \\
+26n\_pt & PPE equipment & 83.22 & 165.46 & 12.02 \\
+26n\_pt & Safety gear & 64.00 & 94.70 & 15.62 \\
+26n\_pt & Walking & 81.38 & 172.19 & 12.29 \\
+26n\_onnx & Multiple workers & 70.36 & 119.93 & 14.21 \\
+26n\_onnx & PPE equipment & 71.00 & 105.57 & 14.08 \\
+26n\_onnx & Safety gear & 63.82 & 94.97 & 15.67 \\
+26n\_onnx & Walking & 73.38 & 112.42 & 13.63 \\
+\hline\end{tabular}
+\caption{Historical Week 6 five-class video predict-call measurements (150 sampled frames per row, confidence 0.25). These are separate workloads, not camera-to-backend timings.}
+\label{tab:ch4-video}
+\end{table}

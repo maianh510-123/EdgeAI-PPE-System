@@ -1,0 +1,244 @@
+{
+  "status": "complete",
+  "dataset": {
+    "manifest": "team_exchange/incoming/quoc_hao/hao_week7_9_20261112/handoff/evaluation_manifest.json",
+    "sha256": "279f607da5beca8368c1c836c43da09e9be06b5be0f24ad1150ff80cb5c52009",
+    "verified_images": 208,
+    "note": "Previously reviewed labels with known annotation issues; overlap with November training is unverified."
+  },
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "ultralytics": "8.4.170",
+    "opencv": "5.1.0",
+    "torch_threads": 4
+  },
+  "validation_options": {
+    "device": "cpu",
+    "batch": 1,
+    "workers": 0,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "rect": false,
+    "half": false,
+    "plots": false,
+    "save_json": false,
+    "split": "test",
+    "verbose": false
+  },
+  "tested_imgsz": [
+    640,
+    960
+  ],
+  "models": {
+    "week6_baseline": {
+      "checkpoint": "models/yolo11n/yolo11n_best.pt",
+      "sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "by_imgsz": {
+        "640": {
+          "map50": 0.6493728749796706,
+          "map50_95": 0.3110763394506438,
+          "per_class": {
+            "helmet": {
+              "labeled_boxes": 222,
+              "ap50": 0.8668198681547078,
+              "ap50_95": 0.4584179307534361
+            },
+            "no_helmet": {
+              "labeled_boxes": 49,
+              "ap50": 0.13140082479388515,
+              "ap50_95": 0.03526456807184284
+            },
+            "person": {
+              "labeled_boxes": 271,
+              "ap50": 0.7679044350631832,
+              "ap50_95": 0.3997539305224739
+            },
+            "vest": {
+              "labeled_boxes": 230,
+              "ap50": 0.8459343217893026,
+              "ap50_95": 0.470980394860928
+            },
+            "no_vest": {
+              "labeled_boxes": 58,
+              "ap50": 0.6348049250972745,
+              "ap50_95": 0.19096487304453813
+            }
+          }
+        },
+        "960": {
+          "map50": 0.5391688527620465,
+          "map50_95": 0.21484016051617147,
+          "per_class": {
+            "helmet": {
+              "labeled_boxes": 222,
+              "ap50": 0.8726897633102885,
+              "ap50_95": 0.43838675079129974
+            },
+            "no_helmet": {
+              "labeled_boxes": 49,
+              "ap50": 0.08776615539361121,
+              "ap50_95": 0.020943976933715004
+            },
+            "person": {
+              "labeled_boxes": 271,
+              "ap50": 0.6119817096181268,
+              "ap50_95": 0.21428407259686208
+            },
+            "vest": {
+              "labeled_boxes": 230,
+              "ap50": 0.6594644326313668,
+              "ap50_95": 0.27313335551356877
+            },
+            "no_vest": {
+              "labeled_boxes": 58,
+              "ap50": 0.46394220285683907,
+              "ap50_95": 0.12745264674541165
+            }
+          }
+        }
+      },
+      "training_epoch": null
+    },
+    "november_best": {
+      "checkpoint": "train_27_11_2026/best.pt",
+      "sha256": "c08ec549a6380199b9b8e89a3dcbd0b9a6a5857df444ef1ea86d7459ce73e7b9",
+      "by_imgsz": {
+        "640": {
+          "map50": 0.17189728192610468,
+          "map50_95": 0.046865203328960166,
+          "per_class": {
+            "helmet": {
+              "labeled_boxes": 222,
+              "ap50": 0.35188232677561515,
+              "ap50_95": 0.08177199511373152
+            },
+            "no_helmet": {
+              "labeled_boxes": 49,
+              "ap50": 0.0008522641379784236,
+              "ap50_95": 0.00016843169721499017
+            },
+            "person": {
+              "labeled_boxes": 271,
+              "ap50": 0.2663252629679484,
+              "ap50_95": 0.07750909045186186
+            },
+            "vest": {
+              "labeled_boxes": 230,
+              "ap50": 0.2020306353810341,
+              "ap50_95": 0.06695796577214744
+            },
+            "no_vest": {
+              "labeled_boxes": 58,
+              "ap50": 0.038395920367947305,
+              "ap50_95": 0.007918533609844996
+            }
+          }
+        },
+        "960": {
+          "map50": 0.07943185415143171,
+          "map50_95": 0.019258769844733917,
+          "per_class": {
+            "helmet": {
+              "labeled_boxes": 222,
+              "ap50": 0.28775140885412964,
+              "ap50_95": 0.06913399167598813
+            },
+            "no_helmet": {
+              "labeled_boxes": 49,
+              "ap50": 0.0002606592834961066,
+              "ap50_95": 3.057856372867203e-05
+            },
+            "person": {
+              "labeled_boxes": 271,
+              "ap50": 0.05785901886297652,
+              "ap50_95": 0.015521200119709125
+            },
+            "vest": {
+              "labeled_boxes": 230,
+              "ap50": 0.03729842887437865,
+              "ap50_95": 0.009112001682312819
+            },
+            "no_vest": {
+              "labeled_boxes": 58,
+              "ap50": 0.013989754882177605,
+              "ap50_95": 0.0024960771819308213
+            }
+          }
+        }
+      },
+      "training_epoch": 11
+    },
+    "november_epoch50": {
+      "checkpoint": "train_27_11_2026/resume_latest.pt",
+      "sha256": "7798459bd85160b14be70d86ff7e79af827d2dd82dd078f4189876573fa110c2",
+      "by_imgsz": {
+        "640": {
+          "map50": 0.14999651324510654,
+          "map50_95": 0.03586302212739146,
+          "per_class": {
+            "helmet": {
+              "labeled_boxes": 222,
+              "ap50": 0.27829494333808685,
+              "ap50_95": 0.06043734260907242
+            },
+            "no_helmet": {
+              "labeled_boxes": 49,
+              "ap50": 0.0006097560975609756,
+              "ap50_95": 0.00024390243902439024
+            },
+            "person": {
+              "labeled_boxes": 271,
+              "ap50": 0.27573061546821415,
+              "ap50_95": 0.07223966249052631
+            },
+            "vest": {
+              "labeled_boxes": 230,
+              "ap50": 0.15873059119206498,
+              "ap50_95": 0.03758883330999205
+            },
+            "no_vest": {
+              "labeled_boxes": 58,
+              "ap50": 0.03661666012960579,
+              "ap50_95": 0.008805369788342112
+            }
+          }
+        },
+        "960": {
+          "map50": 0.09270273373714301,
+          "map50_95": 0.020933485583727752,
+          "per_class": {
+            "helmet": {
+              "labeled_boxes": 222,
+              "ap50": 0.3136683890704885,
+              "ap50_95": 0.06988582846936821
+            },
+            "no_helmet": {
+              "labeled_boxes": 49,
+              "ap50": 0.0,
+              "ap50_95": 0.0
+            },
+            "person": {
+              "labeled_boxes": 271,
+              "ap50": 0.0890160994095173,
+              "ap50_95": 0.02322884484344927
+            },
+            "vest": {
+              "labeled_boxes": 230,
+              "ap50": 0.03875257596718931,
+              "ap50_95": 0.00856767376519722
+            },
+            "no_vest": {
+              "labeled_boxes": 58,
+              "ap50": 0.02207660423851992,
+              "ap50_95": 0.002985080840624079
+            }
+          }
+        }
+      },
+      "training_epoch": 50
+    }
+  }
+}

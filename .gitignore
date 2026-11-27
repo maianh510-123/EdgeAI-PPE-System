@@ -12,6 +12,8 @@ htmlcov/
 build/
 dist/
 .cache/
+/docs/reports/week10/tmp/
+/docs/reports/week10/sources/drive_week*.txt
 
 # Local settings and OS files
 .env
@@ -77,6 +79,8 @@ Thumbs.db
 /experiments/**/*.jpg
 /experiments/**/*.jpeg
 /experiments/**/*.png
+/train_27_11_2026/DATA/
+/train_27_11_2026/results/
 
 # Live agent mailbox/status is local; its protocol and directory markers are shared
 /docs/agents/messages/*

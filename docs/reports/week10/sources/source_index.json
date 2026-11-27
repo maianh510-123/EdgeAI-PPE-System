@@ -1,0 +1,35 @@
+{
+  "reviewed": "2026-11-19",
+  "sources": [
+    {
+      "title": "DACN_Week7.pdf",
+      "url": "https://drive.google.com/file/d/1vG1_KSC9E9tr5r3fP73SBj2doYHC5Dd4/view",
+      "use": "Chapter 1 baseline, runtime tuning, recall and edge comparison; sections 2.6-2.9 calibration and proposed gates",
+      "snapshot": "drive_week7.txt"
+    },
+    {
+      "title": "MỤC TIÊU",
+      "url": "https://docs.google.com/document/d/1JHaKzk-EBUxBuKzCoYHWafugA0D_4xaf9Tom_tRY49w/edit",
+      "use": "Dated Week 10 Chapter 4 assignment and 20 November draft deadline",
+      "snapshot": "drive_week10_objectives_excerpt.txt"
+    },
+    {
+      "title": "DACN_Week4.pdf",
+      "url": "https://drive.google.com/file/d/1I0_sHixAXUds6bfm_ATXR-iNuSycA3Ld/view",
+      "use": "Historical Table 2 isolated-resource measurements",
+      "snapshot": "drive_week4_table2_excerpt.txt"
+    },
+    {
+      "title": "DACN_Week5.pdf",
+      "url": "https://drive.google.com/file/d/1pU7oFZVbXiy308Uc_lbq8Eo8plWHVUm5/view",
+      "use": "Historical ONNX CPU configuration cross-check; local raw data owns numerical table"
+    },
+    {
+      "title": "PLAN_EdgeAI_PPE",
+      "url": "https://docs.google.com/spreadsheets/d/1hUyVOPZTcKamY60zhPYMMX1hk2m9tqUQ-hDf_Fv_D-A/edit",
+      "use": "Separate 15-week schedule differs from dated MỤC TIÊU; not used to override user's Week 10 assignment"
+    }
+  ],
+  "precision_note": "Standalone FP3 wording was not found in reviewed reports; new chapter explicitly corrects user's note to FP32.",
+  "drive_writes": "None"
+}

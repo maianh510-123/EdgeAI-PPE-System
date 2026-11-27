@@ -1,0 +1,13 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+FP32 case & CPU \% & Mean RSS MiB & Peak RSS MiB & File MiB \\
+\hline
+11n auto & 396.9 & 350.5 & 376.4 & 10.08 \\
+26n auto & 396.6 & 328.4 & 379.0 & 9.30 \\
+11n four threads & 397.9 & 355.6 & 377.1 & 10.08 \\
+\hline\end{tabular}
+\caption{Process resources and ONNX file sizes for the same software configurations. RSS includes the decoded corpus; peak RSS is sampled.}
+\label{tab:ch4-resources}
+\end{table}

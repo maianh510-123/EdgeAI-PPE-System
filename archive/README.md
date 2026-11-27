@@ -7,3 +7,6 @@ location for active scripts, current datasets or new test results.
 `legacy/code/` was the unused root code folder and contained only `.DS_Store`.
 The Git migration recovery snapshot remains separately in `.migration-backups/`.
 Received packages belong in `team_exchange/incoming/`, not here.
+
+The November 27 retired files are also backed up in **iCloud Drive →
+EdgeAI-PPE-System Archive → 2026-11-27**. See the [cleanup and restore notes](../docs/workspace/CLEANUP_2026-11-27.md) for its contents and SHA-256.
