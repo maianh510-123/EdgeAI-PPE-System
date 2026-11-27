@@ -1,0 +1,8 @@
+{
+  "run_id": "yolo11n_colab_20261126_214609_224493",
+  "source_completed_epochs": 6,
+  "target_epochs": 50,
+  "batch": 16,
+  "imgsz": 960,
+  "gpu": "Tesla T4"
+}
