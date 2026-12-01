@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#07080a">
+  <meta name="description" content="Personal protective equipment monitoring dashboard for the Edge AI PPE project.">
+  <title>An Phúc — PPE Monitoring</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./backend.js"></script>
+  <script defer src="./access.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#content">Skip to main content</a>
+  <main id="signin" hidden class="auth-screen"><form id="login-form" class="panel access-panel"><strong>An Phúc</strong><h1>Sign in</h1><label>Username<input name="name" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button class="button primary">Sign in</button><p role="status" id="login-message"></p></form></main>
+  <div class="shell" hidden>
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation">
+      <a class="brand" href="#overview" aria-label="An Phúc"><span class="brand-icon" data-i="brand"></span><span class="brand-label">An Phúc</span></a>
+      <div class="site-card"><span class="site-icon" data-i="building"></span><span><strong>An Phúc</strong><small>Edge AI PPE</small></span></div>
+      <div class="nav-label">Operations</div>
+      <nav id="nav">
+        <a href="#overview" data-page="overview" data-short="Overview" aria-label="Overview" title="Overview"><span data-i="grid"></span><span class="nav-text">Overview</span></a>
+        <a href="#events" data-page="events" data-short="Events" aria-label="PPE Violations" title="PPE Violations"><span data-i="shield"></span><span class="nav-text">PPE Violations</span> <span class="nav-count" id="nav-count"></span></a>
+        <a href="#cameras" data-page="cameras" data-short="Devices" aria-label="Cameras &amp; Devices" title="Cameras &amp; Devices"><span data-i="video"></span><span class="nav-text">Cameras &amp; Devices</span></a>
+        <div class="nav-label">Analytics</div>
+        <a href="#reports" data-page="reports" data-short="Reports" aria-label="Reports" title="Reports"><span data-i="chart"></span><span class="nav-text">Reports</span></a>
+        <a hidden data-admin href="#accounts" data-page="accounts" data-short="Users" title="Users & Access"><span data-i="shield"></span><span class="nav-text">Users &amp; Access</span></a>
+        <a data-admin href="#transmission" data-page="transmission" data-short="Delivery" aria-label="Event Delivery" title="Event Delivery"><span data-i="queue"></span><span class="nav-text">Event Delivery</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="profile"><span class="avatar">ST</span><div><strong>Safety Team</strong><small>An Phúc</small></div></div>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div class="breadcrumb"><button class="icon-button sidebar-toggle" type="button" id="menu" aria-controls="sidebar" aria-label="Collapse sidebar" aria-expanded="true" data-i="sidebar"></button><span class="top-brand">An Phúc</span><strong id="crumb">Overview</strong></div>
+        <div class="top-actions"><button hidden id="logout" class="button">Sign out</button><span class="demo-note">Simulation</span><div class="top-time"><span data-i="calendar"></span><time datetime="2026-11-19">19 Nov 2026</time></div><button type="button" class="icon-button bell" id="alerts" aria-label="View unreviewed violations"><span data-i="bell"></span><span>Alerts</span><i></i></button></div>
+      </header>
+      <main id="content" tabindex="-1"></main>
+    </div>
+  </div>
+  <dialog id="detail" aria-labelledby="detail-title"></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

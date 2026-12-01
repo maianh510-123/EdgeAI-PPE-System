@@ -1,0 +1,27 @@
+{
+  "as_of": "2026-11-19",
+  "events": [
+    {
+      "id": "PPE-TEST-001",
+      "day": "2026-11-19",
+      "time": "09:15:27",
+      "cam": "CAM-01",
+      "kind": "no_helmet",
+      "confidence": 0.94,
+      "status": "pending",
+      "delivery": "ack",
+      "note": "Example API event"
+    },
+    {
+      "id": "PPE-TEST-002",
+      "day": "2026-11-19",
+      "time": "11:32:10",
+      "cam": "CAM-02",
+      "kind": "no_vest",
+      "confidence": 0.89,
+      "status": "confirmed",
+      "delivery": "buffered",
+      "note": ""
+    }
+  ]
+}
