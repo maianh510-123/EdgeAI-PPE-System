@@ -1,0 +1,23 @@
+{
+  "note": "These existing tracked paths match local-only patterns. They were not untracked, deleted or removed from history. Counts use the current Git index.",
+  "total": 3193,
+  "by_top_level": {
+    "handoff_to_maianh": 6,
+    "ppe-research": 3185,
+    "week6_5class_full_20261105": 2
+  },
+  "examples": [
+    "handoff_to_maianh/week6_5class_full_20261105/yolo11n_best.onnx",
+    "handoff_to_maianh/week6_5class_full_20261105/yolo11n_best.pt",
+    "handoff_to_maianh/week6_5class_full_20261105/yolo26n_best.onnx",
+    "handoff_to_maianh/week6_5class_full_20261105/yolo26n_best.pt",
+    "handoff_to_maianh/yolo11n_best.onnx",
+    "handoff_to_maianh/yolo26n_best.onnx",
+    "ppe-research/datasets/construction-ppe/LICENSE",
+    "ppe-research/datasets/construction-ppe/data.yaml",
+    "ppe-research/datasets/construction-ppe/images/test/image1.jpeg",
+    "ppe-research/datasets/construction-ppe/images/test/image10.jpeg",
+    "ppe-research/datasets/construction-ppe/images/test/image1003.jpg",
+    "ppe-research/datasets/construction-ppe/images/test/image1007.jpg"
+  ]
+}

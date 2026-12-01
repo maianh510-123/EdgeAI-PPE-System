@@ -1,0 +1,3 @@
+model,calls,warmups,threads,mean_ms,p95_ms,derived_fps,source
+yolo11n,60,10,4,22.397030649972294,24.23443604866406,44.64877579659146,team_exchange/incoming/quoc_hao/week6_5class_full_20261105/yolo11n_cpu_benchmark.json
+yolo26n,60,10,4,23.632598016987078,25.987127400276222,42.31443361754816,team_exchange/incoming/quoc_hao/week6_5class_full_20261105/yolo26n_cpu_benchmark.json

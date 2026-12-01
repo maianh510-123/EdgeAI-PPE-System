@@ -1,0 +1,31 @@
+{
+  "model_set": "week6-5class",
+  "models": [
+    {
+      "model": "yolo11n",
+      "active_pt": "models/yolo11n/yolo11n_best.pt",
+      "active_onnx": "models/yolo11n/yolo11n_best.onnx",
+      "backup": "models/yolo11n/legacy_11class",
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      }
+    },
+    {
+      "model": "yolo26n",
+      "active_pt": "models/yolo26n/yolo26n_best.pt",
+      "active_onnx": "models/yolo26n/yolo26n_best.onnx",
+      "backup": "models/yolo26n/legacy_11class",
+      "class_names": {
+        "0": "helmet",
+        "1": "no_helmet",
+        "2": "person",
+        "3": "vest",
+        "4": "no_vest"
+      }
+    }
+  ]
+}

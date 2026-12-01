@@ -1,0 +1,566 @@
+[
+  {
+    "path": "datasets/construction-ppe/images/test/image1.jpeg",
+    "sha256": "fc1c0ef16712655f3eda7f709141d980b7e1deab06c18b4a4cea51eff7a403db"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image10.jpeg",
+    "sha256": "ae293c38ac2c443941b7c35f3821204c496da86cdd27a0ee7a3373b862f7ef9d"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1003.jpg",
+    "sha256": "132e642eeaa562bab24041d09be4826644b2a3b3e09d47a72e45596a0bdc6fd1"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1007.jpg",
+    "sha256": "ae8c8e6d469d0d97b0ed1cbb23f877c678255ef115f6d8a54bd563ffafef51e7"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1009.jpg",
+    "sha256": "6e18fcd07f54e1957cd224f0b50620fc5854c158e2cdc036ea1f457ead1e2949"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1014.jpg",
+    "sha256": "78d9ba7fc58a93e0bbbfc6bb6277071654809fa960960951b9b32327290b672b"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1019.jpg",
+    "sha256": "8e8d10e08fd6294ebd35112209d2c26981f96019766eada244a2ccd4517fbc66"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1023.jpg",
+    "sha256": "3eecfcad3555403ef85b9ace3e28796d5c216804986950e9777d4de6e9647fc8"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1037.jpeg",
+    "sha256": "6c450b2f0d7642b79f95f1568c6699242e5541a3ef666bd2569a609178f5c070"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1065.jpg",
+    "sha256": "e53bbc1f867306c241162d24e3f402c17664187b57b60c84f27e1f417b54d110"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1074.jpg",
+    "sha256": "93f57c0b653474740b82638024f0ae8b0ecbb68f2eb89d09fdbf68cc7298abc6"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1076.jpg",
+    "sha256": "2ecb59ad18c49a4f7bc8c35ef79006351121588e8af792847d217b2b53fec72e"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1088.jpg",
+    "sha256": "14a41d47a6791fc5a39a6c930d64a77609ff539d54c3612f2cb05920ca2b060a"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1089.jpg",
+    "sha256": "be5fa8295614f473d62005a25d5ac93c668ad02d99173741b594a332ff691640"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image110.jpg",
+    "sha256": "ae0ec0d11b3a028cb284aea9af2f9bdbe3abf8eaacecfd8d6fdbb4beb09f1663"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1111.jpg",
+    "sha256": "4cf4cea617e7badd64c68c03a6c20df67f1c33800d8531feed3f74f52c53cb27"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1114.jpg",
+    "sha256": "50b781de0ab7e6a48a253a32e71092a15fad19e50f3b1721a9d088bdf2c996e2"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1120.jpg",
+    "sha256": "62da23924d7de45be49cf4eecfc8b8aa3a51901e3794320a63e95b13f17b2482"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1125.jpg",
+    "sha256": "ee1a3255b9c4facffddfd09b37d1b837bf383fccb46215685bbf447d83318314"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1132.jpg",
+    "sha256": "eba55f595c70a0f4eb5d5ad8eb24309526a3478961bde04cdffd42013cb3d49c"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1133.jpg",
+    "sha256": "060258f5709aa420d2997e52dd74e39d10c0b7e557fec102c265189122cc5470"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1139.jpg",
+    "sha256": "37c3d6d3e7fc3eca2315f1734efc5eef32142a1ed9644515f35b6c8fbe45c94b"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1145.jpg",
+    "sha256": "9d0817c5664de792b7597489828da731fbeff4efeaf800c99a31529dfeca4b98"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1152.jpg",
+    "sha256": "47dbd51995e1a4e015772599c2e8621fb7ac16ba27671cfc2ca4d16b0841d0be"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image116.jpg",
+    "sha256": "4c51d70924d06f97109d2f18dca18b5bf671b44b2e7657929e86960ea0ad90a7"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1178.jpg",
+    "sha256": "3bc28965fa683bc4690d79b31d3622da7cf658096b40df6a8565ab55aca7a077"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1205.jpg",
+    "sha256": "2575f828d948ccea69838fa7b0b7c9411e1f14cace4a93b6f3b4243b6190fc7c"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image122.jpeg",
+    "sha256": "b26f6bfa9fa36605c1dd87a6a637e31e5af3abd91e6ceff99b7ca1f0805a0f8a"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1229.jpg",
+    "sha256": "961267191ce57b3075124016aaea9158b26ae2364a78a7bed725695f5b1f739f"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1231.jpg",
+    "sha256": "df1126344001803e77ccceacfd6fa13ce06454b01803e71aa63a10790fda0bbc"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1235.jpg",
+    "sha256": "f5b127f1c78c8be9b116ad7446edaeb7d7cc8e39150dc27252c698f3fcb377e8"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1239.jpg",
+    "sha256": "fccc8b72fa6dab487cf92349fbcf36154690f0abbba61c4981496714fb318a41"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1252.jpg",
+    "sha256": "f047d86f95a0cfd403261fab3e404ded260eb44fd7743db23ea9f9071816ae57"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1256.jpg",
+    "sha256": "f8a3ef82ced85b2d2871ee9bb61091aaa953479b16e8cd6c0a7e2b017b275c6f"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1264.jpg",
+    "sha256": "0032ffc707c407bda80b804124b1f4e782320da56e4c8e2e81b1c477abf9f244"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1270.jpg",
+    "sha256": "aa31be89e67425278e467066c0098a5e116d06efdb5cd02aec87103172fdbf58"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1276.jpg",
+    "sha256": "56ea183ba10900f34a9d63bee84ef590096b09a2b914bb841337f700e0856d31"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1292.jpg",
+    "sha256": "c5254b380ad09b4264ab73a5b04d36732fd30a59a992c7aa182401bcc8c062cb"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1293.jpg",
+    "sha256": "1f77c61e13720d60903df26b7a85d8c3a0d7aac020ebb0796eae359ea5b7d58a"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1306.jpg",
+    "sha256": "c721d70e91cb39cc23addd34bf59df64a27df9b20d7cd58eae12fe884b568832"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1330.jpg",
+    "sha256": "3e396ea9d7f889ff0067fcf3b63dd6530d1812563ca20704558d6ff5a342747e"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1331.jpg",
+    "sha256": "a7731ba2d930e24b9c07ee2507ed89c5804bf6952c4faf077ed47d2a6a62ebf0"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1332.jpg",
+    "sha256": "14bbccfc5d146b3f6ee06c644852adaa0eae0e354708a97bf775effcaca8843c"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1344.jpg",
+    "sha256": "671c488acdff1e89af2873edaba15c02d299a012cbddbe3a43a839eabef44139"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1354.jpg",
+    "sha256": "747dfa68bd8dc81d91fb76a0b38711d85cce47871f12b5fb8b8cc7b8f9ba192e"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image140.jpg",
+    "sha256": "4b1cb3bd2ae77ebaa914039eb0a8722535954247f18cabe2aa3303851112b0d2"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image1406.jpg",
+    "sha256": "722fe3b3eec76a2cae402895d44a96c0d4758c4735942e0c27cc95fc271ef8d8"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image149.jpg",
+    "sha256": "a805f719d008fa6baf35f8229e1ad35c77d431b996149ba63330651a4fa37aef"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image150.jpg",
+    "sha256": "f3e512ff521ceeceb27fd43816e35b9c49f736835e7b7a66f9e37769ab523c47"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image160.jpg",
+    "sha256": "08c5a64df7439897ae585bc16676de65d586143280883c990b19d851bea66bf4"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image161.jpg",
+    "sha256": "94ef6560070c057240bd39565a53c4acbe11946ad85d01b7843f80862276b461"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image167.jpg",
+    "sha256": "6be703e91675f34ecf6a0620010773b972430fcdf23c0d8ffbbce6b53da3efc9"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image168.jpg",
+    "sha256": "35e830fec2c16d7fb1c81c9edcc6ca886c70dab9639f242d3b1fe0b46064d769"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image169.jpg",
+    "sha256": "9d87ea34191722dfe5760d9ebdeea0c6bd6dc931813aef0ce0507a15082dae85"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image180.jpg",
+    "sha256": "3ba0b07055376f71e0a3b15e2c1fd2e02ceadbc664d20313f178ebd73918057f"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image182.jpg",
+    "sha256": "d2ae0fc65098c16b950c03c1b96eef5988520dc2e27b437a5b6f726c007310eb"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image190.jpg",
+    "sha256": "21c717b3164c3b0efe9f31f9b8cecdc7a38fa7047e4d133bbde035ccd9a447e9"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image207.jpg",
+    "sha256": "79c93d7f1268ff9c73efdc4c9fb3206a40a6bcc5eae8e46d734d389b65683f07"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image225.jpg",
+    "sha256": "7a2994e48f0567402b6b1941a9c3ca5f43e991914f49453e07caeaf0960f6797"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image231.jpg",
+    "sha256": "b0f3010eead0c97684e5c74ea7a25a802813fa643aee68d3c6679124bbe187bd"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image241.jpg",
+    "sha256": "7ff8a9fe6423124551f96a2f8230aceace49d2198609a031169075ebea0ed722"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image257.jpg",
+    "sha256": "84aba63c6f77747e84a12b250127eee7838e76aec251f5dde884c1b78960fbdf"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image271.jpg",
+    "sha256": "6625588378f513b56fb2c561ae5b5deb596481311d289d575016c9a07e3d3176"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image287.jpg",
+    "sha256": "28d04a3266f299f683e5877aed4b4460b97bac4a6445a8eff334d053d5ec3eef"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image296.jpg",
+    "sha256": "322b63f69a10a00e4b4592d106c83a61b758d43cebca40c90144f92ca7b258bd"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image324.jpg",
+    "sha256": "1fa2528fa5a2be45290397ff1cc81e1b9292cd0f04254393aaf28c8ddc30e65a"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image345.jpg",
+    "sha256": "39dfef8b8a4c895ad7be63812e8807ca094cbcae442801f29800eb2e8a19fae7"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image350.jpg",
+    "sha256": "c5c6f43a821cfc8984aa18e97bd1db79a42eb1f8f7b3fafbb676078cce054239"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image361.jpg",
+    "sha256": "1bc33eff291c3a32c919b29cb3c4e45b6882bb30e0d63f13d83591af955a34a6"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image381.jpg",
+    "sha256": "44104eaa459d34614c1bf107b4574089c0d6a063d1dbb893df2496059a2c22ec"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image389.jpg",
+    "sha256": "c14c88cd2309ecb17d24f55c7fe14bd90e66cd62966eed82ab44d866f1cca69c"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image393.jpg",
+    "sha256": "e31010f18d73bb947a30003a2bf18e20819013afb626bda06ecf252c114a2d54"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image40.jpg",
+    "sha256": "9829e94cd701d2de33d3f3817c72a4937ceccb0298d31e85a93ff164afb3f0fc"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image401.jpg",
+    "sha256": "9bf120a9e1d18aaaa736151a896633607942e399d0e842c2b987dbedba3e65e0"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image423.jpg",
+    "sha256": "a9f89253b5087733a87b7f242d8183c26f331cab59f7b94744d86876d54da327"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image431.jpg",
+    "sha256": "b489dcdab81b5c9753b233a2a16243cc4a906446cee46ada7d2fd88ea2ed143e"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image441.jpg",
+    "sha256": "cadb00858d36ca39dd0d70081768cc25b5fb82d75315d26ca5d89889ea4fa91e"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image444.jpg",
+    "sha256": "21db04b8dbc87a9987f72a45d2320427363207a5544eaf6a20dcd599cb0be3e4"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image450.jpg",
+    "sha256": "ce1f9ecdbe95834edb4ec2f960413d1b13643421a817286b2291f3b03becca6b"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image459.jpg",
+    "sha256": "7e4557a2239a15d72a85233b5bbd4bdc0cb79e2ac70ba5c327acba2882d1956e"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image460.jpg",
+    "sha256": "7b277480250befa84404541bc82447dc18ad7b811b5266e3b8473b11e0c354b3"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image462.jpg",
+    "sha256": "ad5523e79058bc801d502aba6fe4f84b1a0278fade165af45f5fa92968c35918"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image470.jpeg",
+    "sha256": "a7448ecea20d5f5b28105290d5a30d5918d5ed83bd6cee295dc0bd45b4461069"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image481.jpg",
+    "sha256": "d47aed162c364dc636806cfde47e75bc4613a912b9eeb26c413e7476dc029e6d"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image484.jpg",
+    "sha256": "1a52958284efc66705ede0e98d9ae1ece0cd9e1f3bc457784204c7865367f965"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image502.jpg",
+    "sha256": "13f7505d5e5cdeb66f787ca0147ec77b267a69bdf8113fc441d4dc4e99e902d8"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image517.jpg",
+    "sha256": "c6f92164cdcd763fceffc955cdb533e46704cb987c99d582ade3048a4791d948"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image533.jpg",
+    "sha256": "36f5688768be47d4d3b5cde38ef564424f3bf0f9e5dbdce74cef5be1d93c0188"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image535.jpg",
+    "sha256": "ca90910b42c9e8d6b1cde9f64a26e3b47a610589706e8ae8b40eb9f4081117d4"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image536.jpg",
+    "sha256": "fdb475c889db3fb651b8a79222c1ed7d54575b5189109476b3b41e0dd12fbbb7"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image537.jpg",
+    "sha256": "6a6d47d0c44b00b16dde3e7e763574d69aa42f255767886012b810e70c3220d6"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image538.jpg",
+    "sha256": "af04552d1aeb177c85188df628c7d751ffbd35358e9f8b8e9418cf1d74124e39"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image541.jpg",
+    "sha256": "cbb5d98b6d11aafcd5ed6d1b5044ae597b5f2ca02fea1fa06c76ef50a5785565"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image548.jpg",
+    "sha256": "c021147be3bac51ab4b170af7340551e96bbd4ad4f6f7d278a7d515c29ffb5b4"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image550.jpg",
+    "sha256": "173f1aec66c2bc1d4e39daead89235d60ac4f413445bb9a71929d8987050a53f"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image58.jpeg",
+    "sha256": "a0abc2f161d8e19dae318a33f67ed34e39d23623b7d3119539fe74b55aec54e5"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image585.jpg",
+    "sha256": "f8c441fa6736775e14ed25ec528c11af3b5a3df3596f4a16631ebcbb482b1c68"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image6.jpeg",
+    "sha256": "52e331bb290b8638a258bee3848e74365fa76c97d79142fb926a119ac75dd518"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image611.jpg",
+    "sha256": "49810a97d9f6852a15d65a7a555fa35ed246e2c829bb6931b7e6cc51754e27c6"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image612.jpg",
+    "sha256": "cb5db1a408015bf3f2ed0fcf7a363442150ffdf8aa5367b906578ed151ca7bd8"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image616.jpg",
+    "sha256": "6a811bbb0f92163ad3d906f194defbb87ba026074a14b2382cb6f02d85c025a4"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image619.jpeg",
+    "sha256": "b3b6ae4999cbf5ca17fec984caddc4746b28197aa4f2cb11f087769ce55c7dfc"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image63.jpg",
+    "sha256": "e6bb72c4ff48849c6394d618f7c52d8f448eae999016ac93b2788eaf021b5952"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image633.jpg",
+    "sha256": "a34105b62fd6d4e7dc022909742ecf59b852f0c5d76243e8605a0ed1a9601ac8"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image694.jpeg",
+    "sha256": "2e3d6ef3d607e57be2b67dc4cae4483cc9b17f346ff6e0b9617c0e85f359f73f"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image696.jpg",
+    "sha256": "9975dcef1740385700230e05915d2b8f4a09a92f6ed7576188ab55f48ae25896"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image70.jpeg",
+    "sha256": "c91669fa0f30767b1c5ed32b5b1c8a86b4adab946c2d34d8a4abb56fd5954653"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image700.jpeg",
+    "sha256": "76f9953df2ef273bbf1f3e028fee10356ffd1347ed939c9a115c9ead9ae59624"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image708.jpg",
+    "sha256": "169e2eca47acc9fcfa05815d738a1ccd3e0317dd346897c98c933216df68236a"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image714.jpeg",
+    "sha256": "0abe1730be3da9a15120631ee41a8c3ed7fe66584af691df4d0c30080cc96932"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image718.jpg",
+    "sha256": "96d8172e6ca17af35cbbdca134ab4376beee74c5479ddaa0d46e31221d94a3f7"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image722.jpeg",
+    "sha256": "501bebc45d38235c54241c27eea03874b6d7373084f430643348848f7a0da1db"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image739.jpeg",
+    "sha256": "6d0c6623d2dc44dbf6373dc244088e8bdeac25728483215cf99c7f729820dcd3"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image758.jpg",
+    "sha256": "eab66da6fff3e8a48979c8c827a8408ef354d4309bcdba41b5fa8387b7fdab38"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image772.jpg",
+    "sha256": "7a47f39152c664d2c76746494a291b853f6a20ef33ec73b12eb7f394a0bd92dc"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image779.jpg",
+    "sha256": "16354557e49aba8bb870c0ffa9f293ea836f08c2282b30d5444bab32b0e19f61"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image787.jpg",
+    "sha256": "65d6d42c613fe2c5a1968ff30f7f3eee0a92045f2874b3e1f7097aa124203f08"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image796.jpg",
+    "sha256": "fa6f4ed75a4c4576d059821cf6950c70365685fab924a04d963b62c69ed49813"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image805.jpg",
+    "sha256": "d515b45cbb1b9ea9f022fc31aad05421b538794e654b4829dc8a73f0e507d8fd"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image810.jpg",
+    "sha256": "1112220834864b909cdf4916b51ad54d797869294a41e0cbf48e5d38c46f4977"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image825.jpg",
+    "sha256": "3593c84ffbf7249539aaaa1af46596f2b3a0b92657817a144a1864a99b0e6027"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image834.jpg",
+    "sha256": "26929b3beed1c328ae6a38d874612575fd88f900649647696ac31e85f21d707b"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image846.jpg",
+    "sha256": "37851e8ff9dea123e31fdee8a33c22ef8d7b2543963cfeb11d7a633ace007f25"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image860.jpg",
+    "sha256": "27423bcd79c730e329d30310b92946598e3a6235bf5cdd23338e248d635c0f3c"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image884.jpg",
+    "sha256": "cd3a462328ab67c6915c75ce7a0bbaf8aa172dd2e92128fcd66f28b4ebe41e7b"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image905.jpg",
+    "sha256": "e302f5d16695fff9cfd89f0980ce7cc5c76e81de1b09116b10c5d417f0ffa843"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image910.jpg",
+    "sha256": "77854ca2719c39927ec095ab13a78e87b928cc3afa3c6bb76500eeab12fb0b95"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image913.jpg",
+    "sha256": "d42c645672ea42b583f93bca3189f24a0fd8d3d2cd290f7cdf266ae8680cfe51"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image921.jpg",
+    "sha256": "5e33b0471b604355d8e5f77e912c1229a25ea95dbb153eab31c3d910471e5115"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image922.jpg",
+    "sha256": "3dca755f1adda124e6a2ee4d5c0231798b1c9a389f6a32ac8abfbeaeefd3fd72"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image923.jpg",
+    "sha256": "4d1a74236ab978ffec14bb333c5ef6aad3fa806f4417bba1a76d14d519222ecb"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image927.jpg",
+    "sha256": "3c23def20387ad83cc3f410f89910755c7cea9af05f941053623e7d336292e47"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image934.jpg",
+    "sha256": "0d78ba7db328800407b17690037ab53a1a3b6995a0217c491dba0dcca11d094d"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image935.jpg",
+    "sha256": "623eb666a030520b56fe667d6c4c124a3e1e2b861ae5b253ed3ad5930a52c083"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image943.jpg",
+    "sha256": "9c3c59301618682d15a62d0bb44e5d81b6965787070df8be8c7725b9a31c1e1a"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image956.jpg",
+    "sha256": "9774b409d85c182dd40b97662485178dbb6a2f0f2615ac602e6e0c5111e31698"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image965.jpg",
+    "sha256": "ede7fc001c1f63e18ac40d7cf567a213bebc85e39dad365de3b1396c7aa2e69b"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image979.jpg",
+    "sha256": "bc957741ce7504c432b512e3b8ff89ab5668b3a90387bc3c1b252d7d317e73a6"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image98.jpg",
+    "sha256": "949b9c1a89d81110a4280c3a74bab19f8a42c1c61f936ec2ddde7fbe8eb3c252"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image987.jpg",
+    "sha256": "d4cba8bc6f37a638b282253904bd19164682371a7fcef759a20a707e24b98898"
+  },
+  {
+    "path": "datasets/construction-ppe/images/test/image999.jpg",
+    "sha256": "7a962fbadbf7d1a9e1939741cc85e4615674cb365eb9d25cab2a969057f4124c"
+  }
+]

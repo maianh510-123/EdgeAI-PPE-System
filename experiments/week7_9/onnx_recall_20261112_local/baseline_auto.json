@@ -1,0 +1,60 @@
+{
+  "case": "baseline_auto",
+  "intra_op_threads": 0,
+  "images": 208,
+  "metrics": {
+    "helmet": {
+      "tp": 188,
+      "fp": 69,
+      "fn": 34,
+      "positives": 222,
+      "recall": 0.8468468468468469,
+      "precision": 0.7315175097276264
+    },
+    "no_helmet": {
+      "tp": 10,
+      "fp": 29,
+      "fn": 39,
+      "positives": 49,
+      "recall": 0.20408163265306123,
+      "precision": 0.2564102564102564
+    },
+    "person": {
+      "tp": 238,
+      "fp": 136,
+      "fn": 33,
+      "positives": 271,
+      "recall": 0.8782287822878229,
+      "precision": 0.6363636363636364
+    },
+    "vest": {
+      "tp": 204,
+      "fp": 119,
+      "fn": 26,
+      "positives": 230,
+      "recall": 0.8869565217391304,
+      "precision": 0.631578947368421
+    },
+    "no_vest": {
+      "tp": 42,
+      "fp": 40,
+      "fn": 16,
+      "positives": 58,
+      "recall": 0.7241379310344828,
+      "precision": 0.5121951219512195
+    }
+  },
+  "predictions_sha256": "91b927e013a3baf836dbd08a3b8d4457b3d6fcfc84bd498b5debe02ba714552b",
+  "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+  "providers": [
+    "CPUExecutionProvider"
+  ],
+  "environment": {
+    "python": "3.14.0 (main, Oct  7 2025, 09:34:52) [Clang 17.0.0 (clang-1700.0.13.3)]",
+    "platform": "macOS-27.2.1-arm64-arm-64bit-Mach-O",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.4",
+    "opencv": "5.0.0"
+  },
+  "completed_at": "2026-11-12T11:56:56.018074+00:00"
+}

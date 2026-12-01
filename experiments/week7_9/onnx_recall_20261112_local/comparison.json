@@ -1,0 +1,52 @@
+{
+  "images": 208,
+  "comparison": [
+    {
+      "class": "no_helmet",
+      "positives": 49,
+      "baseline": {
+        "tp": 10,
+        "fp": 29,
+        "fn": 39,
+        "positives": 49,
+        "recall": 0.20408163265306123,
+        "precision": 0.2564102564102564
+      },
+      "candidate": {
+        "tp": 10,
+        "fp": 29,
+        "fn": 39,
+        "positives": 49,
+        "recall": 0.20408163265306123,
+        "precision": 0.2564102564102564
+      },
+      "delta_pp": 0.0,
+      "decision": "pending team agreement on limits"
+    },
+    {
+      "class": "no_vest",
+      "positives": 58,
+      "baseline": {
+        "tp": 42,
+        "fp": 40,
+        "fn": 16,
+        "positives": 58,
+        "recall": 0.7241379310344828,
+        "precision": 0.5121951219512195
+      },
+      "candidate": {
+        "tp": 42,
+        "fp": 40,
+        "fn": 16,
+        "positives": 58,
+        "recall": 0.7241379310344828,
+        "precision": 0.5121951219512195
+      },
+      "delta_pp": 0.0,
+      "decision": "pending team agreement on limits"
+    }
+  ],
+  "predictions_identical": true,
+  "acceptance": "pending team agreement",
+  "scope": "Recall against original research labels; known annotation issues; previously reviewed test split; Mac software result."
+}

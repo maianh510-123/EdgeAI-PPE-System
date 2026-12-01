@@ -1,0 +1,100 @@
+======================================================================
+PYTORCH FP32 SOFTWARE BASELINE
+======================================================================
+Execution device: mps
+Input resolution: 640 x 640
+Batch size: 1
+Warm-up runs: 20
+Test images: 141
+Repeats: 3
+Total measured inferences per model: 423
+
+
+======================================================================
+YOLO11n
+======================================================================
+Checkpoint: ./code/yolo11n_best.pt
+Checkpoint size: 5.21 MB
+Model dtype: torch.float32
+Device: mps
+
+Running 20 warm-up inferences...
+Warm-up complete.
+Measured pass 1/3...
+  50/423 completed
+  100/423 completed
+Measured pass 2/3...
+  150/423 completed
+  200/423 completed
+  250/423 completed
+Measured pass 3/3...
+  300/423 completed
+  350/423 completed
+  400/423 completed
+
+RESULTS
+--------------------------------------------------
+Model size:             5.21 MB
+Mean inference:         11.33 ms
+Median inference:       6.63 ms
+P95 inference:          14.19 ms
+Model FPS:              88.27
+Mean preprocessing:     0.67 ms
+Mean postprocessing:    6.61 ms
+Mean end-to-end:        21.15 ms
+Median end-to-end:      15.84 ms
+P95 end-to-end:         22.03 ms
+Pipeline FPS:           47.29
+Mean process RAM:       353.07 MB
+Peak process RAM:       415.72 MB
+Mean process CPU:       60.55 %
+Mean system CPU:        15.41 %
+Mean MPS memory:        30.44 MB
+Peak MPS memory:        39.81 MB
+
+======================================================================
+YOLO26n
+======================================================================
+Checkpoint: ./code/yolo26n_best.pt
+Checkpoint size: 5.13 MB
+Model dtype: torch.float32
+Device: mps
+
+Running 20 warm-up inferences...
+Warm-up complete.
+Measured pass 1/3...
+  50/423 completed
+  100/423 completed
+Measured pass 2/3...
+  150/423 completed
+  200/423 completed
+  250/423 completed
+Measured pass 3/3...
+  300/423 completed
+  350/423 completed
+  400/423 completed
+
+RESULTS
+--------------------------------------------------
+Model size:             5.13 MB
+Mean inference:         10.41 ms
+Median inference:       7.53 ms
+P95 inference:          14.12 ms
+Model FPS:              96.03
+Mean preprocessing:     0.65 ms
+Mean postprocessing:    4.71 ms
+Mean end-to-end:        18.13 ms
+Median end-to-end:      15.37 ms
+P95 end-to-end:         21.62 ms
+Pipeline FPS:           55.16
+Mean process RAM:       634.89 MB
+Peak process RAM:       709.42 MB
+Mean process CPU:       75.36 %
+Mean system CPU:        15.37 %
+Mean MPS memory:        18.62 MB
+Peak MPS memory:        33.17 MB
+
+======================================================================
+BENCHMARK COMPLETE
+======================================================================
+Results saved to: pytorch_fp32_benchmark.csv

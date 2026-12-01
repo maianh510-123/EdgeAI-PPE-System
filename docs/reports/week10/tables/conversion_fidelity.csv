@@ -1,0 +1,3 @@
+model,images_processed,pytorch_detections,onnx_detections,matched_detections,min_matched_iou,max_confidence_difference
+yolo11n,141,736,736,736,0.9999956145771594,3.606081008911133e-06
+yolo26n,141,694,694,694,0.9999965641692282,2.0563602447509766e-06

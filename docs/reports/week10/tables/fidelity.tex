@@ -1,0 +1,12 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+Model & Images & Matched/PT/ONNX & Min IoU & Max score diff. \\
+\hline
+yolo11n & 141 & 736/736/736 & 0.999996 & 3.61e-06 \\
+yolo26n & 141 & 694/694/694 & 0.999997 & 2.06e-06 \\
+\hline\end{tabular}
+\caption{Week 6 conversion consistency at confidence 0.25, NMS IoU 0.7, same-class matching IoU 0.99; no ground-truth accuracy claim.}
+\label{tab:ch4-fidelity}
+\end{table}

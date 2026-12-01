@@ -1,0 +1,14 @@
+{
+  "completed_configurations": 2,
+  "inference_images": 416,
+  "source_image_label_pairs_verified": 208,
+  "image_order_and_hashes": "verified",
+  "saved_counts": "reconciled from all per-image records",
+  "model_manifest_script_hashes": "verified",
+  "predictions_identical": true,
+  "pytorch_sender_count_differences": [],
+  "regression_tests_passed": 7,
+  "quality_acceptance": "pending team agreement",
+  "latex": "source inspected, not compiled",
+  "earlier_attempt": "onnx_recall_20261112 is interrupted; not a complete evaluation"
+}

@@ -1,0 +1,30 @@
+{
+  "command": [
+    "scripts/week7_9/benchmark.py",
+    "--out",
+    "experiments/week7_9/mac_20261112_controlled"
+  ],
+  "script_sha256": "7c8f4310b08037b48503848b4ac70c87dba25de647ba86aa6893c6ec8c64ed34",
+  "cases": {
+    "yolo11n_fp32": [
+      "yolo11n",
+      0
+    ],
+    "yolo26n_fp32": [
+      "yolo26n",
+      0
+    ],
+    "yolo11n_threads4": [
+      "yolo11n",
+      4
+    ]
+  },
+  "blocks": 3,
+  "warmup": 20,
+  "confidence": 0.17617617617617617,
+  "nms_iou": 0.7,
+  "timing": "decoded BGR image -> letterbox/RGB/FP32 -> ORT -> detections at 640 coordinates",
+  "excluded": "file IO/decode, session load, warm-up, logging, coordinate rescale, rendering, video/event/network work",
+  "rss": "whole fresh worker including decoded 141-image corpus; sampled every 50 ms",
+  "order": "rotating Latin square; one traversal per fresh worker/block"
+}

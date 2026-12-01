@@ -1,0 +1,13 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}
+\hline
+FP32 case & Mean ms & P95 ms & FPS & ORT-only ms \\
+\hline
+11n auto & 37.03 & 40.95 & 27.00 & 35.74 \\
+26n auto & 30.45 & 36.37 & 32.85 & 29.17 \\
+11n four threads & 35.95 & 38.44 & 27.82 & 34.70 \\
+\hline\end{tabular}
+\caption{Five-class Mac software execution baseline: 423 timed calls per configuration. FPS uses the full measured pipeline; ORT-only is a separate stage mean.}
+\label{tab:ch4-latency}
+\end{table}

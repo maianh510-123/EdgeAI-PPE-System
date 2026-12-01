@@ -1,0 +1,22 @@
+% Requires only standard LaTeX tabular; insert into the team report.
+\paragraph{Weeks 7--9: Mac software benchmark and optimization.}
+We benchmarked the five-class FP32 ONNX exports on an Apple M1 Mac with 8 GiB RAM, using ONNX Runtime CPU execution, batch 1, and $640\times640$ inputs. Each configuration used three fresh processes, 20 warm-up calls and 141 measured images per process (423 calls). Confidence was fixed at 0.176176 and NMS IoU at 0.7. Timings include preprocessing, inference and postprocessing, but exclude file decoding, loading and output writing. FPS is derived from mean latency.
+\begin{center}\begin{tabular}{lrrrrrr}
+\hline
+Configuration & Mean ms & P95 ms & FPS & CPU \% & RSS MiB & File MiB \\
+\hline
+YOLO11n FP32 (auto) & 37.03 & 40.95 & 27.00 & 396.9 & 350.5 & 10.08 \\
+YOLO26n FP32 (auto) & 30.45 & 36.37 & 32.85 & 396.6 & 328.4 & 9.30 \\
+YOLO11n FP32 (4 threads) & 35.95 & 38.44 & 27.82 & 397.9 & 355.6 & 10.08 \\
+\hline
+\end{tabular}\end{center}
+RSS is mean whole-process resident memory, including the preloaded image corpus; CPU 100\% denotes one logical core. The sole optimization changed intra-operator threading from automatic to four threads while preserving the checkpoint. Mean latency changed by -2.93\%, but between-block timing drift exceeded this difference; a reliable speed benefit is not established and the original baseline is retained. A separate paired evaluation used 208 curated labeled images, the same operating point and same-class one-to-one matching at IoU 0.5. All input hashes were verified.
+\begin{center}\begin{tabular}{lrrr}
+\hline
+Class & Baseline recall & Candidate recall & Change (pp) \\
+\hline
+no\_helmet & 20.41\% & 20.41\% & +0.00 \\
+no\_vest & 72.41\% & 72.41\% & +0.00 \\
+\hline
+\end{tabular}\end{center}
+Quality acceptance remains pending team agreement on the proposed zero-recall-drop limits. Known annotation issues and prior test inspection limit these research-label regression results. Week~5 CPU/RAM figures refer to 11-class checkpoints and are excluded from this table. All results are Mac software measurements; the team must repeat measurements on its selected edge device.

@@ -1,0 +1,11 @@
+\begin{tikzpicture}[node distance=7mm,>=Latex,
+  box/.style={draw,rounded corners=2pt,align=center,text width=11.8cm,minimum height=9mm,font=\small}]
+\node[box] (pt) {Five-class trained checkpoint (.pt): YOLO11n / YOLO26n};
+\node[box,below=of pt] (export) {Ultralytics ONNX export: FP32, batch 1, static $640\times640$};
+\node[box,below=of export] (graph) {Graph audit: SHA-256, opset, shapes, types, operators, ONNX checker\\Netron screenshot remains unverified};
+\node[box,below=of graph] (run) {Decoded image $\rightarrow$ letterbox / RGB / normalize $\rightarrow$ ORT CPU $\rightarrow$ class-aware NMS};
+\node[box,below=of run] (measure) {Mac software execution baseline: latency / P95 / derived FPS / CPU / RSS};
+\node[box,below=of measure,dashed] (edge) {Next stage: identical artifact on selected edge device $\rightarrow$ fidelity and sustained benchmark\\Then evaluate supported FP16 / INT8 candidates against the FP32 reference};
+\foreach \a/\b in {pt/export,export/graph,graph/run,run/measure,measure/edge}
+  \draw[->] (\a) -- (\b);
+\end{tikzpicture}

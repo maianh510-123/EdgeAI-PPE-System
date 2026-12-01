@@ -1,0 +1,182 @@
+{
+  "status": "complete",
+  "dataset": {
+    "manifest": "team_exchange/incoming/quoc_hao/hao_week7_9_20261112/handoff/evaluation_manifest.json",
+    "sha256": "279f607da5beca8368c1c836c43da09e9be06b5be0f24ad1150ff80cb5c52009",
+    "verified_images": 208,
+    "note": "Previously reviewed labels with known annotation issues; overlap with November training is unverified."
+  },
+  "environment": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "python": "3.12.16",
+    "torch": "2.15.0",
+    "ultralytics": "8.4.220",
+    "opencv": "5.1.0",
+    "torch_threads": 4
+  },
+  "validation_options": {
+    "imgsz": 960,
+    "device": "cpu",
+    "batch": 1,
+    "workers": 0,
+    "conf": 0.001,
+    "iou": 0.7,
+    "max_det": 300,
+    "rect": false,
+    "half": false,
+    "plots": false,
+    "save_json": false,
+    "split": "test",
+    "verbose": true
+  },
+  "models": {
+    "november_27": {
+      "checkpoint": "train_27_11_2026/best.pt",
+      "sha256": "c08ec549a6380199b9b8e89a3dcbd0b9a6a5857df444ef1ea86d7459ce73e7b9",
+      "bytes": 21274979,
+      "checkpoint_epoch": 10,
+      "checkpoint_ultralytics": "8.4.170",
+      "sample_prediction": {
+        "image": "test__image1120.jpg",
+        "confidence_threshold": 0.25,
+        "detections": [
+          {
+            "class": "helmet",
+            "confidence": 0.5229954719543457,
+            "xyxy": [
+              21.188682556152344,
+              886.2581787109375,
+              136.52877807617188,
+              995.4988403320312
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.3435434401035309,
+            "xyxy": [
+              20.184621810913086,
+              884.2816162109375,
+              138.50283813476562,
+              1023.8865966796875
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.2770700454711914,
+            "xyxy": [
+              260.1935729980469,
+              77.79170227050781,
+              448.8816223144531,
+              418.7488708496094
+            ]
+          },
+          {
+            "class": "person",
+            "confidence": 0.26782679557800293,
+            "xyxy": [
+              248.21095275878906,
+              69.01432037353516,
+              549.6452026367188,
+              622.4097900390625
+            ]
+          },
+          {
+            "class": "no_vest",
+            "confidence": 0.25618529319763184,
+            "xyxy": [
+              266.02508544921875,
+              144.4293975830078,
+              350.6827697753906,
+              297.4849853515625
+            ]
+          }
+        ]
+      },
+      "map50": 0.08080177424827581,
+      "map50_95": 0.019821412445331286,
+      "per_class": {
+        "helmet": {
+          "labeled_boxes": 222,
+          "ap50": 0.2892154437059384,
+          "ap50_95": 0.07002052673906854,
+          "precision_at_f1_operating_point": 0.3725511914160813,
+          "recall_at_f1_operating_point": 0.3063063063063063
+        },
+        "no_helmet": {
+          "labeled_boxes": 49,
+          "ap50": 0.000285429299889477,
+          "ap50_95": 3.3904476973971115e-05,
+          "precision_at_f1_operating_point": 0.0,
+          "recall_at_f1_operating_point": 0.0
+        },
+        "person": {
+          "labeled_boxes": 271,
+          "ap50": 0.06223665233958071,
+          "ap50_95": 0.016903077862388496,
+          "precision_at_f1_operating_point": 0.11853846748906878,
+          "recall_at_f1_operating_point": 0.2140221402214022
+        },
+        "vest": {
+          "labeled_boxes": 230,
+          "ap50": 0.03797005843386851,
+          "ap50_95": 0.009558392626107458,
+          "precision_at_f1_operating_point": 0.12501970810326574,
+          "recall_at_f1_operating_point": 0.09565217391304348
+        },
+        "no_vest": {
+          "labeled_boxes": 58,
+          "ap50": 0.014301287462102038,
+          "ap50_95": 0.00259116052211795,
+          "precision_at_f1_operating_point": 0.07689760178936775,
+          "recall_at_f1_operating_point": 0.06896551724137931
+        }
+      }
+    },
+    "week6_baseline": {
+      "checkpoint": "models/yolo11n/yolo11n_best.pt",
+      "sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+      "bytes": 5460378,
+      "checkpoint_epoch": -1,
+      "checkpoint_ultralytics": "8.4.170",
+      "map50": 0.5392419370532617,
+      "map50_95": 0.21556950422180024,
+      "per_class": {
+        "helmet": {
+          "labeled_boxes": 222,
+          "ap50": 0.8689997656537509,
+          "ap50_95": 0.43777995127851455,
+          "precision_at_f1_operating_point": 0.9013951185279844,
+          "recall_at_f1_operating_point": 0.8333333333333334
+        },
+        "no_helmet": {
+          "labeled_boxes": 49,
+          "ap50": 0.08824731857153226,
+          "ap50_95": 0.021176218931007792,
+          "precision_at_f1_operating_point": 0.2449339627933326,
+          "recall_at_f1_operating_point": 0.061224489795918366
+        },
+        "person": {
+          "labeled_boxes": 271,
+          "ap50": 0.6181085306919083,
+          "ap50_95": 0.21743739615484975,
+          "precision_at_f1_operating_point": 0.5706329771498461,
+          "recall_at_f1_operating_point": 0.7650410761842051
+        },
+        "vest": {
+          "labeled_boxes": 230,
+          "ap50": 0.6576589340139454,
+          "ap50_95": 0.27366118410229656,
+          "precision_at_f1_operating_point": 0.6669097710227703,
+          "recall_at_f1_operating_point": 0.6652173913043479
+        },
+        "no_vest": {
+          "labeled_boxes": 58,
+          "ap50": 0.4631951363351717,
+          "ap50_95": 0.12779277064233246,
+          "precision_at_f1_operating_point": 0.5925175989017357,
+          "recall_at_f1_operating_point": 0.5517241379310345
+        }
+      }
+    }
+  }
+}

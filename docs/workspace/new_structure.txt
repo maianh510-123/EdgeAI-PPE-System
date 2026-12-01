@@ -1,0 +1,78 @@
+.
+├── code
+├── datasets
+│   └── construction-ppe
+│       ├── data.yaml
+│       └── LICENSE
+├── directory_structure.txt
+├── experiments
+│   ├── training
+│   │   └── detect
+│   │       ├── runs
+│   │       ├── val
+│   │       ├── val-10
+│   │       ├── val-2
+│   │       ├── val-3
+│   │       ├── val-4
+│   │       ├── val-5
+│   │       ├── val-6
+│   │       ├── val-7
+│   │       ├── val-8
+│   │       └── val-9
+│   ├── week4
+│   │   ├── benchmark_output.txt
+│   │   ├── pytorch_fp32_benchmark.csv
+│   │   └── system_info.txt
+│   ├── week5
+│   │   ├── results
+│   │   │   ├── yolo11n_benchmark_log.txt
+│   │   │   ├── yolo11n_onnx_isolated_resources.json
+│   │   │   ├── yolo11n_onnx_per_image.csv
+│   │   │   ├── yolo11n_onnx_summary.json
+│   │   │   ├── yolo26n_benchmark_log.txt
+│   │   │   ├── yolo26n_onnx_isolated_resources.json
+│   │   │   ├── yolo26n_onnx_per_image.csv
+│   │   │   └── yolo26n_onnx_summary.json
+│   │   └── week5_comparison_generated.tex
+│   └── week6
+├── models
+│   ├── yolo11n
+│   │   ├── yolo11n_best.export_info.json
+│   │   ├── yolo11n_best.onnx
+│   │   └── yolo11n_best.pt
+│   └── yolo26n
+│       ├── yolo26n_best.export_info.json
+│       ├── yolo26n_best.onnx
+│       └── yolo26n_best.pt
+├── new_structure.txt
+├── ppe-research
+│   ├── yolo11n.pt
+│   └── yolo26n.pt
+├── references
+│   ├── 1510.00149v5.pdf
+│   ├── electronics-14-04877-v2.pdf
+│   └── mathematics-13-01878.pdf
+├── reorganize_ppe.py
+├── reports
+│   ├── previous_reports
+│   │   ├── DACN_Tuần_1.pdf
+│   │   ├── DACN_Tuần_2.pdf
+│   │   └── week3.pdf
+│   └── week6
+├── scripts
+│   ├── week4
+│   │   ├── benchmark_pytorch.py
+│   │   ├── resource_test.py
+│   │   └── verify_models.py
+│   ├── week5
+│   │   ├── benchmark_onnx_week5.py
+│   │   ├── export_onnx_week5.py
+│   │   ├── make_week5_tables.py
+│   │   ├── resource_test_onnx_week5.py
+│   │   ├── test_models.py
+│   │   └── verify_onnx_week5.py
+│   └── week6
+└── src
+    └── inference
+
+36 directories, 40 files

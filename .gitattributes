@@ -1,0 +1,4 @@
+# Keep measured and shipped artifact bytes stable across checkouts.
+*.csv -text whitespace=cr-at-eol
+experiments/** -text
+team_exchange/outgoing/** -text

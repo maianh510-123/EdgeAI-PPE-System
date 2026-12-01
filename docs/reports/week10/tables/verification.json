@@ -1,0 +1,8 @@
+{
+  "timed_calls_reconciled": 1269,
+  "quality_predictions_reconciled": 416,
+  "checkpoint_hashes": "match completed speed logs",
+  "script_hash": "matches frozen protocol",
+  "all_saved_speed_metrics": "recomputed and matched",
+  "scope": "Evidence consolidation on 2026-11-19; no new speed measurements"
+}

@@ -1,0 +1,19 @@
+\begin{table}[htbp]\centering\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrr}
+\hline
+Property & YOLO11n & YOLO26n \\
+\hline
+ONNX opset / IR & 18 / 8 & 18 / 8 \\
+Input images (both FP32) & 1 x 3 x 640 x 640 & 1 x 3 x 640 x 640 \\
+Output output0 (both FP32) & 1 x 9 x 8400 & 1 x 9 x 8400 \\
+Input dimensions & Static & Static \\
+File bytes & 10568446 & 9750708 \\
+File MiB & 10.0789 & 9.2990 \\
+Graph nodes & 355 & 405 \\
+FP32 initializers & 175 & 204 \\
+ONNX checker & Passed & Passed \\
+\hline\end{tabular}
+\caption{Read-only graph audit on 19 November 2026 (ONNX checker 1.23.2). Both graphs include Conv, Sigmoid, Mul, Concat, Resize and Reshape operators; neither includes quantization operators.}
+\label{tab:ch4-graph}
+\end{table}

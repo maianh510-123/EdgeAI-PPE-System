@@ -1,0 +1,10 @@
+{
+  "moved_items": 16,
+  "local_document_links_checked": 29,
+  "compatibility_links": "resolved",
+  "raw_benchmark_rows": 1269,
+  "benchmark_script_hash": "unchanged",
+  "outgoing_manifest_paths": 36,
+  "scripts": "compile passed",
+  "new_benchmarks_run": false
+}

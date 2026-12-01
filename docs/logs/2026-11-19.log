@@ -1,0 +1,33 @@
+
+[2026-11-19T15:27:18.603510+07:00] Week 10 Chapter 4 completed from Drive and local evidence
+Request: Verify deployment pipeline/precision and benchmark evidence; complete Phase 1 Chapter 4 in LaTeX, scripts/raw/source tables and edge recommendation. Paused when user had not uploaded Week 7; resumed after upload confirmation.
+Reviewed: Newly uploaded DACN_Week7.pdf (Drive ID 1vG1_KSC9E9tr5r3fP73SBj2doYHC5Dd4), Week 4/5 reports, dated MỤC TIÊU Week 10 objective (20 November draft), separate 15-week PLAN sheet, project instructions/mailbox and prior work logs. Drive read-only; no report uploaded or edited there.
+Changes: docs/reports/week10/ contains complete English chapter4.tex, standalone main.tex, references.bib, TikZ pipeline, generated CSV/LaTeX tables, Drive source snapshots/index, graph evidence, compiled output/pdf/chapter4.pdf and output/chapter4_week10_evidence.zip. New scripts/week10/: inspect_onnx.py, consolidate.py, build_pdf.py, package_evidence.py. New graph audit in experiments/week10/graph_audit_20261119.json. Original model files, experiment logs, demo defaults and other agent files unchanged. Branch khue verified; no commit/push or Git metadata writes requested/performed.
+Verification: ONNX checker 1.23.2 passed both exact current five-class models. Both opset 18/IR8, static FP32 input [1,3,640,640], FP32 output [1,9,8400], all floating initializers FP32. Current PT/ONNX hashes match sidecars and measured logs. Recomputed and reconciled 1,269 timings/resources plus 416 paired quality predictions. Four new Python scripts parse. LaTeX/BibTeX compilation passes with zero overfull boxes/undefined citations/references; final nine-page PDF rendered and visually inspected. Archive has 152 source files; CRC/member hashes and latest chapter/PDF membership verified. Validation metadata: docs/reports/week10/output/validation.json and package_verification.json.
+Findings: Correct FP3 note to FP32. PC results remain software execution baseline. YOLO11n auto mean/P95 37.03/40.95 ms, 27.00 derived FPS; YOLO26n 30.45/36.37 ms,32.85 FPS; four-thread YOLO11n 35.95/38.44 ms,27.82 FPS. Small 2.93% difference is below between-block drift; no reliable speed gain. Paired recall unchanged 20.41% no_helmet and72.41% no_vest; quality acceptance unapproved. Historical 11-class and Week 6 video evidence separated.
+Environment: Existing temporary Week7_9 directory resolves to global Python rather than its stored packages; README requires a fresh Python3.14 benchmark environment. Initial sandbox pip DNS failed; approved temporary installation of ONNX alone succeeded in /private/tmp/ppe_week10_inspect (Python3.15). ORT was unavailable for that Python; no new ORT execution or performance measurement is claimed. Existing .venv imports stalled; direct graph audit used clean temporary dependencies.
+Pending/disclosed: Netron screenshot/recorded visual inspection not found; actual FP16/INT8 conversion/performance/accuracy-drop, Raspberry Pi/Jetson benchmarks, power/thermal and full camera-to-backend tests absent. Recommended first edge test: selected YOLO11n FP32 ONNX, compatible ORT CPU build, static640 batch1, auto intra-op/inter-op1; later supported TensorRT FP16 or calibrated INT8 must be measured against on-board FP32. Team original LaTeX template source not supplied; standalone checked, team integration pending.
+
+[2026-11-19T15:50:15.703466+07:00] Added Week 10 edge deployment feasibility study
+Compared Pi 5 CPU, Pi 5 + Hailo-8L AI HAT+ and Jetson Orin Nano Super in Chapter 4 section 4.7. Reviewed vendor/runtime documentation, published models and measurement conditions, plus Vietnam retailer listings. Added prototype basket (7.254M, 9.846M and 18.000M VND), conditional borrowing order and on-device protocol using the verified FP32 model. No hardware available and no on-board performance measured. Added cited LaTeX source and updated integration README. Rebuilt 13-page PDF and 153-file ZIP, checked layout, references, archive member hashes and latest deliverable bytes. Budget and target FPS/latency/quality remain team decisions.
+
+[2026-11-19T16:00:48.657063+07:00] Located video folder for user-managed Drive upload
+Request: Provide the folder path containing the heavy test videos.
+Validation: datasets/test_videos contains four MP4 files: multiple_workers.mp4, ppe_equipment.mp4, worker_safety_gear.mp4, workers_walking.mp4.
+Actions: Returned the existing absolute folder path. No files moved, uploaded, deleted or modified; no Git operation performed.
+
+[2026-11-19T16:15:49.327856+07:00] Revised Week 10 chapter after PDF review
+Applied five user comments and narrowed Chapter 4 to a short prior-work recap and the edge-device feasibility comparison. Removed graph-audit detail, detection thresholds, runtime internals, implementation names, and the historical measurement date from the report body. Prior evidence is retained in the package. Rebuilt the five-page PDF and checked page layout, reference resolution and requested removals.
+
+[2026-11-19T16:30:46.187989+07:00] Applied Chapter 4 PDF wording feedback
+Rephrased team references in both LaTeX sections using impersonal wording. Recompiled the five-page PDF, inspected the annotated page, and refreshed and verified the evidence archive.
+
+[2026-11-19T16:34:03.941287+07:00] Removed the annotated opening sentence from Chapter 4 section 4.2. Rebuilt and visually checked page 1, then refreshed the archive and verified the updated PDF and LaTeX members.
+
+[2026-11-19T16:36:03.751277+07:00] Removed Chapter 4 sections 4.2.3 and 4.2.4 and added a concise conclusion. Temporary device selection remains open for discussion. Rebuilt the three-page PDF, inspected the conclusion layout, and verified the refreshed evidence archive.
+
+[2026-11-19T16:52:48.612311+07:00] Exported the current Chapter 4 as one self-contained LaTeX source at docs/reports/week10/output/chapter4_combined.tex. Inlined the comparison and all 12 cited bibliography entries. Verified that the desktop LaTeX compiler builds this exact file.
+
+[2026-11-19T16:54:55.557958+07:00] Converted the combined Chapter 4 LaTeX export in place to a section fragment for inclusion in a larger report. Demoted nested headings, removed the document wrapper, and marked the embedded bibliography. Verified two pdfLaTeX draft-mode passes in a parent document with no unresolved citations or references.
+
+[2026-11-19T17:00:18.941054+07:00] Added provisional NVIDIA Jetson selection subsection to the open paste-ready LaTeX section and aligned its conclusion. Kept the exact kit unconfirmed and attributed published performance specifically to Orin Nano Super. Verified in two parent-document pdfLaTeX draft passes with no unresolved references.
