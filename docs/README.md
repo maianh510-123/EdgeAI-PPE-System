@@ -34,6 +34,7 @@ Start here for workspace instructions, benchmark findings, reports and work hist
 
 ## Reports and references
 
+- [Weekly reporting handoff for the Khuê project](reports/WEEKLY_HANDOFF.md)
 - [Previous local reports](reports/previous_reports/)
 - [Week 10 Chapter 4 handoff](reports/week10/README.md)
 - [November 27 YOLO11n video test](../train_27_11_2026/README.md)
