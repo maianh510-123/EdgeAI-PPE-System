@@ -2,6 +2,13 @@
 
 Use `best.pt` to run PPE detection on a video and save an annotated MP4. The model predicts five classes: `helmet`, `no_helmet`, `person`, `vest`, and `no_vest`.
 
+The current `best.pt` was published on December 1, 2026. Its SHA-256 is
+`d969b778df237198ee9d6408e3c1ad465d34c2388501462c130b07962320b5b4`.
+It has different weights from the [epoch 11 checkpoint originally evaluated](https://github.com/maianh510-123/EdgeAI-PPE-System/blob/a587ddfb8d21c3f2e006e015ba38c740c0e731ea/train_27_11_2026/best.pt),
+whose SHA-256 is `c08ec549a6380199b9b8e89a3dcbd0b9a6a5857df444ef1ea86d7459ce73e7b9`.
+The November 27 results apply to the original checkpoint. The replacement's
+training epoch is unverified and it has no new evaluation in this repository.
+
 ## 1. Set up Python
 
 On macOS, open Terminal at the `ce_project` repository root. With Python 3.12 installed, run these commands in the same Terminal tab.
@@ -60,7 +67,7 @@ The local batch under `results/2026-11-27_150702_nov27_drive_videos/` covers the
 
 | File or folder | Purpose |
 | --- | --- |
-| `best.pt` | Selected inference checkpoint from epoch 11 |
+| `best.pt` | Current five-class inference checkpoint, identified by the hash above |
 | `resume_latest.pt` | Final training checkpoint from epoch 50 |
 | `args.yaml`, `results.csv`, `run_info.json` | Training settings, logged metrics, and metadata |
 | `DATA/` | Local input videos |
