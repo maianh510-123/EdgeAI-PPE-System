@@ -1,0 +1,52 @@
+
+[2026-12-03T10:45:23+07:00] Giải thích dự án cho trẻ em
+Request: Giải thích bằng tiếng Việt cho trẻ em.
+Actions: Đọc docs/README.md, docs/PROJECT_INSTRUCTIONS.md và docs/repository_README.md. Dùng dự án trong workspace làm chủ đề vì yêu cầu không nêu chủ đề cụ thể.
+Validation: Đối chiếu mục tiêu và luồng xử lý với tài liệu; trình bày theo thiết kế dự án. Không chạy chương trình hoặc thay đổi mã nguồn.
+
+[2026-12-03T14:03:54+0700] Will - reporting: Added Khuê’s Phase 1 report sections directly to the existing Prism project. Verified the downloaded project contains the five updated chapter sources and the Netron capture. Compared main, logo, references, and chapter 1, 3, and 6 source with the pre-edit export and compiled the resulting project locally.
+
+[2026-12-03T16:51:38+07:00] Section 2.6 flowchart proposal
+Request: Make a flowchart and list current options at each module.
+Actions: Read project instructions, report index, recent logs, agent statuses/recent mailbox, and local Phase 1 sections 2.6-2.8, 4.1-4.9, 5.3, 5.10, 6.1-6.2 and 8.5. Prepared a camera-to-dashboard flowchart proposal with source-supported model, runtime, hardware, buffering, protocol and dashboard options. Asked whether 2.6 means hardware selection or the full system, because the local section is titled Edge Computing Hardware. Document-control discovery found no connected sessions.
+Validation: Distinguished Mac-tested PT/ORT software from planned edge runtime paths, shortlist from borrow-only legacy hardware, and backend versus simulation dashboard modes. No report edits or builds pending scope clarification; no commit or push.
+
+[2026-12-03T16:55:51+07:00] Draft flowcharts and theoretical optimization equations
+Request: Explain section 2.7 optimization formulas and references, identify theoretical scope, and write changes into the local LaTeX draft.
+Actions: Expanded chapters/02/section_06.tex with hardware/runtime selection flow and current candidate statuses; expanded chapters/02/section_07.tex with Conv-BatchNorm fusion, affine INT8 quantization/calibration, ideal precision/storage equations, symbol definitions and primary-source hyperlinks; expanded chapters/04/section_01.tex with module options in the system flowchart. Verified primary ONNX Runtime, PyTorch and NVIDIA documentation; used the accessible TensorRT 10.x accuracy guide rather than an unverified 10.3-specific URL. Clearly separated theory from measured FP32 work and planned FP16/INT8 validation. Refreshed main.pdf.
+Validation: Built with pdflatex to /tmp/ppe-section27-preview; final build succeeded with no undefined references or overfull boxes. Used PDFKit rendering to visually inspect updated hardware, equations and system-flow pages. git diff --check passed. No new inference measurements, Prism edits, commit or push.
+
+[2026-12-03T17:16:28+07:00] Keep hardware flowchart in section 2.6
+Request: Fix flowchart moving below section 2.7.
+Actions: Added float package in PPE_Phase1_Draft/main.tex and changed section_06.tex figure placement from [htbp] to [H]. Refreshed main.pdf.
+Validation: Two pdflatex passes succeeded without undefined-reference or overfull warnings. Rendered and visually confirmed Figure 2.1 appears before the 2.7 heading. git diff --check passed. No commit or push.
+
+[2026-12-03T17:30:36+07:00] Plain-language introduction before optimization formulas
+Request: Introduce each optimization and inference type simply, with differences, before formulas.
+Actions: Added section 2.7.1 Inference and Runtime: Basic Concepts and 2.7.2 Optimization Methods in Plain Language in chapters/02/section_07.tex. Explained training/inference, model format/runtime, PyTorch, ONNX, ONNX Runtime providers, TensorRT and conditional HEF path. Introduced constant folding/fusion, FP16, mixed precision and static INT8 PTQ/calibration, with a comparison table before the existing mathematical subsections. Linked primary PyTorch, ONNX and ORT sources and preserved theory-versus-measurement distinctions. Added array package in main.tex for readable table columns; refreshed main.pdf.
+Validation: Final two pdflatex passes succeeded; no undefined-reference or overfull-box warnings. Rendered and visually inspected introductory text and comparison-table pages. git diff --check passed. No Prism edits, commit or push.
+
+[2026-12-03T17:36:10+07:00] Optimization process flowchart and worked examples
+Request: Show where optimization/inference choices fit in the process and give a simple example of each optimization method.
+Actions: Added section 2.7.3 workflow chart and 2.7.4 examples in PPE_Phase1_Draft/chapters/02/section_07.tex, before the formal equations. Chart separates train/export, supported graph transformations, alternative CPU FP32 / Jetson FP32-FP16 / calibrated Hailo INT8 deployment paths, validation, and live frame inference. Explained tool-dependent optimization timing and reuse across frames. Added constant-folding, affine layer-fusion, FP16 storage/rounding, mixed-precision policy, and INT8 rounding/clipping/calibration examples, explicitly illustrative rather than measured. Refreshed main.pdf.
+Validation: Checked fusion and INT8 arithmetic in Python and FP16 rounding with struct half precision. Two pdflatex passes succeeded without undefined-reference or overfull-box warnings; git diff --check passed. Rendered and visually inspected workflow and example pages. No Prism edits, commit or push.
+
+[2026-12-03T17:42:05+07:00] Reorganize inference flow and inline visual optimization examples
+Request: Keep the figure name simple; highlight actual inference; put flowchart in 2.7.1 before runtime descriptions; put visual examples directly under each explanation in 2.7.2 instead of separate subsections.
+Actions: Reorganized chapters/02/section_07.tex accordingly. Replaced the long workflow caption with Inference workflow; blue-highlighted model execution and bolded the current Mac CPU PyTorch/ORT FP32 path, with planned alternatives distinguished. Removed standalone workflow/examples subsections. Added inline before/after diagrams for constant folding and fusion, proportional FP32/FP16 storage bars and rounding, mixed-precision boxes, and INT8 quantization/clipping diagrams. Kept each method explanation and visual together using minipages. Added xcolor in main.tex; refreshed main.pdf.
+Validation: Two final pdflatex passes passed without undefined-reference or overfull-box warnings. Visually inspected rendered workflow and inline examples, including final INT8 arithmetic labels. git diff --check passed. No Prism edits, commit or push.
+
+[2026-12-03T18:10:37+07:00] Explain constant folding and layer fusion
+Request: Explain constant folding and layer fusion as well as their examples.
+Actions: Expanded section 2.7.2 in PPE_Phase1_Draft/chapters/02/section_07.tex with separate plain-language explanations and separate visual examples for each. Explained input-independent constants and prepare-once/reuse behavior, further identity simplification, layer execution and intermediate-data overhead, image-dependent fused execution, and fixed-statistics Conv-BatchNorm fusion. Preserved the current shortened Optimization Methods heading and all other report edits. Refreshed main.pdf.
+Validation: Two final pdflatex passes passed with no undefined-reference or overfull warnings. Rendered and visually checked explanations and following optimization visuals. git diff --check passed. No Prism edits, commit or push.
+
+[2026-12-03T18:23:17+07:00] Quantization matrix visualization in optimization explanation
+Request: Add an image-like matrix/formula visualization in the optimization explanation part.
+Actions: Replaced the scalar-only quantization visual in section 2.7.2 of chapters/02/section_07.tex with side-by-side 4x4 FP32 and INT8 matrices connected by the scale/rounding formula. Highlighted corresponding entries, showed reconstruction error, retained clipping example, and showed 64-byte versus 16-byte value payload. Clarified that quantization preserves dimensions while 8x8 to 4x4 would be spatial downsampling. Refreshed main.pdf.
+Validation: Python verified all sixteen quantized matrix entries. Two pdflatex passes passed without undefined-reference or overfull warnings; git diff --check passed. Rendered and visually inspected the matrix illustration in context. No Prism edits, commit or push.
+
+[2026-12-03T19:57:07+07:00] Reframe section 2.7 around lifecycle and final configuration selection
+Request: Replace 2.7.1 flow with train/save/export-optimize/validate/edge-inference; explain optimization/inference and purpose, methods and runtimes, quantization, selection metrics, checks met, current position and final-selection flow.
+Actions: Restructured chapters/02/section_07.tex into 2.7.1 From Training to Edge Inference, 2.7.2 Optimization Methods (existing visual examples retained), 2.7.3 Inference Runtime Options, 2.7.4 How to Compare the Choices, 2.7.5 Checks Met and Current Position, 2.7.6 Selecting the Final Configuration, and 2.7.7 Mathematical Foundations. Added simple lifecycle flow with highlighted inference, artifact explanation, runtime comparison, quality/agreement/timing/resource metrics, explicitly provisional acceptance checks and Dec 2 results snapshot, and a decision chart with failure/retest branches and current acceptance stage highlighted. Added TikZ libraries in main.tex; refreshed main.pdf. Reviewed official Ultralytics metrics definitions and existing primary references; distinguished unsupported final standards from measured checks and team-proposed limits.
+Validation: Verified report counts, IoU/confidence limits, equal per-class recall, checker/smoke status and FPS against raw export.json, parity.json and benchmark/summary.csv for the Dec 2 run. Final pdflatex passes succeeded with no undefined-reference or overfull warnings; git diff --check passed. Rendered and visually inspected lifecycle, metrics, evidence table and one-page selection chart. No new benchmarks, Prism edits, commit or push.

@@ -7,14 +7,15 @@ The current `best.pt` was published on December 1, 2026. Its SHA-256 is
 It has different weights from the [epoch 11 checkpoint originally evaluated](https://github.com/maianh510-123/EdgeAI-PPE-System/blob/a587ddfb8d21c3f2e006e015ba38c740c0e731ea/train_27_11_2026/best.pt),
 whose SHA-256 is `c08ec549a6380199b9b8e89a3dcbd0b9a6a5857df444ef1ea86d7459ce73e7b9`.
 The November 27 results apply to the original checkpoint. The replacement's
-training epoch is unverified and it has no new evaluation in this repository.
+training epoch is unverified. See the [December 2 evaluation](../docs/benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md)
+for the replacement's export, backend comparison and Mac CPU benchmark.
 
 ## 1. Set up Python
 
 On macOS, open Terminal at the `ce_project` repository root. With Python 3.12 installed, run these commands in the same Terminal tab.
 
 ```bash
-cd train_27_11_2026
+cd ./train_27_11_2026
 train_dir="$PWD"
 ppe_venv="$HOME/.venvs/ppe-nov27"
 python3.12 -m venv "$ppe_venv"

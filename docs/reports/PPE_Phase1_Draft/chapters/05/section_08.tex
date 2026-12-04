@@ -1,0 +1,11 @@
+\section{PyTorch and ONNX Runtime Benchmark}
+The PyTorch and ONNX Runtime comparison in Section~5.7 evaluates
+prediction agreement. The December 2 timing run compares two ONNX exports
+using ONNX Runtime 1.31.1 and the CPU execution provider. Each checkpoint ran
+on the same 141 images in three fresh-process blocks, with 20 excluded
+warm-ups and 141 measured calls per block. The host was an Apple M1 MacBook
+Air with 8 GiB RAM and macOS 27.2.1. Inference timing covers the runtime
+call. Pipeline timing includes preprocessing, inference, and NMS on decoded
+images. The benchmark excludes image decoding, session creation, visualization,
+and event delivery. Section~\ref{sec:runtime-results} reports the measurements.
+% Source: docs/benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md.

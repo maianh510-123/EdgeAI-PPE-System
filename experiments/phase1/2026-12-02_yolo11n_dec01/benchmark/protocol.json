@@ -1,0 +1,61 @@
+{
+  "caption": "Mac CPU software execution baseline",
+  "command": [
+    "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+    "-u",
+    "-m",
+    "scripts.phase1.benchmark",
+    "--out",
+    "experiments/phase1/2026-12-02_yolo11n_dec01"
+  ],
+  "adapter_sha256": "d82f497aa74df085972a1a200180fe4702f891d90368f6745e119d27befdf8ad",
+  "frozen_worker_sha256": "7c8f4310b08037b48503848b4ac70c87dba25de647ba86aa6893c6ec8c64ed34",
+  "input_manifest_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+  "selected_models": {
+    "dec01": {
+      "path": "experiments/phase1/2026-12-02_yolo11n_dec01/yolo11n_dec01.onnx",
+      "onnx_sha256": "9ad78967ec9d1ef49841d9e9a16bd316a5c30468d627fb8ada20e1736bdf0da5",
+      "pt_sha256": "d969b778df237198ee9d6408e3c1ad465d34c2388501462c130b07962320b5b4"
+    },
+    "prior": {
+      "path": "models/yolo11n/yolo11n_best.onnx",
+      "onnx_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+      "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c"
+    }
+  },
+  "images_per_block": 141,
+  "blocks_per_model": 3,
+  "warmups_per_worker": 20,
+  "run_order": [
+    [
+      "dec01",
+      "prior"
+    ],
+    [
+      "prior",
+      "dec01"
+    ],
+    [
+      "dec01",
+      "prior"
+    ]
+  ],
+  "batch": 1,
+  "precision": "FP32",
+  "confidence": 0.17617617617617617,
+  "nms_iou": 0.7,
+  "intra_op_threads": "automatic (0)",
+  "inter_op_threads": 1,
+  "execution_mode": "ORT_SEQUENTIAL",
+  "graph_optimization": "ORT_ENABLE_ALL",
+  "provider": "CPUExecutionProvider",
+  "timing": "decoded BGR image to 640-space detections: letterbox/RGB/FP32, ORT call, class-aware NMS",
+  "excluded": "file read/decode, setup, warm-up, logging, coordinate unscale, rendering, event and network work",
+  "aggregation": "P95 pools calls; measured FPS is calls / loop wall time; CPU weighted by wall time; RSS pools 50 ms process samples",
+  "host": {
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "hardware": "hw.model: MacBookAir10,1\nmachdep.cpu.brand_string: Apple M1\nhw.logicalcpu: 8\nhw.physicalcpu: 8\nhw.memsize: 8589934592",
+    "operating_system": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2.1\nBuildVersion:\t\t26B131",
+    "power_source": "Now drawing from 'AC Power'"
+  }
+}

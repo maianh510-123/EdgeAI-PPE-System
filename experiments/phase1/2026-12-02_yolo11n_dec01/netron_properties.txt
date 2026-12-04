@@ -1,0 +1,21 @@
+ONNX v8
+pytorch 2.15.0
+0
+ai.onnx v17
+METADATA
+Ultralytics
+AGPL-3.0 License (https://ultralytics.com/license)
+Ultralytics YOLO11n model trained on /content/anphuc_full_ppe/merged.yaml
+2026-12-02T17:15:00.407847+07:00
+8.4.170
+https://docs.ultralytics.com
+32
+detect
+Detect
+1
+[640, 640]
+{0: 'helmet', 1: 'no_helmet', 2: 'person', 3: 'vest', 4: 'no_vest'}
++
+{'data': None, 'batch': 1, 'fraction': 1.0, 'quantize': None, 'nms': False, 'dynamic': False, 'simplify': False, 'opset': 17}
+3
+False

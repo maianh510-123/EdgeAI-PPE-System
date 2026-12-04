@@ -1,0 +1,5092 @@
+[
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image1120.jpg",
+    "filename": "test__image1120.jpg",
+    "split": "test",
+    "size": [
+      820,
+      1024
+    ],
+    "group_id": 1292,
+    "image_sha256": "62da23924d7de45be49cf4eecfc8b8aa3a51901e3794320a63e95b13f17b2482",
+    "label_sha256": "cfca5d45c22b41a62be1d62468211671dd28a5398a2d01124e522ccb4437eee9",
+    "brightness": 102.86,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image1120.jpg",
+    "package_label": "dataset/labels/evaluation/test__image1120.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image116.jpg",
+    "filename": "test__image116.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 516,
+    "image_sha256": "4c51d70924d06f97109d2f18dca18b5bf671b44b2e7657929e86960ea0ad90a7",
+    "label_sha256": "7f09fc0ddd1f4ba11507f1a485543e9e8e1b74a3db9c695462c8bf20e853fe2b",
+    "brightness": 106.62,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 4,
+      "vest": 4,
+      "helmet": 4
+    },
+    "package_image": "dataset/images/evaluation/test__image116.jpg",
+    "package_label": "dataset/labels/evaluation/test__image116.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image1264.jpg",
+    "filename": "test__image1264.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      962
+    ],
+    "group_id": 1309,
+    "image_sha256": "0032ffc707c407bda80b804124b1f4e782320da56e4c8e2e81b1c477abf9f244",
+    "label_sha256": "974c7c603751aa8ae38833f15a18479c552cc7c67c59c973de792c48e7602158",
+    "brightness": 134.78,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 4,
+      "person": 5,
+      "no_vest": 5
+    },
+    "package_image": "dataset/images/evaluation/test__image1264.jpg",
+    "package_label": "dataset/labels/evaluation/test__image1264.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image150.jpg",
+    "filename": "test__image150.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 558,
+    "image_sha256": "f3e512ff521ceeceb27fd43816e35b9c49f736835e7b7a66f9e37769ab523c47",
+    "label_sha256": "0be274a026d32e4d6c97c780f2f64c9a2365b9051e1aad5fc977884628f34b04",
+    "brightness": 60.32,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 2,
+      "vest": 2,
+      "helmet": 2
+    },
+    "package_image": "dataset/images/evaluation/test__image150.jpg",
+    "package_label": "dataset/labels/evaluation/test__image150.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image161.jpg",
+    "filename": "test__image161.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 521,
+    "image_sha256": "94ef6560070c057240bd39565a53c4acbe11946ad85d01b7843f80862276b461",
+    "label_sha256": "d60307e2794ed84f5be1653bcf1b61f1041dd72ec32c156a831d3c46ac22d0a1",
+    "brightness": 178.88,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image161.jpg",
+    "package_label": "dataset/labels/evaluation/test__image161.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image225.jpg",
+    "filename": "test__image225.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "7a2994e48f0567402b6b1941a9c3ca5f43e991914f49453e07caeaf0960f6797",
+    "label_sha256": "0f9f20db4d9fc0997e6c4a90373d9bf7a74609ff5c72e6b838300d9361f2ae03",
+    "brightness": 120.58,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image225.jpg",
+    "package_label": "dataset/labels/evaluation/test__image225.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image345.jpg",
+    "filename": "test__image345.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "39dfef8b8a4c895ad7be63812e8807ca094cbcae442801f29800eb2e8a19fae7",
+    "label_sha256": "4ccc4c4290e62b8062ac3a76fed475d7a60941183ea7fc94041f10e843fa7477",
+    "brightness": 128.45,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image345.jpg",
+    "package_label": "dataset/labels/evaluation/test__image345.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image460.jpg",
+    "filename": "test__image460.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 653,
+    "image_sha256": "7b277480250befa84404541bc82447dc18ad7b811b5266e3b8473b11e0c354b3",
+    "label_sha256": "0e955b4cb50473d554674e389cf3823dcf4ac2069d3755a439ce192b4700195d",
+    "brightness": 135.02,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image460.jpg",
+    "package_label": "dataset/labels/evaluation/test__image460.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image484.jpg",
+    "filename": "test__image484.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "1a52958284efc66705ede0e98d9ae1ece0cd9e1f3bc457784204c7865367f965",
+    "label_sha256": "e30b1b08c5c9d63043449f975196335476ca3d0932cfe3f23303bcc3b5cdfdbc",
+    "brightness": 121.53,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image484.jpg",
+    "package_label": "dataset/labels/evaluation/test__image484.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image548.jpg",
+    "filename": "test__image548.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 374,
+    "image_sha256": "c021147be3bac51ab4b170af7340551e96bbd4ad4f6f7d278a7d515c29ffb5b4",
+    "label_sha256": "fa14503f644bfa9f63b2205b7b3c2f5e34239f932fd29bde118ca983e64bd5db",
+    "brightness": 81.37,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 3,
+      "person": 3,
+      "vest": 3
+    },
+    "package_image": "dataset/images/evaluation/test__image548.jpg",
+    "package_label": "dataset/labels/evaluation/test__image548.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image611.jpg",
+    "filename": "test__image611.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 1217,
+    "image_sha256": "49810a97d9f6852a15d65a7a555fa35ed246e2c829bb6931b7e6cc51754e27c6",
+    "label_sha256": "cac5062eb9e85176d7ee74c83fc3c05bc3b4710d7c1137d1c5a635fd8379b1a2",
+    "brightness": 139.61,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 5,
+      "vest": 5,
+      "person": 5
+    },
+    "package_image": "dataset/images/evaluation/test__image611.jpg",
+    "package_label": "dataset/labels/evaluation/test__image611.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image696.jpg",
+    "filename": "test__image696.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "9975dcef1740385700230e05915d2b8f4a09a92f6ed7576188ab55f48ae25896",
+    "label_sha256": "69a67fda2cfa8be044e689d6c555466616631957e87ed3ef2331e6b0c0eb313b",
+    "brightness": 127.31,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 2,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image696.jpg",
+    "package_label": "dataset/labels/evaluation/test__image696.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image708.jpg",
+    "filename": "test__image708.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "169e2eca47acc9fcfa05815d738a1ccd3e0317dd346897c98c933216df68236a",
+    "label_sha256": "3d1d95b8234676bd25b727bd11b6491a060602b206bbcc30bc66985a33dafd5b",
+    "brightness": 126.12,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image708.jpg",
+    "package_label": "dataset/labels/evaluation/test__image708.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image714.jpeg",
+    "filename": "test__image714.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 430,
+    "image_sha256": "0abe1730be3da9a15120631ee41a8c3ed7fe66584af691df4d0c30080cc96932",
+    "label_sha256": "fbe31c5d42eed82328fe30f173cd8c6ad670842678ff67a719aa94a739a39be1",
+    "brightness": 97.45,
+    "classes": [
+      3
+    ],
+    "boxes": {
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image714.jpeg",
+    "package_label": "dataset/labels/evaluation/test__image714.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image718.jpg",
+    "filename": "test__image718.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "96d8172e6ca17af35cbbdca134ab4376beee74c5479ddaa0d46e31221d94a3f7",
+    "label_sha256": "f9f2055414c54790ed73e59f833f2ed69fe94bbb7f66adf8ad3e514489c9acd6",
+    "brightness": 105.62,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image718.jpg",
+    "package_label": "dataset/labels/evaluation/test__image718.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image825.jpg",
+    "filename": "test__image825.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "3593c84ffbf7249539aaaa1af46596f2b3a0b92657817a144a1864a99b0e6027",
+    "label_sha256": "ef8bbeb8ccf1fa38c586471894d0f4cfe3417f7c3e03d3952804a3fbb3839c7b",
+    "brightness": 129.22,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image825.jpg",
+    "package_label": "dataset/labels/evaluation/test__image825.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/test__image834.jpg",
+    "filename": "test__image834.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "26929b3beed1c328ae6a38d874612575fd88f900649647696ac31e85f21d707b",
+    "label_sha256": "9cc86081d11a215db4e8710cfd793a7cde5ff24caadf6921441c819ef9c7b74e",
+    "brightness": 128.05,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/test__image834.jpg",
+    "package_label": "dataset/labels/evaluation/test__image834.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image100.jpg",
+    "filename": "train__image100.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 0,
+    "image_sha256": "f90bb05e3d79d843b63fbdbb01841b8d58e934cd6575049ed9c9f5042230ec82",
+    "label_sha256": "a04b79ddeae06449c138f2c3b996bfdb626c7c18da00ca264cf81868a99401e1",
+    "brightness": 34.75,
+    "classes": [
+      0,
+      2,
+      4
+    ],
+    "boxes": {
+      "helmet": 4,
+      "person": 4,
+      "no_vest": 3
+    },
+    "package_image": "dataset/images/evaluation/train__image100.jpg",
+    "package_label": "dataset/labels/evaluation/train__image100.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1051.jpeg",
+    "filename": "train__image1051.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 47,
+    "image_sha256": "a5ffbe42109f7f5009878d4dbf88a295456b21823a866b7013483ad32ee149ad",
+    "label_sha256": "0653486f7103adf14547dc70906cbb87932da64d94f69bef9cacf31692f34825",
+    "brightness": 75.43,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 9,
+      "person": 10,
+      "helmet": 10
+    },
+    "package_image": "dataset/images/evaluation/train__image1051.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image1051.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1117.jpg",
+    "filename": "train__image1117.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      768
+    ],
+    "group_id": 102,
+    "image_sha256": "55a27302a6b6dd5a75bc1473cc23dcd60d38bcb976fc4c3746a5035f45139aeb",
+    "label_sha256": "132ee7e0e523b218f9886bb6091d6cca869b38426283328779b15134356fbc37",
+    "brightness": 127.03,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1117.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1117.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1161.jpg",
+    "filename": "train__image1161.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      1024
+    ],
+    "group_id": 136,
+    "image_sha256": "5da97c8ce322ccf86d062867bc316129a7c9e4e7d119029f293a4acd5758498c",
+    "label_sha256": "dd580d9e4275c73526076b24402fccc50e0e8b1df8dc81008de345f74a01dce7",
+    "brightness": 164.5,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1161.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1161.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1163.jpg",
+    "filename": "train__image1163.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      681
+    ],
+    "group_id": 138,
+    "image_sha256": "81b73cc6bae92ab9f5510612669546189b5822f0b18abfede9a7ba7dfab31482",
+    "label_sha256": "590527639b27b646ce35044944713f9de6c7c45c1d6d482d6ddfaaebff88b009",
+    "brightness": 23.44,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1163.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1163.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1191.jpg",
+    "filename": "train__image1191.jpg",
+    "split": "test",
+    "size": [
+      768,
+      1024
+    ],
+    "group_id": 165,
+    "image_sha256": "81401e628e2ec2e0baa1a149625795d78a8531a5d8b53cbc32e77c9d28ee9bad",
+    "label_sha256": "e26ca6d6fb170a047419073a007d56b4f25f97d0daca32a1d44120d3930550ca",
+    "brightness": 138.37,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1191.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1191.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1202.jpg",
+    "filename": "train__image1202.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      768
+    ],
+    "group_id": 176,
+    "image_sha256": "98aa720f4c3b88937538cda46653addf127860b6c93e23b55acf2dac6efb9112",
+    "label_sha256": "911c4794f6b452ab4615a4b0e862e10ce161716950eb047f0cc314fae6953312",
+    "brightness": 134.12,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1202.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1202.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1209.jpg",
+    "filename": "train__image1209.jpg",
+    "split": "test",
+    "size": [
+      768,
+      780
+    ],
+    "group_id": 181,
+    "image_sha256": "d32fa21bcb3f49db3eee18518fe7e68d8758a705678c6e3eae93acbac014eb32",
+    "label_sha256": "f25452d79be09639a0181fd12af8916dff628f38a8c202e9d58619513e25547b",
+    "brightness": 102.13,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1209.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1209.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1222.jpg",
+    "filename": "train__image1222.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      683
+    ],
+    "group_id": 192,
+    "image_sha256": "7ee44f8cb1673c40f3fb41273b705611f9f5b4e06e14594d88ae9b099ab29358",
+    "label_sha256": "00a78f08d142bd59bfe4dd008f7b47be001b02ec26e8ca6dde7aa08abda2869d",
+    "brightness": 151.61,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1222.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1222.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1225.jpg",
+    "filename": "train__image1225.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      768
+    ],
+    "group_id": 194,
+    "image_sha256": "e5210293c4c6dab55735133457460bad806e767b9147a11d946e11b40a97de45",
+    "label_sha256": "bad7075c6b0bc3ec0a027c6fc60c6d1d16f13cb827d4053e6e8f89e24d73d1ed",
+    "brightness": 80.53,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1225.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1225.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1227.jpg",
+    "filename": "train__image1227.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      852
+    ],
+    "group_id": 196,
+    "image_sha256": "4cbb0d1579e33efbb27cc3d7950ab03dee3489c901a90fea37bb766cfef31a17",
+    "label_sha256": "6afe79c602aa19069dd2f38f0dfb2db0196809ee8757b064278b565977793ba7",
+    "brightness": 129.21,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1227.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1227.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1243.jpg",
+    "filename": "train__image1243.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      768
+    ],
+    "group_id": 209,
+    "image_sha256": "bcec8104497b411d140dd4e261bb5c65beda3527f1f8099c5d54e383694121b9",
+    "label_sha256": "88f324c8482f7959a10d021b70428d2679b17279c7ae2eb1eaefd320956d63bf",
+    "brightness": 149.0,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1243.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1243.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1253.jpg",
+    "filename": "train__image1253.jpg",
+    "split": "test",
+    "size": [
+      768,
+      1024
+    ],
+    "group_id": 218,
+    "image_sha256": "f7277d62d1b1fea41a4f0a5de6d3a5f3e95137cb73d146d1f6b7047d361a7558",
+    "label_sha256": "876e66d5ba687131a239805a84785313d25a144eddd7e86b35f84dfb612b7274",
+    "brightness": 56.46,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1253.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1253.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1254.jpg",
+    "filename": "train__image1254.jpg",
+    "split": "test",
+    "size": [
+      681,
+      1024
+    ],
+    "group_id": 219,
+    "image_sha256": "5d69789909dd7ce0c367e8640f6da21ad47e6863fee35afa06073a3889379558",
+    "label_sha256": "a9117495f3aca1179abaee59cc12beba644d3937f7c9a5d9658acdbc5a03cf61",
+    "brightness": 126.55,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1254.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1254.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1257.jpg",
+    "filename": "train__image1257.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      682
+    ],
+    "group_id": 221,
+    "image_sha256": "e3bc18677e10dbad584b6cd81a8e8be7bb59bca06b9d1a8b38d967abb2a3015a",
+    "label_sha256": "03af85c3f74f551830b1014d96ce1f9d02ade1dece428fdaa05fb174656b86dd",
+    "brightness": 64.75,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1257.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1257.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1261.jpg",
+    "filename": "train__image1261.jpg",
+    "split": "test",
+    "size": [
+      768,
+      1024
+    ],
+    "group_id": 226,
+    "image_sha256": "8c1f404d26706e10f01e675d0266f9e09718b3f200142ab7e8234435eb452722",
+    "label_sha256": "d7ed876d1b0ab36f74890f0531ef26a421716b2b89eda98b4b7baefd5df61735",
+    "brightness": 110.03,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 2,
+      "no_helmet": 2,
+      "no_vest": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image1261.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1261.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1281.jpg",
+    "filename": "train__image1281.jpg",
+    "split": "test",
+    "size": [
+      683,
+      1024
+    ],
+    "group_id": 244,
+    "image_sha256": "52de2f52bb8a6bf68a76a9fda92cf7821eb135b6542e4ecf6d87cf202cfa139a",
+    "label_sha256": "cdf3c44600df8d576ae7b2907bbd7e9ac15f8f0a64be0213f336faa702f34feb",
+    "brightness": 88.19,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1281.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1281.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1302.jpg",
+    "filename": "train__image1302.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      664
+    ],
+    "group_id": 263,
+    "image_sha256": "e2e664d88b9d452b4a42b4a075eb598fa18897f2f27fc48bf66ade7e2b29c5fe",
+    "label_sha256": "dc8a121c1784020a686ab6fa9ecae0e4f12b79cd15208e4e215b66d720ecabf5",
+    "brightness": 128.82,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 2,
+      "no_helmet": 2,
+      "no_vest": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image1302.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1302.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1304.jpg",
+    "filename": "train__image1304.jpg",
+    "split": "test",
+    "size": [
+      683,
+      1024
+    ],
+    "group_id": 265,
+    "image_sha256": "167de2ca21d85a2a76347556b18b0e549d4f385c946b4feb422d3576eb7f3578",
+    "label_sha256": "851f5011d25946a45242b6e921733109b40549bee091981348d6d27a06420000",
+    "brightness": 88.26,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1304.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1304.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1314.jpg",
+    "filename": "train__image1314.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      683
+    ],
+    "group_id": 275,
+    "image_sha256": "29a0052f6b70f9328c3d343d9f261169f55ed531c94f5aa79a696c44cd27addb",
+    "label_sha256": "cd7acaed96b3626a370cb0585a69636d6e43dfe591fb75e9995c089b18ece58b",
+    "brightness": 81.2,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 2,
+      "person": 2,
+      "no_vest": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image1314.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1314.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1326.jpg",
+    "filename": "train__image1326.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      731
+    ],
+    "group_id": 287,
+    "image_sha256": "a6178caf0de0edce6f9f31a19e1d2827a3765832fc2a9d6ced33c48628ee741b",
+    "label_sha256": "d9722e1d3790877e117b9f8b5ef6acb048d731e14e2e619f963e9bfc4e67a557",
+    "brightness": 76.37,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 3,
+      "person": 3,
+      "no_vest": 3
+    },
+    "package_image": "dataset/images/evaluation/train__image1326.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1326.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1338.jpg",
+    "filename": "train__image1338.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      799
+    ],
+    "group_id": 296,
+    "image_sha256": "2602c21190f2e35b72fd715a1bb9f711b14902b6d48b324236fa5bd82869da20",
+    "label_sha256": "47806dffd3e0dd85aa73c993fd2f29e0560ef11ade4a83c4617fb38332ef9ca3",
+    "brightness": 197.21,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1338.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1338.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1343.jpg",
+    "filename": "train__image1343.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      683
+    ],
+    "group_id": 300,
+    "image_sha256": "4e14cf98c1df2af571453945c0028cc899c0499b284571b4d223aa16fcefbbe5",
+    "label_sha256": "5328eeb760ae9b35584900c542f848f5d1a61a438619ddbe0ab742709f75c055",
+    "brightness": 122.28,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1343.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1343.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1350.jpg",
+    "filename": "train__image1350.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      767
+    ],
+    "group_id": 306,
+    "image_sha256": "fca2332046e90b7a6ce90b9dd1925137d52ed45e65a20939377e1e0781522db2",
+    "label_sha256": "1beb365edd27a19fa1a758ea4d12a2f11731b146751645922a300dd03de2563c",
+    "brightness": 198.44,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1350.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1350.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image1356.jpg",
+    "filename": "train__image1356.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      1016
+    ],
+    "group_id": 311,
+    "image_sha256": "cff7731ca9eebaf35b26d242c48cdc60ec689c5f2414b36bd6fb85b3af80d4a8",
+    "label_sha256": "39975cf6369543310aee42212fdae72f3782354ab03358d5697e7a2b6ca0de0f",
+    "brightness": 103.97,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 8,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image1356.jpg",
+    "package_label": "dataset/labels/evaluation/train__image1356.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image148.jpg",
+    "filename": "train__image148.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 374,
+    "image_sha256": "57e074e27a12be20fedccbc542b8dfa140eb56205f159bd20a9ebbc6888ec043",
+    "label_sha256": "3f67e7a37fdf95349c662aab0b82405b2d788a7c11cd3a68cb521712d91519db",
+    "brightness": 60.9,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 4,
+      "vest": 3,
+      "person": 3
+    },
+    "package_image": "dataset/images/evaluation/train__image148.jpg",
+    "package_label": "dataset/labels/evaluation/train__image148.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image152.jpeg",
+    "filename": "train__image152.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 376,
+    "image_sha256": "6a86e225e85ec8f6fbd57a451cb63f7042b9a4f83f2a74c74fd51c30ab15a60a",
+    "label_sha256": "1f70dff822faf62d5fced1d4e627852b675d23b4689fe034f0cb04581fcb44f2",
+    "brightness": 65.21,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 2,
+      "vest": 2,
+      "person": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image152.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image152.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image155.jpeg",
+    "filename": "train__image155.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 376,
+    "image_sha256": "5620b608fe8ef9a0e71a3ed38d6ad1c031ff5fc78e3f3e79903644a4d7b84b38",
+    "label_sha256": "8420b114f95b2baee0f835bab0fd80bc04e7cc2848b957a5c17661f1a0f411bd",
+    "brightness": 64.16,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 2,
+      "helmet": 2,
+      "person": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image155.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image155.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image177.jpg",
+    "filename": "train__image177.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 395,
+    "image_sha256": "0e4cf0e19e0f071db776af2a2e24d360e0e6ba2cf2439eb75d565e1e704a20bd",
+    "label_sha256": "688ca0b20560cdce0ed6686e0eebcd706a57e22f81c895a2db08a9d99cf807e7",
+    "brightness": 110.27,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 4,
+      "helmet": 2,
+      "vest": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image177.jpg",
+    "package_label": "dataset/labels/evaluation/train__image177.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image186.jpg",
+    "filename": "train__image186.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 403,
+    "image_sha256": "206d9d5c531fae9c36aa1c66a24ad0f6ca4b6f1dd0aadb40a06dce98032ed3af",
+    "label_sha256": "abab286ae6813dbff4178419711ab25b08a19f483cf3d1b4af8aba9185581de4",
+    "brightness": 134.24,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 2,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image186.jpg",
+    "package_label": "dataset/labels/evaluation/train__image186.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image195.jpg",
+    "filename": "train__image195.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 412,
+    "image_sha256": "c12534482c4f165d46d143f3e6f38578fb2d2e09aa23b365cff468dea7bafb78",
+    "label_sha256": "2196a79699a31e869e11472e24f95a2f8a2e0cb069f0db5dc850030f8c19bec2",
+    "brightness": 120.09,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 2,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image195.jpg",
+    "package_label": "dataset/labels/evaluation/train__image195.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image196.jpg",
+    "filename": "train__image196.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 413,
+    "image_sha256": "408954b2f91d93e058738c0d508b135dddd962c81031e993559f31bedb630c92",
+    "label_sha256": "a2d00f844314e27502c35ec2ea7e95740ac36a7d39e031a48b61d03e82b70f5d",
+    "brightness": 135.3,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 2,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image196.jpg",
+    "package_label": "dataset/labels/evaluation/train__image196.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image200.jpg",
+    "filename": "train__image200.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 418,
+    "image_sha256": "9784cd345ff8a33348ba937277b10da4c8253fc33923f4194ea843488dc8dc76",
+    "label_sha256": "83201124596ac7572fa6fabac35419bca9810e6f28edfcad59b3141da1e8af92",
+    "brightness": 137.33,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image200.jpg",
+    "package_label": "dataset/labels/evaluation/train__image200.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image208.jpeg",
+    "filename": "train__image208.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 424,
+    "image_sha256": "7cf2ae48d3df51aeab6b4f7fb8aa2ce19bbb8ce5208029032755fb9f0e942450",
+    "label_sha256": "74cd49866dacf7515831f051f74543f587bcc83c6e8e04add77fcc67a2a428ad",
+    "brightness": 66.45,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 2,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image208.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image208.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image210.jpg",
+    "filename": "train__image210.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "2af8806a1198512af41beb9b399c17c29b63105c88adc9a540f98a75e630220a",
+    "label_sha256": "94ff8fe18f22a83ca7b328e50d9c7b129f9e50e3794066e9ad5fb9579dfcdc27",
+    "brightness": 83.86,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image210.jpg",
+    "package_label": "dataset/labels/evaluation/train__image210.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image213.jpg",
+    "filename": "train__image213.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "1616515a874f31dc5c4e65077c7d247819b64dc6bb7f922ef6794bfc5c04e789",
+    "label_sha256": "da765ab6c184d0d066821f17c930316a483c235e4a58154644e44490cbc13ade",
+    "brightness": 134.36,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image213.jpg",
+    "package_label": "dataset/labels/evaluation/train__image213.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image214.jpeg",
+    "filename": "train__image214.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 430,
+    "image_sha256": "fc02af499b02d77ec112933ae5e737e02f3fbdec19be0d3a30afc5975f541d5d",
+    "label_sha256": "ad3d72d73a7696e62112c5a53995c5a6b177c5d244ed49ed0d68f8252c4e7434",
+    "brightness": 98.07,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image214.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image214.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image217.jpg",
+    "filename": "train__image217.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "77befcad5d99e7867439bcc947de9128c78064562cb7b601849042554b3ad878",
+    "label_sha256": "f496cf6b70f17a2457687359376aa086f4ae8417849708af45f2692ac50851a5",
+    "brightness": 139.4,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image217.jpg",
+    "package_label": "dataset/labels/evaluation/train__image217.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image218.jpg",
+    "filename": "train__image218.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 434,
+    "image_sha256": "4f673261ffdbac3f9f094df7a21db8e4d47f56ee85f764e0fc87d89f9479d980",
+    "label_sha256": "b20c473ad9ad2a136e4597781ec8d95be5aac1941b75d6b47efecaffc02fa4f5",
+    "brightness": 133.83,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image218.jpg",
+    "package_label": "dataset/labels/evaluation/train__image218.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image224.jpg",
+    "filename": "train__image224.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "9be1f070d8fafd2ecb28f07298afa55e01a23d0b9a2fff62a8c249a1651b93f4",
+    "label_sha256": "f0f8c3d91c722eb1e7d109ac5feb7fa1bca837dd26ae29b3205e03d31ccf2af9",
+    "brightness": 135.74,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image224.jpg",
+    "package_label": "dataset/labels/evaluation/train__image224.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image227.jpg",
+    "filename": "train__image227.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "1948e5db9eaecd1dd4903f0bcf73a959f8946243284d917b92027c28a6a88b31",
+    "label_sha256": "f566d5ba306b6bac722b05252c5ca8029574cbe82c132bf54fea8b0b4e36794a",
+    "brightness": 123.49,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image227.jpg",
+    "package_label": "dataset/labels/evaluation/train__image227.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image228.jpg",
+    "filename": "train__image228.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "16cc871df43a7074b5db353058bc4b64adbf726bdb16f9565177e735c05046b9",
+    "label_sha256": "99c83f246f930e31149d9b1bbc5f8b74b1326dc6402447ad9450ee854875fdbd",
+    "brightness": 114.88,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image228.jpg",
+    "package_label": "dataset/labels/evaluation/train__image228.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image229.jpg",
+    "filename": "train__image229.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "22fc967f03c0beefd48739783aadc3facc7b843caa075dff8455c1a9e317b419",
+    "label_sha256": "7f6377c324a40eb326abad071e15aad4512215a8263689fbca56da1a0c8400b4",
+    "brightness": 118.42,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image229.jpg",
+    "package_label": "dataset/labels/evaluation/train__image229.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image233.jpg",
+    "filename": "train__image233.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 447,
+    "image_sha256": "a736f5cc3dac0769a9f17bae709e5d9d8b6aed111febc680fd45f88e28053b69",
+    "label_sha256": "ca9b55206f43f60e34643c5ee63902c414d17465e968ba6a533f12538f8e3f5b",
+    "brightness": 88.72,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image233.jpg",
+    "package_label": "dataset/labels/evaluation/train__image233.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image234.jpg",
+    "filename": "train__image234.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 448,
+    "image_sha256": "25c36ebce51f965157594e414f65fef48476819357f39fcbbbf0788014241c13",
+    "label_sha256": "523563ececfcd0d37c323b7542e469c37582e4c6d761e1b03ef37c917b62edcc",
+    "brightness": 70.2,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image234.jpg",
+    "package_label": "dataset/labels/evaluation/train__image234.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image305.jpg",
+    "filename": "train__image305.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 516,
+    "image_sha256": "6ebeeda5f3594540686cede4c011d29d83b1321cda62a2090139ea9be172f514",
+    "label_sha256": "fab416f8922934cae872671acf12a9c6bdeea783f3f70f1ffd41c9c6f92e8c0b",
+    "brightness": 118.11,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 4,
+      "person": 3,
+      "vest": 3
+    },
+    "package_image": "dataset/images/evaluation/train__image305.jpg",
+    "package_label": "dataset/labels/evaluation/train__image305.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image310.jpg",
+    "filename": "train__image310.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 521,
+    "image_sha256": "f06f7195402f52662730b1bbc54b7a1e17188e7071a6957d17a25ed999aeff75",
+    "label_sha256": "8d3f42bb9a4651c8cd65f765080dc61063e46084444b8f1c750d1f9df887f0c3",
+    "brightness": 161.65,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image310.jpg",
+    "package_label": "dataset/labels/evaluation/train__image310.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image312.jpg",
+    "filename": "train__image312.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 412,
+    "image_sha256": "951eb62fc3841df549355dee706399872c95c68bca636baaf8d7d90f9740ea20",
+    "label_sha256": "2f11010824ec795c11f940949278ba37d997171a300b2a82a0a122a9f0b1413d",
+    "brightness": 99.08,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image312.jpg",
+    "package_label": "dataset/labels/evaluation/train__image312.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image325.jpg",
+    "filename": "train__image325.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "c27b6f554de326a7fb7d2471efde6fa78d74087484e343bee3d279f5154be3e0",
+    "label_sha256": "fb8ec8ee19eb69700828656c470ac5d7e6d964ebc56ed924d6ef1c4f7e8d063f",
+    "brightness": 123.88,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image325.jpg",
+    "package_label": "dataset/labels/evaluation/train__image325.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image326.jpg",
+    "filename": "train__image326.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "2428635f10cf809de015d41f3b874aa82472af43b490c2fdbea874f3752e0247",
+    "label_sha256": "7b3f6b05385151471bb5e414d20e404ea84301f915faba4cffcf0d38b47c86b5",
+    "brightness": 121.42,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image326.jpg",
+    "package_label": "dataset/labels/evaluation/train__image326.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image327.jpeg",
+    "filename": "train__image327.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 537,
+    "image_sha256": "103b4fd13c0de0aea859abd8be2b8d028bb85a3d4c1c8144d51ec72b6fa7b04d",
+    "label_sha256": "2157d7b760796f5d0aee52751cc258efb150d7ee599e5c661bcf75f34fc56888",
+    "brightness": 168.17,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image327.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image327.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image331.jpg",
+    "filename": "train__image331.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "d88b3ae072e8d50846cbc43c53083a0beacbc6e2bab3e739caa7fd129fa84b8a",
+    "label_sha256": "664817667f4fc98dde66eddc3ccf0e8ba41600976f9de13898b1d2bed1b4f55a",
+    "brightness": 103.83,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image331.jpg",
+    "package_label": "dataset/labels/evaluation/train__image331.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image338.jpg",
+    "filename": "train__image338.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "e868f54a18f0ce38ec8705e52c58f6a449bba2d44f8e41ba8f174791194f36a2",
+    "label_sha256": "452eb7f2a5552bbb316552846b985450b6cc61b169d0998384fd79377ea25da3",
+    "brightness": 128.71,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image338.jpg",
+    "package_label": "dataset/labels/evaluation/train__image338.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image339.jpg",
+    "filename": "train__image339.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "cf3e3797abfa15373a4af6b53582d0122da28a69bbd35f2bdf38f573005b134f",
+    "label_sha256": "5755b0f7b51f5604398f564873aaa652bad49adc113cece0d4f6885475366078",
+    "brightness": 110.5,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image339.jpg",
+    "package_label": "dataset/labels/evaluation/train__image339.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image340.jpg",
+    "filename": "train__image340.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "9564981c83fa394ef2f4782e88c59a8bfc3e1a208e13cb2b1fb8dd3cbebb3eb7",
+    "label_sha256": "df22fac32f4ddfb57265f9bc63ba4eda5226f7a8d71fc970d04c8270646da2ed",
+    "brightness": 119.64,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image340.jpg",
+    "package_label": "dataset/labels/evaluation/train__image340.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image341.jpg",
+    "filename": "train__image341.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "d72f77d4e26f2b3c278af16c0e186cc593c13afbd4d5da1521c54ab60f872ba4",
+    "label_sha256": "84f35fea2509c73bab1867b591878567161fe58137a4e2f59242200c7901d978",
+    "brightness": 135.78,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image341.jpg",
+    "package_label": "dataset/labels/evaluation/train__image341.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image344.jpg",
+    "filename": "train__image344.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "c2802a31ba1cc25fce0d004f81b60ed077cdbd74644cc65ed9abe4bc8e4ebe7f",
+    "label_sha256": "71597fd1d7684042ce017d7fdd5d623824779ee5216288da33eb5510400a2247",
+    "brightness": 141.36,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image344.jpg",
+    "package_label": "dataset/labels/evaluation/train__image344.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image346.jpg",
+    "filename": "train__image346.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "783845f354c9941ecd290d3b6bf59e88f6458b944580f70f4c95f5ff10210894",
+    "label_sha256": "38ffe1de493bf33b18879468ceb6ee333553b72225a55e1e38f0634660feb9b7",
+    "brightness": 100.5,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image346.jpg",
+    "package_label": "dataset/labels/evaluation/train__image346.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image349.jpg",
+    "filename": "train__image349.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 556,
+    "image_sha256": "30a815324d45fec68c76a4d6cc3d0d89457a61771ad147b5cc0e2ad51dbe63cf",
+    "label_sha256": "753da119315b32a765f1998333089e9b21608c8adb74aebbadd0ebeceeb6f8c2",
+    "brightness": 106.93,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 5,
+      "person": 5
+    },
+    "package_image": "dataset/images/evaluation/train__image349.jpg",
+    "package_label": "dataset/labels/evaluation/train__image349.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image352.jpg",
+    "filename": "train__image352.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 558,
+    "image_sha256": "501fe5476308863d1c5882882240981a459728a8f639c7f9c6daac4994b52ce9",
+    "label_sha256": "6895fdd24b53cedc9477a66145a7c48322be8e6b2c2ae7317017d87891fa7894",
+    "brightness": 142.85,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 2,
+      "person": 2,
+      "helmet": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image352.jpg",
+    "package_label": "dataset/labels/evaluation/train__image352.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image453.jpg",
+    "filename": "train__image453.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 412,
+    "image_sha256": "e9ba9cc163447654c30dbead7b4712dbb6420e8a213d24c237a8a9538d8a752e",
+    "label_sha256": "87c3873956f353ed58a50a649db7ca35352972fe77404c5ea2d5cf2ca2e8bb0c",
+    "brightness": 92.64,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image453.jpg",
+    "package_label": "dataset/labels/evaluation/train__image453.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image455.jpg",
+    "filename": "train__image455.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 413,
+    "image_sha256": "9c3adbd78077d7ecd141993222969796f7fe8af8970e7ea0b22735b49d89e14f",
+    "label_sha256": "b6b67dbfec842b041909836f9942c0d60da1a01490d54cb9b31e8c70250dda25",
+    "brightness": 175.82,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image455.jpg",
+    "package_label": "dataset/labels/evaluation/train__image455.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image461.jpg",
+    "filename": "train__image461.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 653,
+    "image_sha256": "f81c808a3042d5f5c08f13b8bc2f27f63d604d1e7d3cae2fc318938ca152bdbd",
+    "label_sha256": "86c70544a718a14e652e5d8ee233f749c544ac87d0edf5ae91bb71f2da0186d5",
+    "brightness": 129.4,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image461.jpg",
+    "package_label": "dataset/labels/evaluation/train__image461.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image471.jpg",
+    "filename": "train__image471.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "a3c3af0ed17a866e81b9af38b11d99cc7b57158dec4abe45ac072c7242a899fd",
+    "label_sha256": "fa8da1d0ffcd83b98a68fb5f8868be1c5711d33d0e9cb59e5830ffbae0f64262",
+    "brightness": 107.48,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image471.jpg",
+    "package_label": "dataset/labels/evaluation/train__image471.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image472.jpg",
+    "filename": "train__image472.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "153bf5ed9b00a730b2edbc0e1ba7d00913301ef3148d5e4c7ba1074b144e768b",
+    "label_sha256": "7da0114b0eb7279ae4418e869cfbbf07f45a019c6d80f66b520e77eefe0c5715",
+    "brightness": 133.32,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image472.jpg",
+    "package_label": "dataset/labels/evaluation/train__image472.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image473.jpg",
+    "filename": "train__image473.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "2d6aa1dd1fe8dcc125d890cf1b291d05be4ae90186ab1c474ef809414026a90a",
+    "label_sha256": "913578a557f6b60ec7eea07406c4734ba8a2229b226618abea10a4222e4267a1",
+    "brightness": 123.78,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image473.jpg",
+    "package_label": "dataset/labels/evaluation/train__image473.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image474.jpeg",
+    "filename": "train__image474.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 664,
+    "image_sha256": "e6590711c7a64cd991c7327dfdaa616016db1c7bd6f420ceb4df6e3fff7aeaaf",
+    "label_sha256": "186a1f5704610438806b334a0f9592b468458ed102fe9a39f41a58a8d8ede469",
+    "brightness": 121.68,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image474.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image474.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image475.jpg",
+    "filename": "train__image475.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "c463c3df24270989e7e48fa083d42726865eb558b049952520e1e4a8569cd564",
+    "label_sha256": "bce9868e5360c526d5b66f6d0f41d09107edd2c329f0b2b6591603338cce9a7e",
+    "brightness": 102.74,
+    "classes": [
+      3
+    ],
+    "boxes": {
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image475.jpg",
+    "package_label": "dataset/labels/evaluation/train__image475.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image483.jpg",
+    "filename": "train__image483.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "fe31226af260fe64552a97a261f151528ea0fcb681b12058e413916416be33ea",
+    "label_sha256": "0d32454d109a80df90b061dfe51fab4df55ed6a23b0bb8d5690f92963e792e91",
+    "brightness": 133.22,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image483.jpg",
+    "package_label": "dataset/labels/evaluation/train__image483.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image485.jpg",
+    "filename": "train__image485.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "5d0640243cdf56fc5d15eff5b288e41cb72f8bb55a8f2d56ba3d4b8df88eb591",
+    "label_sha256": "fc5c5abfc2919005deb955be99d4069df8e11dbcf221152e88ac7b39085c40bd",
+    "brightness": 112.71,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image485.jpg",
+    "package_label": "dataset/labels/evaluation/train__image485.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image486.jpg",
+    "filename": "train__image486.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "0f2b5c4eeac1b48dab63136dc44d9bbf91b4f8d643aa462fa2fb8e5c24db55ad",
+    "label_sha256": "87d03d384d522844fe53ed8bb8674ad9affbf347497b0391825c8f2c22dac90b",
+    "brightness": 126.6,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image486.jpg",
+    "package_label": "dataset/labels/evaluation/train__image486.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image488.jpg",
+    "filename": "train__image488.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "df10a6fed17d69f8ab88c83c50946514ff5a7c7333449d4b5c8398497023b165",
+    "label_sha256": "c9f6483addf68f2eb142ce7c22c9465e7fc078ad600efd5efa5888f39c36465c",
+    "brightness": 135.13,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image488.jpg",
+    "package_label": "dataset/labels/evaluation/train__image488.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image489.jpg",
+    "filename": "train__image489.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "42dcb7f33eabf5bec12e44657853fa21468c089fb912f3356c0c80dda0697175",
+    "label_sha256": "8182355fb2cbe2b0d3a2be13842ae1f8f8c6574a7622a7bed37603c8c0454b76",
+    "brightness": 126.77,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image489.jpg",
+    "package_label": "dataset/labels/evaluation/train__image489.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image525.jpeg",
+    "filename": "train__image525.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 713,
+    "image_sha256": "ba81e5849b2ee6639796ae2de08d30cb2107fadcbff6f3cfe5408ef8a7358acd",
+    "label_sha256": "0ad3182404890b646a943a1b5aed586d2ee2f34a0349c307613942732c17f3e8",
+    "brightness": 138.32,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image525.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image525.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image554.jpg",
+    "filename": "train__image554.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 395,
+    "image_sha256": "af339ae56da49dee2886fd67e1f021f9e03f1963ef7f1a4be64caf79bdcd8148",
+    "label_sha256": "c32570eb0560e96b33d1624c366facc05a57bd835fab4077aa7252e533f0d210",
+    "brightness": 90.11,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 2,
+      "helmet": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image554.jpg",
+    "package_label": "dataset/labels/evaluation/train__image554.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image557.jpg",
+    "filename": "train__image557.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 403,
+    "image_sha256": "73d020e8894833e7c035b7abd103990dbd745faf1d7bc85fed0eb0fba9431cad",
+    "label_sha256": "bc5aba39b28a292a032ec09a543b2762fe4602bee58146bd42802ecefb6f4250",
+    "brightness": 132.46,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image557.jpg",
+    "package_label": "dataset/labels/evaluation/train__image557.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image560.jpg",
+    "filename": "train__image560.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 742,
+    "image_sha256": "577464236eb5ae93c9d9d9fdfc90adb1f2c8ca6ea069f186f856626ec2bf5dae",
+    "label_sha256": "3b608a376063fcc319fa82c72be0b93dc661a05350f6b1feb6f0cbc2028b9fba",
+    "brightness": 118.27,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image560.jpg",
+    "package_label": "dataset/labels/evaluation/train__image560.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image561.jpg",
+    "filename": "train__image561.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 653,
+    "image_sha256": "0c602661ce7dc83a2a49328964de113297d65085c3de396281a129138781776d",
+    "label_sha256": "86dbfe1f4a4a80bc458a4b4ede735abc10b9c4189eb359e6ca5895ee0ddc8722",
+    "brightness": 127.9,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image561.jpg",
+    "package_label": "dataset/labels/evaluation/train__image561.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image563.jpg",
+    "filename": "train__image563.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "1037fb3d5e62d036ecb90adc139f1f59786cb7c08cc747e3eeafa15df220f59a",
+    "label_sha256": "71095d2a5c15228f0f1a0092ce724a20b23aa9ba08936c29678b9208dbc62156",
+    "brightness": 99.13,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image563.jpg",
+    "package_label": "dataset/labels/evaluation/train__image563.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image565.jpg",
+    "filename": "train__image565.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "05e1c4a2f611bbcc4af57993e304b799bc912fef5a3b5ab6ce3eeab3971d8fc7",
+    "label_sha256": "16ccdd7f902549fff2303e8397a4334d65a52a8611ea0c4f626d53012a429b9e",
+    "brightness": 124.33,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image565.jpg",
+    "package_label": "dataset/labels/evaluation/train__image565.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image566.jpg",
+    "filename": "train__image566.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "e5d726c85f2021ec5a3a34fbb2d1baba171eb82f393a0cbb3110ce0cf3e7d7ef",
+    "label_sha256": "f91b97078382d8aaba74456b1f536387ccf5b7b2de8486de75e23283bbfad9b1",
+    "brightness": 117.8,
+    "classes": [
+      3
+    ],
+    "boxes": {
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image566.jpg",
+    "package_label": "dataset/labels/evaluation/train__image566.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image567.jpg",
+    "filename": "train__image567.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "4e0ffa3f21650c8c251e17fa0a7730b9a52fe1a0d9708d3e2199f22f0b2d7235",
+    "label_sha256": "a536ce90dc24ef89233b401730d13dd3f639100a280ccd11b4e90680dade3f2e",
+    "brightness": 108.56,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image567.jpg",
+    "package_label": "dataset/labels/evaluation/train__image567.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image568.jpg",
+    "filename": "train__image568.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "6639d8bd0a80bda0767822a7cb13c1ff7378eff83caa212fa466c570003b8f27",
+    "label_sha256": "d7926d9f5e98572f07a5eaf0dfc860eee782530e12bb7af011d9a84c627dc63f",
+    "brightness": 120.23,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image568.jpg",
+    "package_label": "dataset/labels/evaluation/train__image568.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image569.jpg",
+    "filename": "train__image569.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "f99f7f0ac6fb20900b585dae28705a2153b943888e46e829a59bac53a65b01f8",
+    "label_sha256": "7d130e50c7153320904329a5d5bfd5f6fdaff436b57ddd65f086ce99351bcf58",
+    "brightness": 145.97,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image569.jpg",
+    "package_label": "dataset/labels/evaluation/train__image569.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image570.jpg",
+    "filename": "train__image570.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "aab445d369e8c8bff58ca54876240b7b1255a224bb733550e73049be30a96777",
+    "label_sha256": "8f1ee60906980d2b0ccb239b0429e53d93eb55e04dd320e5857d41ffd66fc306",
+    "brightness": 127.82,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image570.jpg",
+    "package_label": "dataset/labels/evaluation/train__image570.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image575.jpg",
+    "filename": "train__image575.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 742,
+    "image_sha256": "3d20bef69b159b28baf9b8ccc5b829835c5ec2745b9faabb45d3fef87b375ee7",
+    "label_sha256": "908fd009e300d4fdb99a56be2085820388d6db97a1bf9cb2b326891a250f8ab9",
+    "brightness": 121.72,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image575.jpg",
+    "package_label": "dataset/labels/evaluation/train__image575.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image586.jpg",
+    "filename": "train__image586.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 742,
+    "image_sha256": "4eaac3999434ec3f2bec327ff29aca5f8e50f7ed3c6c319f83cea0bcc3643f4f",
+    "label_sha256": "cdca9cb78f56b144f3361ae126110353b37d89ace5d935db9ca5a0f44f345c2f",
+    "brightness": 122.29,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image586.jpg",
+    "package_label": "dataset/labels/evaluation/train__image586.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image598.jpg",
+    "filename": "train__image598.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 653,
+    "image_sha256": "490799aa85b84c0d92023281a8581b21223873da4df92c96b9896aa210db3515",
+    "label_sha256": "865506bdeaa81f07a7367ca80eee4d1b51a190eb7ade724b6c0f00028eb86f14",
+    "brightness": 130.82,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image598.jpg",
+    "package_label": "dataset/labels/evaluation/train__image598.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image599.jpg",
+    "filename": "train__image599.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 653,
+    "image_sha256": "bf01246ee96a0f6f354ae267977aaa9efc04e36c9571218d26787cf18d05b7c5",
+    "label_sha256": "e931259f53f6c949faabf21d6a41c6571eb762a59e8053936612ec8e2c713304",
+    "brightness": 130.63,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image599.jpg",
+    "package_label": "dataset/labels/evaluation/train__image599.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image604.jpg",
+    "filename": "train__image604.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 418,
+    "image_sha256": "2cd8afe3f090a6e58fcdda4216abc4507c4764c24da9c65bfd65956eea2feb99",
+    "label_sha256": "1846383858b3f93f01d8d44410838e0c8c439a47a68cf0b6036b9ed7f9cbc9e8",
+    "brightness": 135.12,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image604.jpg",
+    "package_label": "dataset/labels/evaluation/train__image604.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image605.jpg",
+    "filename": "train__image605.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 418,
+    "image_sha256": "5fed1a07a79c80d7c666309dadf287335ecb7f18d32a22920c0f9ac3688ce968",
+    "label_sha256": "df74db1ea85a2eae85c0830c3802bf85db1d43af6bc6d10782bb249b2de9f580",
+    "brightness": 145.52,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image605.jpg",
+    "package_label": "dataset/labels/evaluation/train__image605.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image606.jpg",
+    "filename": "train__image606.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 418,
+    "image_sha256": "cd1431cf7bffa0b3e4da56301e0529d576a4151568ed2c9b21c5e1e4dfe87ee8",
+    "label_sha256": "f6dd8d21db6b573c70c0ce48c41883eca427433668c6215b42454b5f8411f323",
+    "brightness": 145.79,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image606.jpg",
+    "package_label": "dataset/labels/evaluation/train__image606.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image617.jpg",
+    "filename": "train__image617.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 794,
+    "image_sha256": "dfed36fe6b13269233ff5d86827aea6adfc1c7c35e25a4ac3731aa3e0bcebd40",
+    "label_sha256": "40465439f163506aee819e118dd38d030793dc8ac4a507cba4a8482c5f1fd282",
+    "brightness": 162.51,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image617.jpg",
+    "package_label": "dataset/labels/evaluation/train__image617.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image618.jpg",
+    "filename": "train__image618.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 794,
+    "image_sha256": "7aae3ff0301bcc4c0d45213b6b4a92164290679cb3d395691e2862250ad15b35",
+    "label_sha256": "ef675deee931d718897a9f6e8bbd091543f4814bea7e441091ea1fdfb9c8426e",
+    "brightness": 117.14,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image618.jpg",
+    "package_label": "dataset/labels/evaluation/train__image618.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image643.jpg",
+    "filename": "train__image643.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 817,
+    "image_sha256": "daeac3929ccae17b52748538dc2244f828977c926c184541206636123421d553",
+    "label_sha256": "36ae07f170d68248bc4d4c1915e0f663a910f9b18c7a3e2ddcc99a98f31bd503",
+    "brightness": 42.77,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "person": 3,
+      "helmet": 3,
+      "vest": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image643.jpg",
+    "package_label": "dataset/labels/evaluation/train__image643.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image667.jpg",
+    "filename": "train__image667.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "a6256430bab9c62bb51ccc98f9a76dccc7976af6819d4b5032966e5fe9890e6f",
+    "label_sha256": "b61473ccdd6cf026185f1a64f266a036b165996a4292109c553e671ea5a71518",
+    "brightness": 152.44,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image667.jpg",
+    "package_label": "dataset/labels/evaluation/train__image667.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image668.jpg",
+    "filename": "train__image668.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "954d9735c9838e3ab0b0761b82dda50a8324096231c248120ce37619a8dcea3e",
+    "label_sha256": "26f0782fab4d31f076b179b59df207272e86b755bd10638ac8c26ea06ddf6ce5",
+    "brightness": 124.74,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image668.jpg",
+    "package_label": "dataset/labels/evaluation/train__image668.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image673.jpg",
+    "filename": "train__image673.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "6c21b127265efe386aa83afb71e84e65f7af7d9a1ac932597bafdb9d38b75d75",
+    "label_sha256": "1a4099716b0815b516e974492cfc1c83e640fd525d992886f353b371481c4be0",
+    "brightness": 124.65,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image673.jpg",
+    "package_label": "dataset/labels/evaluation/train__image673.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image675.jpg",
+    "filename": "train__image675.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "cf4b5493bcec1b0738912ebc5c9dc5afe05d8fd6063de9d7a20fe10679b1f8bd",
+    "label_sha256": "a6c5d2ca9c5c75827cc75e5e9919fc47e1bb1f70ad85f6be2b934a0158ea30fb",
+    "brightness": 123.74,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image675.jpg",
+    "package_label": "dataset/labels/evaluation/train__image675.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image676.jpg",
+    "filename": "train__image676.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "32a85d38d3d53066aa37d4c7880b5990a243eb7de0f03349e114fb4e9fc4a4bc",
+    "label_sha256": "641b592cada0c5cdceaa3cd574775aa25d74cfe912a424f5364742d3f6b3fa10",
+    "brightness": 121.53,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image676.jpg",
+    "package_label": "dataset/labels/evaluation/train__image676.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image679.jpeg",
+    "filename": "train__image679.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 424,
+    "image_sha256": "752a0ed84ac23f49af21f5233a636d357e45cf9588694b0d5a6552361cab066d",
+    "label_sha256": "d56a8d1c7fada57c7ef4301a5438e5c938aa800f457bf3bbdd378640494349bd",
+    "brightness": 66.74,
+    "classes": [
+      0,
+      2
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image679.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image679.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image681.jpg",
+    "filename": "train__image681.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "71e1fefc767bf9a1b2dbd7868ab31de3fe4332a88f9e3cebaaa4107fc6664a6b",
+    "label_sha256": "d7606ba6c27aa7f073965d5d3d492391038548a19f11d3dbcc9017afcc76f907",
+    "brightness": 127.02,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image681.jpg",
+    "package_label": "dataset/labels/evaluation/train__image681.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image682.jpeg",
+    "filename": "train__image682.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 537,
+    "image_sha256": "9dbc03749db15de51a2d893375966eec4523639246427e3eb9205317068faa65",
+    "label_sha256": "3f643c9bd78de60732be806801f204ac99e6da746999bb97ac4ccf75eb953bcd",
+    "brightness": 132.97,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image682.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image682.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image683.jpg",
+    "filename": "train__image683.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "821b96ea21263be5f3b983f44ec489e0e59f747b93c62d7102e53d58456cd7c6",
+    "label_sha256": "65bbbd7925a273f177df2934f22e0cdc5bec60c09b99efede48d676a0577d878",
+    "brightness": 121.61,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image683.jpg",
+    "package_label": "dataset/labels/evaluation/train__image683.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image684.jpg",
+    "filename": "train__image684.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "1442645ace262074e87f17ed1b3c12f8672c2800170e048c74cc01051f541ebc",
+    "label_sha256": "d2ff9ea1b91348cdfd1c16e5faa444d1d6770b3d846859dcbe459ce07c898afb",
+    "brightness": 125.72,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image684.jpg",
+    "package_label": "dataset/labels/evaluation/train__image684.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image685.jpg",
+    "filename": "train__image685.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "0ff4968ad5b9c9dddeb61ad392ce7b55281ff09ac6bcfdf07e6611115d77a813",
+    "label_sha256": "67d994daa4fbcf95a3add86c0e431c5a827e3dc6fd68e206e8c457e9c9d31ff9",
+    "brightness": 126.17,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image685.jpg",
+    "package_label": "dataset/labels/evaluation/train__image685.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image689.jpg",
+    "filename": "train__image689.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "30febf2373263289996291fd51ce1ae0d5bf22117ef0d06c3aa45c2ccb87726e",
+    "label_sha256": "bd72472a75382fb1617e401a4c9ca869b8899736578b73fbbefe9967b7b8d59c",
+    "brightness": 120.42,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image689.jpg",
+    "package_label": "dataset/labels/evaluation/train__image689.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image690.jpg",
+    "filename": "train__image690.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "aa9226d8351bf475c4a972c98f84b87317963a8e3385a3c4cdf68b0e8752e7aa",
+    "label_sha256": "b2baf4d2e27bc271e2b9a54e07764796c4e26caf8ddd439e3296a6c34eca1b9b",
+    "brightness": 126.93,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image690.jpg",
+    "package_label": "dataset/labels/evaluation/train__image690.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image692.jpg",
+    "filename": "train__image692.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "ef3a35e96e76850ab755b2b7fac1ccd2430cafd4dae5bae96202db85c2b8fb19",
+    "label_sha256": "a6a117f2c1c577812f91832b0e8048ff04ee1361eb6e390bfa20fa28d0f8e13c",
+    "brightness": 124.23,
+    "classes": [
+      0,
+      2
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image692.jpg",
+    "package_label": "dataset/labels/evaluation/train__image692.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image693.jpg",
+    "filename": "train__image693.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "a8d1d60792ae85d13d54494abf8bf41325068b9ef9783271863d80d63aedb928",
+    "label_sha256": "3e7819e9ffc55d8da973126649123b3021ed87a4ee9ce62f819e57851e7064d6",
+    "brightness": 123.75,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image693.jpg",
+    "package_label": "dataset/labels/evaluation/train__image693.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image695.jpg",
+    "filename": "train__image695.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "faf178a01fe5e03d330662ca0afb355e1951801cfba4657460393af8490816d1",
+    "label_sha256": "7cd83e3c985a0059cb7ea9f3d499039b961351f7a040ebb05c72497e4104fe99",
+    "brightness": 128.16,
+    "classes": [
+      0,
+      2,
+      4
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image695.jpg",
+    "package_label": "dataset/labels/evaluation/train__image695.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image699.jpg",
+    "filename": "train__image699.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "a1b69b6c906c76c0f3ef6f1436cbc0c4eb72c8709493965a2585920d4af7083d",
+    "label_sha256": "85a606f26073a1c3aed0ab464cfc492c437d66690a66b987a9508be20e4adada",
+    "brightness": 124.79,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image699.jpg",
+    "package_label": "dataset/labels/evaluation/train__image699.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image702.jpg",
+    "filename": "train__image702.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "7b37296212f3a148ba924aa3678de02872f264375b249284d352d8969a605af1",
+    "label_sha256": "5b29d59c7cf3674599918e4fe4be2ade7d796b801113396b09795c9571411a98",
+    "brightness": 124.28,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image702.jpg",
+    "package_label": "dataset/labels/evaluation/train__image702.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image703.jpeg",
+    "filename": "train__image703.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 664,
+    "image_sha256": "90a6d18d0f0feb84e693d834d42c3ed6e4d3fa11a84928d0d7e956328eff95fb",
+    "label_sha256": "5f37eebe5f77b2c7295c74dfbff3a0111f5e77bb9384c1dddd03a334d144ce0e",
+    "brightness": 108.92,
+    "classes": [
+      0,
+      2
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image703.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image703.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image706.jpeg",
+    "filename": "train__image706.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 870,
+    "image_sha256": "d34b7d47c53f131fb46225e94f4b8359139996a32892d5aeafb1ef5ffa540c53",
+    "label_sha256": "6fdfcbf98a502e0fff8f3f5c07c181da0794707686f26f58319a04b1fc9a608a",
+    "brightness": 104.93,
+    "classes": [
+      0,
+      2
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image706.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image706.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image707.jpg",
+    "filename": "train__image707.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 871,
+    "image_sha256": "7819190ea773e267887a4f2a0737573aa9ad12795e62570c7859acf6471370c0",
+    "label_sha256": "ce69831ba7e41f36d333d465227f9484f28efcafc8a67a28063b7350e89cee44",
+    "brightness": 78.36,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 3,
+      "helmet": 3,
+      "vest": 3
+    },
+    "package_image": "dataset/images/evaluation/train__image707.jpg",
+    "package_label": "dataset/labels/evaluation/train__image707.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image711.jpg",
+    "filename": "train__image711.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "328d3176c8cb9f86590843a5c7f8552dacbc06ba084e31decad44fa430c5de97",
+    "label_sha256": "b63390122c205a0489d7b4dcc5433a5bd3a8b1e417082b62c4c014627a082dd6",
+    "brightness": 96.45,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 2,
+      "helmet": 2,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image711.jpg",
+    "package_label": "dataset/labels/evaluation/train__image711.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image712.jpg",
+    "filename": "train__image712.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "d77dc2195a33bee5e7c87492df113b8cc3017425804208f4162ea453de50d4b6",
+    "label_sha256": "d64d7f15925778c0c44110184b974730d1ad9bf560fc910f60b6d863043f1537",
+    "brightness": 123.48,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image712.jpg",
+    "package_label": "dataset/labels/evaluation/train__image712.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image713.jpg",
+    "filename": "train__image713.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "9e81a656e760613bc06c82d5ed0ab37da4405a5174503cb4549f31f5848d27ba",
+    "label_sha256": "fe1e0c5c6430cf6b16f3d6122d42c34d42ec1178c51ededd696fbe06be920d2a",
+    "brightness": 126.9,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image713.jpg",
+    "package_label": "dataset/labels/evaluation/train__image713.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image715.jpg",
+    "filename": "train__image715.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "cbf6f3d1ef6898e89ed5d86e67254e8b5f91af9299c0dd545097cd26e1936cf6",
+    "label_sha256": "fc93b5270b598ee014569b66bd6ee682f61759cf07b99d56aaf9589a1656372a",
+    "brightness": 100.51,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "person": 2,
+      "vest": 1,
+      "helmet": 2,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image715.jpg",
+    "package_label": "dataset/labels/evaluation/train__image715.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image716.jpg",
+    "filename": "train__image716.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "2c90f9782fff5f25d17a37c60cb05e7973bf8ad129aab5dc269e5b7243be21b8",
+    "label_sha256": "6d6bff34340887f47b70f2efeeb3dcf1d6e9a3894e8f87684641ac6feae87ff3",
+    "brightness": 126.64,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 2,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image716.jpg",
+    "package_label": "dataset/labels/evaluation/train__image716.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image721.jpg",
+    "filename": "train__image721.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 882,
+    "image_sha256": "93a340ae7075fc746a98298496b8567982b2435aa96eb2f3d6afe081d92abf84",
+    "label_sha256": "30b04567a534f33e1783dc5493509f5a14dd2c0e0fda70204bbf25f042b3a314",
+    "brightness": 30.0,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 4,
+      "vest": 3,
+      "helmet": 5
+    },
+    "package_image": "dataset/images/evaluation/train__image721.jpg",
+    "package_label": "dataset/labels/evaluation/train__image721.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image723.jpg",
+    "filename": "train__image723.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "b3115b57f14d973066e6cde1db581c2b0a7daf7a6e0ab7e469e12fdae6ead4b7",
+    "label_sha256": "e2bd57f8d6848a20bbb5eaad677ba732a8e672944a039ac5c3a16dc9274a4982",
+    "brightness": 73.59,
+    "classes": [
+      0,
+      2
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image723.jpg",
+    "package_label": "dataset/labels/evaluation/train__image723.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image724.jpg",
+    "filename": "train__image724.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "a59cbd856c0ece585d06865286d4cf625e9b596101c02d0f595904d525303968",
+    "label_sha256": "921901215a2108e932042a7f5c93f8ea717615918964bb3916fbd001ca862130",
+    "brightness": 124.72,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image724.jpg",
+    "package_label": "dataset/labels/evaluation/train__image724.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image725.jpg",
+    "filename": "train__image725.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "7ca7445d6fb3f21e8f8834686c54244d07eaa25e8beb90549da8d26a5ef0c17e",
+    "label_sha256": "959082263238ffce65cd85e5aebe3f9a4534bae75805f80ff908355b4fbcd028",
+    "brightness": 124.72,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image725.jpg",
+    "package_label": "dataset/labels/evaluation/train__image725.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image727.jpg",
+    "filename": "train__image727.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "d827ea7b091ec4d06e54c99a8e4d6825a66a1030dd9fa6c7df9d38d42b3b00f6",
+    "label_sha256": "01573955d7c4ee823d2b71d5e933335aa6b0f50889b3485bd20230051b63dae7",
+    "brightness": 54.6,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "helmet": 2,
+      "vest": 1,
+      "person": 2,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image727.jpg",
+    "package_label": "dataset/labels/evaluation/train__image727.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image729.jpg",
+    "filename": "train__image729.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "b8f40fa38c247b413993a54fb799e410c294fdfddc202368b3526f78a76a7cd6",
+    "label_sha256": "e5948eb70f0fa2be5f0780ff257aceba166f433cb9f06d0481dd420b60795628",
+    "brightness": 66.08,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 3,
+      "person": 4,
+      "no_vest": 3
+    },
+    "package_image": "dataset/images/evaluation/train__image729.jpg",
+    "package_label": "dataset/labels/evaluation/train__image729.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image730.jpg",
+    "filename": "train__image730.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "90efb030aecdd7e0b8a0b142deb54dd98f8831da09c2d5d4150ce81d471e3d94",
+    "label_sha256": "82387eb7588c269a3f3e82f47fc5964cd8802b69e8746d62d335d0a5f65ff0b1",
+    "brightness": 124.56,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image730.jpg",
+    "package_label": "dataset/labels/evaluation/train__image730.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image731.jpg",
+    "filename": "train__image731.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "c6222c26b5f0640526d47812e5765715b4b7dabc1babf7f63c1a9bced4347263",
+    "label_sha256": "7b1c68c1baf6fd2898110c30c894219f49433ebdfef72ffb4738ac152651bb23",
+    "brightness": 124.21,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image731.jpg",
+    "package_label": "dataset/labels/evaluation/train__image731.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image732.jpg",
+    "filename": "train__image732.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "19327e3a32a2d2f2ca6ce14989b00b4f682e7c369ba8f4f6ca2ec62894f2cbd0",
+    "label_sha256": "e1bf6cc9f9be429de23fa0a4b8cdd9d157ad7d0bbd442a443e5329124f663049",
+    "brightness": 119.45,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image732.jpg",
+    "package_label": "dataset/labels/evaluation/train__image732.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image733.jpg",
+    "filename": "train__image733.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "bfc90defee68750835fd32efb59ef867b9f15f3714addf73e25218b50809c21d",
+    "label_sha256": "79bd11e1d9f26f982451490828edd575f00dee966cc1a50a6248f81b1f66e751",
+    "brightness": 123.56,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image733.jpg",
+    "package_label": "dataset/labels/evaluation/train__image733.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image735.jpg",
+    "filename": "train__image735.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "7337d4ddcb34e726224f650791f2131d7e4dfcb2196cd51127bed7e6db0aa543",
+    "label_sha256": "db0fce0a7317a814c429852765444058af607faf4b8db2427e56a36dbaac9c9c",
+    "brightness": 76.24,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image735.jpg",
+    "package_label": "dataset/labels/evaluation/train__image735.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image736.jpg",
+    "filename": "train__image736.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "c66ca23a2f59ba6fb71a1368c9e463db23ed44f908ab00ed85133d708d4e6ea4",
+    "label_sha256": "0aaa5f57cac1573c3891c4402b313944fd8e7c54b79044d7c76f2638b307d16e",
+    "brightness": 124.43,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image736.jpg",
+    "package_label": "dataset/labels/evaluation/train__image736.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image737.jpg",
+    "filename": "train__image737.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "b860738bd29ae0ab76b424545b68f0973dad4c774aff708c0f188682ae2f85ac",
+    "label_sha256": "f9263544c291b379efba8818dff6b3b492b0095a945eb3ab574d73042a4453b1",
+    "brightness": 119.07,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image737.jpg",
+    "package_label": "dataset/labels/evaluation/train__image737.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image738.jpg",
+    "filename": "train__image738.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "81429a165c98452892860858c9a0b1a004fdbd1351540791ccd2900ebf3d3244",
+    "label_sha256": "a13519325276ae62cc40a235922e7db1b39de4248929d8a8df38e38ec11dba03",
+    "brightness": 122.81,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image738.jpg",
+    "package_label": "dataset/labels/evaluation/train__image738.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image740.jpg",
+    "filename": "train__image740.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "b18d3ef6bbeba9c6b724f0d1cb4341c7e82e06cd9d4f3efa270d1f35b4332c24",
+    "label_sha256": "e4dca94b1f6578330634aa174c4bae4b46956f9a254c597a5cc04783c6a1d0fa",
+    "brightness": 90.72,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image740.jpg",
+    "package_label": "dataset/labels/evaluation/train__image740.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image741.jpg",
+    "filename": "train__image741.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "14a99fe5f517264dd3adcd1061811b9a5fe6735bc99adc992231194aeeebe769",
+    "label_sha256": "ea05d53deea13421ede2d1b72e2d454e13a0430fa535942a145d86d9ade899ac",
+    "brightness": 124.52,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image741.jpg",
+    "package_label": "dataset/labels/evaluation/train__image741.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image743.jpg",
+    "filename": "train__image743.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "40361c95d964bec4ba4389c930d3d7c54197a373b9506b386c9ef1fa226aba06",
+    "label_sha256": "383e0293f02ed766bb69073e1da3c1d64f5324357b9587cff3c1f9f5550f4743",
+    "brightness": 79.08,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image743.jpg",
+    "package_label": "dataset/labels/evaluation/train__image743.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image744.jpg",
+    "filename": "train__image744.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "5fc7fe9ef111225e98c38f6897bc52af48396204bb7994ef8e286dd7e56a1fb8",
+    "label_sha256": "1472a7278c2ada2af61dd1144cc38cf84f26c5d35e5efd29b40ef524994bc2e0",
+    "brightness": 124.57,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image744.jpg",
+    "package_label": "dataset/labels/evaluation/train__image744.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image745.jpg",
+    "filename": "train__image745.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "2ab4973c78b301cde0ea2bff2c08b8f52e36e21d292cb072a0c00384f17f70d8",
+    "label_sha256": "38fadde8e2fc162f167489ea0184ead179e0fb35f740f32f2c977b14540e7ab7",
+    "brightness": 119.14,
+    "classes": [
+      2
+    ],
+    "boxes": {
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image745.jpg",
+    "package_label": "dataset/labels/evaluation/train__image745.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image768.jpg",
+    "filename": "train__image768.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 923,
+    "image_sha256": "2257ae1b085ac2d6c7706c5bc86afe07190598ac3b8ed32d27d72d5d5bcc6d62",
+    "label_sha256": "91e77ccdb8147c5126985b462ecbf91efd0b8d9b70ed8d3136238270d71e5e50",
+    "brightness": 146.63,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image768.jpg",
+    "package_label": "dataset/labels/evaluation/train__image768.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image769.jpg",
+    "filename": "train__image769.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 923,
+    "image_sha256": "5f528ff756952ce0e2b59e61ac08e3b9bf8ae9bcf455c28a796cc07a1b0daea6",
+    "label_sha256": "7af4fff49209370b5da4b336a84e04ff114499b51fcbe6f7d08081396b27bccd",
+    "brightness": 146.65,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image769.jpg",
+    "package_label": "dataset/labels/evaluation/train__image769.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image784.jpg",
+    "filename": "train__image784.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 938,
+    "image_sha256": "39a263dd6931e7ca70b85348cdd35c3fed9ca5c938c391023d438b24fbe8910e",
+    "label_sha256": "9add4f00e2fe089405fea1095bf61894fc30a24c59ac25194542e80b0dcd2135",
+    "brightness": 85.2,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 10,
+      "person": 6,
+      "vest": 7
+    },
+    "package_image": "dataset/images/evaluation/train__image784.jpg",
+    "package_label": "dataset/labels/evaluation/train__image784.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image790.jpg",
+    "filename": "train__image790.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 944,
+    "image_sha256": "94088f946bdf1c5ebde2b4aafc04ae511c3f4e75b6b5c5f513650d840bf49eae",
+    "label_sha256": "adc6b070ff2960868d3132dd0e31b93b931fb37b2e9125932c82494272cbf593",
+    "brightness": 86.58,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image790.jpg",
+    "package_label": "dataset/labels/evaluation/train__image790.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image791.jpg",
+    "filename": "train__image791.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 944,
+    "image_sha256": "0cfe1c8dc836851d02f7acd1c0e03b70a54dcccdaa5b9f086dcbadfe0178e01e",
+    "label_sha256": "0d34f98bf5fe6042e0bbc57697352dbd722b4cca59a03aacc9a2cebc0e95a2c1",
+    "brightness": 86.65,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image791.jpg",
+    "package_label": "dataset/labels/evaluation/train__image791.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image792.jpg",
+    "filename": "train__image792.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 944,
+    "image_sha256": "6e0a1a12a55417ec669186e661b34613fe752248c37299819eb217784a1b3e20",
+    "label_sha256": "23081237ae558637710f09b64987b2d53786aa89e83a5434e1c2a384459ec4b5",
+    "brightness": 87.54,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image792.jpg",
+    "package_label": "dataset/labels/evaluation/train__image792.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image793.jpg",
+    "filename": "train__image793.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 944,
+    "image_sha256": "df440f737d739a7ebb537b70fa3f352f2202f55aa8af99f9402b028a2ffeb2c5",
+    "label_sha256": "07ada65feb0dbd3e11705e198cc3ecfb87f948419cf1fe7dab9b5b6693efc3db",
+    "brightness": 88.21,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image793.jpg",
+    "package_label": "dataset/labels/evaluation/train__image793.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image814.jpg",
+    "filename": "train__image814.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "4a664c6237311e3952e494ea813c6336f1d2e3910506984010e298cf68e68677",
+    "label_sha256": "db44a6a2311f2713b09655397232d1b32faec85dece1f74e3c04a9b1cc94797f",
+    "brightness": 135.99,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image814.jpg",
+    "package_label": "dataset/labels/evaluation/train__image814.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image815.jpg",
+    "filename": "train__image815.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "654f1512c805fea8ac18b7ba7ddabab22f13f45de62f48673531c7ed6519b474",
+    "label_sha256": "9b27d2237b85b301d4bc347c94977cc95b87085a256dd9e98877ff29278055ab",
+    "brightness": 127.14,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image815.jpg",
+    "package_label": "dataset/labels/evaluation/train__image815.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image816.jpg",
+    "filename": "train__image816.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "129cd35635199930372cbfc4ed75d1a7ca930d1a37e330692b2936270a457e07",
+    "label_sha256": "5d4ef8a5cfc06abbd2afee95330408dab374c7467ae34d1a06a6528d35954f06",
+    "brightness": 128.68,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image816.jpg",
+    "package_label": "dataset/labels/evaluation/train__image816.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image817.jpg",
+    "filename": "train__image817.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "e60e12d6faa0c75504b81625569c7e2a7d0a0040fcce01a642c550a1e17bf68c",
+    "label_sha256": "f77bac68b9030ae63c23446d4e4711f8c0ed1e408cd5d1705465e7d4356b35c7",
+    "brightness": 128.64,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image817.jpg",
+    "package_label": "dataset/labels/evaluation/train__image817.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image820.jpg",
+    "filename": "train__image820.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "ce2ed3cb56e73327f4b894264be4742c07920ba13383c38214d587f15d9aa59e",
+    "label_sha256": "a9c40362757459b28874b78790e2c1610b8f86961440e86ea42e868ce1c84b4c",
+    "brightness": 128.94,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image820.jpg",
+    "package_label": "dataset/labels/evaluation/train__image820.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image821.jpg",
+    "filename": "train__image821.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "6a43ee723546c98974770bff899b6bd3fd5a0473225c778f1c44ccd48b349332",
+    "label_sha256": "3359fe74cc521ca9377f777c223e8bcd5646b62f165f00e62d79aec52ab7c547",
+    "brightness": 132.69,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image821.jpg",
+    "package_label": "dataset/labels/evaluation/train__image821.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image822.jpg",
+    "filename": "train__image822.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "59926417f40d471b791810242a0347186838345f1333b78ed38feb0fa876a655",
+    "label_sha256": "4ae1b260519ff9a6554def948a203759d12ee5a04c185ce4af752dc74914cde4",
+    "brightness": 135.24,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image822.jpg",
+    "package_label": "dataset/labels/evaluation/train__image822.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image823.jpg",
+    "filename": "train__image823.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "638c0e58b6670e88558f7d0b8769e43687d851b63a0ea603c622f9d323e38771",
+    "label_sha256": "3c010ac3053193a452c6f8138ef6cacae79824204cbf435918d9734a78d4d165",
+    "brightness": 134.89,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image823.jpg",
+    "package_label": "dataset/labels/evaluation/train__image823.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image827.jpg",
+    "filename": "train__image827.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "c0319abf324767765c0504432e352c4d1c4addb221bf54200372b18ed41599b1",
+    "label_sha256": "816777fa0c6e3cd2bfeade147efb337929867e0d5423f9955da8afdff667fa2d",
+    "brightness": 133.79,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image827.jpg",
+    "package_label": "dataset/labels/evaluation/train__image827.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image828.jpg",
+    "filename": "train__image828.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "8e6b834e7eae9f3440c6aade2c3c20efef7490b2deea6f27b2338c86380268ac",
+    "label_sha256": "f37f6d94e8902fd598f241130ba0a4c4f886b029dbc708bfdd72fd05c1bccff6",
+    "brightness": 137.34,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image828.jpg",
+    "package_label": "dataset/labels/evaluation/train__image828.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image829.jpg",
+    "filename": "train__image829.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "8c5d8e56d8cab2d68288c17e6164cdcf664418301c39f2e789a362f512c3e374",
+    "label_sha256": "b37aba4e473ff84356194c7b3e862c042f3cab18f99202a25563f90cf00eea5b",
+    "brightness": 137.0,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image829.jpg",
+    "package_label": "dataset/labels/evaluation/train__image829.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image832.jpg",
+    "filename": "train__image832.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "e8c77c10b5d65742cc45341d751cedf30f85ac24b7e14789414fda6f3ada4d2b",
+    "label_sha256": "fef3d2ae3d9d5ff715ca9435b42ffe2cf55c16fa399e25ba7115a22168204dec",
+    "brightness": 134.28,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image832.jpg",
+    "package_label": "dataset/labels/evaluation/train__image832.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image833.jpg",
+    "filename": "train__image833.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "dfa64f021748205611756f5c9f1ffeb905096919c2031d400182c619d0cfbba8",
+    "label_sha256": "3f000312b006dcf25b1f3a0cd9c3e01b9f638ed6abd68e336e2db276528b2406",
+    "brightness": 128.2,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image833.jpg",
+    "package_label": "dataset/labels/evaluation/train__image833.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image835.jpg",
+    "filename": "train__image835.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "9c2783ac791a09a705eab923e1bdb167308fe89ca0f5df90a327ddfba8027167",
+    "label_sha256": "07daef06a12f9bd63dc7addac8b85b07a8b01a0e7e55aeaf7393eec06d80c160",
+    "brightness": 134.68,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image835.jpg",
+    "package_label": "dataset/labels/evaluation/train__image835.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image843.jpg",
+    "filename": "train__image843.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 448,
+    "image_sha256": "b9829bf826b9696b28e08f17c9247c3a485b239aa66607379760bd47f29d7b6b",
+    "label_sha256": "79ae93e275aa48f9ee88371b56db6fb3843f05f1207f774c9027276ac036dca3",
+    "brightness": 99.67,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image843.jpg",
+    "package_label": "dataset/labels/evaluation/train__image843.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image844.jpg",
+    "filename": "train__image844.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 448,
+    "image_sha256": "8631bd31aa838a7665b0bb1c413457aa289a76ad6236c258a010b1247c2908cc",
+    "label_sha256": "5906df32e459b7553e84f45e5dd803689e0e3989acebdc0471caefac08f917f6",
+    "brightness": 109.38,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image844.jpg",
+    "package_label": "dataset/labels/evaluation/train__image844.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image845.jpg",
+    "filename": "train__image845.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 448,
+    "image_sha256": "13aa8c3aebc1471fc2677b02292bedd1a1a49be439bf7a2189e9a7c5b4e641b5",
+    "label_sha256": "95ea5faf71b9edad4eaecec1d7351f3eec18874a0608d5e73e7a21c260891a20",
+    "brightness": 108.98,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/train__image845.jpg",
+    "package_label": "dataset/labels/evaluation/train__image845.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image849.jpg",
+    "filename": "train__image849.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 556,
+    "image_sha256": "93df5742c070da6edd068338e8efbdf5009c030ef86739b9fe20a29ebc550e54",
+    "label_sha256": "2180df3024f7be0843c2fce231592836c0f657b1dfd2da400b2972407a736223",
+    "brightness": 105.1,
+    "classes": [
+      3
+    ],
+    "boxes": {
+      "vest": 5
+    },
+    "package_image": "dataset/images/evaluation/train__image849.jpg",
+    "package_label": "dataset/labels/evaluation/train__image849.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image853.jpg",
+    "filename": "train__image853.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 558,
+    "image_sha256": "3e67c50919e601cc1365b93c9e35cff35a6ba52c559819d012815b5aeb6b6ded",
+    "label_sha256": "29741e19d931e3c7916f065a8b77435e62ebaa2ad906650738f3fcc19f087a5e",
+    "brightness": 103.66,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 2,
+      "vest": 2,
+      "person": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image853.jpg",
+    "package_label": "dataset/labels/evaluation/train__image853.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/train__image924.jpeg",
+    "filename": "train__image924.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 1066,
+    "image_sha256": "d7bfb370acdb317de606a2451e64504def3f22038cedeb080f475152aa313c75",
+    "label_sha256": "0820adbd635629a41f1cf043bce109492cd339baa2ecef4e9e4f27cf53e71ce0",
+    "brightness": 98.19,
+    "classes": [
+      0,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 2,
+      "helmet": 2,
+      "no_vest": 2
+    },
+    "package_image": "dataset/images/evaluation/train__image924.jpeg",
+    "package_label": "dataset/labels/evaluation/train__image924.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image117.jpg",
+    "filename": "val__image117.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 1152,
+    "image_sha256": "7599316f243b98c048997568b9e450fe5ef9f533c99ecf617096519d1e51c36b",
+    "label_sha256": "1abcef96e1cbfc91302cb945ae67fde93654fd5a1e98b47789fddaa6463c83df",
+    "brightness": 72.89,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 10,
+      "vest": 9,
+      "person": 10
+    },
+    "package_image": "dataset/images/evaluation/val__image117.jpg",
+    "package_label": "dataset/labels/evaluation/val__image117.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image1203.jpg",
+    "filename": "val__image1203.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      685
+    ],
+    "group_id": 1157,
+    "image_sha256": "0387c52edb7955a1aedc563def8698cb554e63fca8ee2b7afe52bc513a289e77",
+    "label_sha256": "07ef9c1a3c95b93a9fc4356aedb8587cd4d95eb0b7c19628cb7226588d3fcbbf",
+    "brightness": 98.52,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 2,
+      "person": 2,
+      "no_vest": 2
+    },
+    "package_image": "dataset/images/evaluation/val__image1203.jpg",
+    "package_label": "dataset/labels/evaluation/val__image1203.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image1248.jpg",
+    "filename": "val__image1248.jpg",
+    "split": "test",
+    "size": [
+      1023,
+      768
+    ],
+    "group_id": 1163,
+    "image_sha256": "976a418670ad8c9971a385f5ae2d585cc045e153b4bf603d88be6bdfe6a8d050",
+    "label_sha256": "7b7f076e9cb9e4b37e3e65df667d1f1a9c8e080a2ae7690d60843517fc1a1795",
+    "brightness": 68.45,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image1248.jpg",
+    "package_label": "dataset/labels/evaluation/val__image1248.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image1333.jpg",
+    "filename": "val__image1333.jpg",
+    "split": "test",
+    "size": [
+      678,
+      1024
+    ],
+    "group_id": 1169,
+    "image_sha256": "3a0e1ac1dbb843a308ba743487453d657493ca5f84ae7f8a0cd1924b683b033d",
+    "label_sha256": "2fe3910976d8d77a3ad82682ad83049afe70e35c2ad08ea51b5ebf2519bf2e9c",
+    "brightness": 162.82,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 1,
+      "person": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image1333.jpg",
+    "package_label": "dataset/labels/evaluation/val__image1333.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image1369.jpg",
+    "filename": "val__image1369.jpg",
+    "split": "test",
+    "size": [
+      1024,
+      819
+    ],
+    "group_id": 1173,
+    "image_sha256": "3cdd44c9ab5fcb826ae2372fe8912868d6c5a05b88f9ba3f998693887aa046d6",
+    "label_sha256": "0e3271248c05237705ad813e1325b6d4181c92cce168c693ddc4d7c72b2ad571",
+    "brightness": 62.35,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "no_helmet": 4,
+      "person": 4,
+      "no_vest": 4
+    },
+    "package_image": "dataset/images/evaluation/val__image1369.jpg",
+    "package_label": "dataset/labels/evaluation/val__image1369.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image1392.jpg",
+    "filename": "val__image1392.jpg",
+    "split": "test",
+    "size": [
+      612,
+      408
+    ],
+    "group_id": 1177,
+    "image_sha256": "2985fe1c0f6787a82c51c434b19fdba3446494afea963c932eb5088699422a38",
+    "label_sha256": "19a15ad7454170637ef9c1ad5e8ed5591163d04e38f220431360ecd377d0679f",
+    "brightness": 40.16,
+    "classes": [
+      1,
+      2,
+      4
+    ],
+    "boxes": {
+      "person": 1,
+      "no_helmet": 1,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image1392.jpg",
+    "package_label": "dataset/labels/evaluation/val__image1392.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image199.jpg",
+    "filename": "val__image199.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 742,
+    "image_sha256": "d565554563ad44cc0a5503fb350771886aa49c95bb1d72a1f95b7d1e5ed14028",
+    "label_sha256": "61629c20bdeb4da1c6afbc340233c0ada6c9f6da571d4a5db93cb22ba90591a9",
+    "brightness": 83.83,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 2
+    },
+    "package_image": "dataset/images/evaluation/val__image199.jpg",
+    "package_label": "dataset/labels/evaluation/val__image199.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image212.jpg",
+    "filename": "val__image212.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 871,
+    "image_sha256": "bee046863836454905411bf9623a721720fb9d9d53df68f31f4ac6cfc094e8bd",
+    "label_sha256": "d18120d9382757b379cf4d1decf5c42c30c2959a0a9c92ca820a27c2541f0cda",
+    "brightness": 57.03,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 3,
+      "helmet": 3,
+      "person": 3
+    },
+    "package_image": "dataset/images/evaluation/val__image212.jpg",
+    "package_label": "dataset/labels/evaluation/val__image212.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image230.jpg",
+    "filename": "val__image230.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "79a77824ed74f7237f11a72054a97c418c938e62bb2ccd3572d468a7ad407fee",
+    "label_sha256": "d2f5f3aa9f030996b3be0b123aab2f09d0ccfa826c18b7da8fb15c895218cc1d",
+    "brightness": 134.03,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image230.jpg",
+    "package_label": "dataset/labels/evaluation/val__image230.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image27.jpeg",
+    "filename": "val__image27.jpeg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 713,
+    "image_sha256": "3746c24a3b12857bba34521e2924960a22987016f7029eb4fd69f71dfc344cc1",
+    "label_sha256": "d551686431504b6f375bd94833555ad763548575a8de652e4f609491f16b4a7d",
+    "brightness": 87.24,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image27.jpeg",
+    "package_label": "dataset/labels/evaluation/val__image27.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image330.jpg",
+    "filename": "val__image330.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "4815828f5c05da8184e4c3c10b934f1869aae957726c8001fec84ce7d1b1c4d6",
+    "label_sha256": "922d1ddd7bbc9044c57ab9da1c46a40751cb677ba16516e9f34fd19e55f689a1",
+    "brightness": 118.2,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image330.jpg",
+    "package_label": "dataset/labels/evaluation/val__image330.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image337.jpg",
+    "filename": "val__image337.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "be5f170c55899a7d0e3cf148266fb935af9fb011f4b96668b2b4f3961a1c5718",
+    "label_sha256": "b2630581bc1a7a46d1d8e14c3e5931f6334d1d51c17597022fd7fa3f211d95ea",
+    "brightness": 118.27,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image337.jpg",
+    "package_label": "dataset/labels/evaluation/val__image337.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image347.jpg",
+    "filename": "val__image347.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 447,
+    "image_sha256": "ce65644b1c74a38dee74c63b11b52225851216401ee2374dbac7c9ea2fbe4e41",
+    "label_sha256": "e5cdfdb72c117380a5b276372c7fa2b9b3d23044a73fc3587c463c3e031b12aa",
+    "brightness": 79.48,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image347.jpg",
+    "package_label": "dataset/labels/evaluation/val__image347.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image464.jpg",
+    "filename": "val__image464.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 1217,
+    "image_sha256": "c08e115ee3107f81be356bc4799dcd71a69300113b06b83acc8b4bf26e75e753",
+    "label_sha256": "fe735172def11b048dec3cd59541956168df7afc4e5c185b7c053de4f400d43d",
+    "brightness": 125.23,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 4,
+      "vest": 5,
+      "helmet": 4
+    },
+    "package_image": "dataset/images/evaluation/val__image464.jpg",
+    "package_label": "dataset/labels/evaluation/val__image464.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image487.jpg",
+    "filename": "val__image487.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "b9455e1ea0bc634603b9efb562c6789ac8d6fd946f7898a23c082e6fe5b2123e",
+    "label_sha256": "ff9d614367440f45b2b80deb8e892f09a63c4f14f7b49f17f20ca7a6b958baa6",
+    "brightness": 128.85,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image487.jpg",
+    "package_label": "dataset/labels/evaluation/val__image487.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image669.jpg",
+    "filename": "val__image669.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "9542dc7eb744083d0a22da4a150fb6371d6610f017ede9ef22988f89a8db07a2",
+    "label_sha256": "0009f9ff61cee006c420093087e9def9a4eb10894da1efa077132f15362ddbb6",
+    "brightness": 123.48,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image669.jpg",
+    "package_label": "dataset/labels/evaluation/val__image669.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image670.jpg",
+    "filename": "val__image670.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "7475975988f9326403cf24f078b7c091f4f2eab39774d23575b0e01fe678e89c",
+    "label_sha256": "f789e895a4d4e094dd53a6c490cd2212f9e9f62414fdd6d0657476a7b407a69e",
+    "brightness": 119.91,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image670.jpg",
+    "package_label": "dataset/labels/evaluation/val__image670.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image674.jpg",
+    "filename": "val__image674.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "0eac08089d914d8f83b8c6f772b6b7cedb214fd9335f0fb8d63731bd71ab0fbd",
+    "label_sha256": "608e0f50a64568b6b8c98b083335c7b1f47420b1ec0768dd90dcb39fb369a237",
+    "brightness": 123.78,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image674.jpg",
+    "package_label": "dataset/labels/evaluation/val__image674.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image698.jpg",
+    "filename": "val__image698.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 851,
+    "image_sha256": "b6b5d960751c073c5793aa22b72e8957b365209770d20bb5a9bad9b4dc9645bd",
+    "label_sha256": "0b850e6a2ceb23da0aa4794e09d1dbfa35083e130739d15bb7a88da89ad6e95a",
+    "brightness": 113.78,
+    "classes": [
+      0,
+      2,
+      3,
+      4
+    ],
+    "boxes": {
+      "helmet": 2,
+      "vest": 1,
+      "person": 2,
+      "no_vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image698.jpg",
+    "package_label": "dataset/labels/evaluation/val__image698.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image705.jpg",
+    "filename": "val__image705.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "0b72cfc1a70c64910a80c302eba558ba1a4a70e8a29e7b1cf0051cad48ce6beb",
+    "label_sha256": "6a8501977f103db396cf5ad5bd2dc08dc343c77dc3324fb3a445d71d0321be7b",
+    "brightness": 121.74,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "person": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image705.jpg",
+    "package_label": "dataset/labels/evaluation/val__image705.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image709.jpg",
+    "filename": "val__image709.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "acd89659a7228b8e5a43485c93e5445e2f863411fe4e924a172a8922020b0914",
+    "label_sha256": "60239b0492794031bb47ab9d5b67bc7d08dfc9273a5b44be4ecf5eec9302c925",
+    "brightness": 124.74,
+    "classes": [
+      0,
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image709.jpg",
+    "package_label": "dataset/labels/evaluation/val__image709.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image719.jpg",
+    "filename": "val__image719.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 427,
+    "image_sha256": "b6b6706eefef6dcefd9b05dc8a08af9e90739175863f4ee747df08cb20be5e7c",
+    "label_sha256": "bbb537f5d79d7022458a1d84d1c2c87f1695ceb946abfcb8298a1494433429db",
+    "brightness": 122.79,
+    "classes": [
+      2,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "person": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image719.jpg",
+    "package_label": "dataset/labels/evaluation/val__image719.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image824.jpg",
+    "filename": "val__image824.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "d29a9c05b2d3c6a06ccb26bed9eb8e4808d1e51463b59ada064a8adae4e86805",
+    "label_sha256": "40c853c3336540472c2b743c062123bb063a7517d048313eb99e6ac905a09bdb",
+    "brightness": 134.99,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "helmet": 1,
+      "vest": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image824.jpg",
+    "package_label": "dataset/labels/evaluation/val__image824.txt"
+  },
+  {
+    "image": "/Users/tranquochao/Documents/Archive1/HCMUT/EdgeAI-PPE-System/ppe-research/datasets/construction-ppe-5class-curated/images/test/val__image826.jpg",
+    "filename": "val__image826.jpg",
+    "split": "test",
+    "size": [
+      640,
+      640
+    ],
+    "group_id": 441,
+    "image_sha256": "64b77518d5c65fc26ab0a78df1859d00f5a66508dff8d84936091fc510be7f29",
+    "label_sha256": "796bf79501795a078bb2922bc726c6c9d29c74aaa7aa66cc0a596215d19b7eed",
+    "brightness": 131.06,
+    "classes": [
+      0,
+      3
+    ],
+    "boxes": {
+      "vest": 1,
+      "helmet": 1
+    },
+    "package_image": "dataset/images/evaluation/val__image826.jpg",
+    "package_label": "dataset/labels/evaluation/val__image826.txt"
+  }
+]

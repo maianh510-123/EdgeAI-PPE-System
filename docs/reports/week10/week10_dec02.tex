@@ -1,0 +1,160 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,booktabs,tabularx,graphicx}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\DeclareGraphicsExtensions{.png}
+
+\begin{document}
+{\small WEEK 10 PROGRESS REPORT \hfill MINH KHUÊ}
+
+\vspace{4pt}
+{\LARGE\bfseries Edge optimization and benchmarking\par}
+
+\section{ONNX export and prediction agreement}
+
+This week, we exported the December 1 five-class YOLO11n checkpoint,
+compared PyTorch and ONNX Runtime predictions, and refreshed the Mac CPU
+benchmark. The ONNX build passed validation. The comparison found one
+unmatched detection, so exact parity remains open.
+
+\subsection*{Verified export}
+The source was \texttt{train\_27\_11\_2026/best.pt} from commit
+\href{https://github.com/maianh510-123/EdgeAI-PPE-System/commit/4895c9a40410e57667893794d276c17a8bca5df4}{\texttt{4895c9a}}.
+The exported graph uses ONNX opset 17, batch size 1, and a static FP32
+$1\times3\times640\times640$ input. It occupies 10.079 MiB.
+Non-maximum suppression (NMS) runs outside the graph. The export passed
+the ONNX checker and an ONNX Runtime CPU smoke test.
+
+\begin{center}
+\includegraphics[width=0.73\linewidth,height=57mm,keepaspectratio]{figures/netron_dec01.png}
+
+{\small Figure 1. Netron inspection of the verified December 1 ONNX export.}
+\end{center}
+
+\subsection*{Comparison on 208 labeled images}
+The two backends received identical preprocessed inputs and used the same
+postprocessing. Detections were matched one-to-one by class and box overlap.
+The backends matched 1,018 detections, with mean box overlap of 0.99999929
+by intersection over union (IoU).
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Result & PyTorch & ONNX Runtime\\
+\midrule
+Total predictions & 1,018 & 1,019\\
+Unmatched predictions & 0 & 1\\
+Missing-helmet recall & 3/49 (6.12\%) & 3/49 (6.12\%)\\
+Missing-vest recall & 40/58 (68.97\%) & 40/58 (68.97\%)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+A small confidence difference moved one ONNX missing-helmet candidate above
+the fixed threshold. That prediction was a false positive under the
+evaluation labels. Both backends matched the same ground-truth instances.
+Team acceptance of the exception remains open, and the low missing-helmet
+recall needs review against the labeled examples.
+
+\newpage
+\section{Mac CPU software execution baseline}
+
+The December 1 ONNX and the prior Week 6 YOLO11n ONNX were tested in the same
+run on an Apple M1 MacBook Air with eight logical CPUs, 8 GiB RAM, and
+macOS 27.2.1. Both used ONNX Runtime 1.31.1 with the CPU execution provider,
+batch size 1, and FP32 input at $640\times640$.
+
+\begin{center}
+\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Metric & December 1 YOLO11n & Prior YOLO11n rerun\\
+\midrule
+Inference mean / P95 (ms) & 54.70 / 92.75 & 50.56 / 67.78\\
+Pipeline mean / P95 (ms) & 57.07 / 94.87 & 52.64 / 71.55\\
+Measured loop FPS & 17.52 & 18.99\\
+Process CPU (\% of one logical core) & 341.24 & 370.78\\
+Process RAM, mean / peak RSS (MiB) & 181.79 / 364.33 & 182.19 / 280.75\\
+ONNX file size (MiB) & 10.079 & 10.079\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The December export had higher aggregate mean pipeline latency.
+The direction of the gap changed across blocks, leaving the repeatable
+effect of the checkpoint change uncertain.
+
+\subsection*{Measurement procedure}
+
+\begin{enumerate}
+\item Verify both model hashes and use the same ordered manifest of 141 images.
+Decode the images before timing.
+\item Run three fresh-process blocks per model. Perform 20 warm-up calls and
+141 measured calls per block, for 423 measured calls per model. Alternate model
+order between blocks.
+\item Time the runtime call and the full decoded-image pipeline independently.
+The pipeline includes preprocessing, inference, and NMS. Image decoding,
+session setup, display, camera capture, and alert delivery are outside the
+timed region.
+\item Pool per-call latencies for the mean and P95. Compute FPS from the
+timed loop and measure process CPU and resident memory. Keep the per-call
+records, resource samples, and worker logs with the summary CSV.
+\end{enumerate}
+
+All values on this page are software execution measurements. Edge-device
+throughput and camera-to-alert latency will be measured on the deployment
+hardware.
+
+\newpage
+\section{Device selection and remaining checks}
+
+The \textbf{Jetson Orin Nano Super Developer Kit (8 GB)} remains the selected
+target because it supports the planned NVIDIA GPU and TensorRT FP32 and FP16
+test path. The board has yet to arrive. Both Raspberry Pi configurations
+remain proposed backups.
+
+\begin{center}
+\small
+\begin{tabularx}{\linewidth}{@{}p{0.31\linewidth}Xr@{}}
+\toprule
+Configuration & Planned inference path & VND million\\
+\midrule
+Orin Nano Super, 8 GB & Selected. TensorRT plan with 250 GB NVMe storage. & 20.520\\
+Raspberry Pi 5, 8 GB & CPU backup. Reuse FP32 ONNX in ONNX Runtime. & 6.885\\
+Pi 5 + AI HAT+ 13 TOPS & Accelerated backup. Compile and validate an INT8 HEF for Hailo-8L. & 9.477\\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+Prices are setup estimates from the team's Vietnamese retail comparison and
+exclude the shared camera and delivery. The original Jetson Nano is a
+borrow-only option pending verification of JetPack 4 and ONNX parser
+compatibility.
+\href{https://docs.google.com/spreadsheets/d/1ks5WaHKA6TLGfHuNN7LqwDbEHFGMwAHrD81HTzTIQ58/edit?gid=0}{Device pricing and compatibility sheet}
+
+\subsection*{First on-device test}
+
+\begin{enumerate}
+\item Verify the installed board and software versions. The planned stack
+is JetPack 6.2.3 and TensorRT 10.3.0.
+\item Build a TensorRT FP32 reference engine from the verified static
+$640\times640$ ONNX. Check the output against ONNX Runtime on identical inputs.
+\item Compare a separate FP16-enabled engine and measure class recall and
+camera-to-alert performance on the same workload. Record processed FPS,
+P95 alert latency, resource usage, temperature, and power where available.
+\end{enumerate}
+
+\href{https://developer.nvidia.com/embedded/jetpack-sdk-623}{NVIDIA JetPack documentation}
+
+\subsection*{Conclusion}
+Week 10 produced a verified FP32 ONNX export, a paired prediction comparison,
+and an updated Mac CPU baseline. The team still needs to review the parity
+exception and missing-helmet recall. TensorRT engine compatibility, real
+FP16 and INT8 results, and end-to-end benchmarks on Jetson or Raspberry Pi
+remain pending.
+
+\end{document}

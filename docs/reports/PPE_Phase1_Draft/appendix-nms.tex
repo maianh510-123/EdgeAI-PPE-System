@@ -1,0 +1,31 @@
+\chapter{Non-Maximum Suppression}
+\label{app:nms}
+A detector can predict several bounding boxes for one object.
+Non-maximum suppression (NMS) filters these predictions after inference.
+The method compares boxes using intersection over union (IoU), the area
+shared by two boxes divided by the area covered by either box.
+See the Torchvision NMS documentation~\cite{torchvision-nms}.
+
+\section{How It Works}
+\begin{enumerate}
+\item Sort the candidate boxes by confidence, from highest to lowest.
+\item Keep the highest-confidence remaining box.
+\item Remove lower-confidence boxes of the same class whose IoU with the
+kept box exceeds the configured threshold.
+\item Repeat with the remaining boxes until none are left to consider.
+\end{enumerate}
+
+\section{Example}
+The following example applies an IoU threshold of 0.70 to two candidate
+boxes for the same helmet.
+
+\begin{center}
+\fbox{\shortstack{Box A confidence 0.92\\Box B confidence 0.74}}
+\enspace$\longrightarrow$\enspace
+\fbox{\shortstack{Compare overlap\\IoU $=0.80$}}
+\enspace$\longrightarrow$\enspace
+\fbox{\shortstack{Keep Box A\\Suppress Box B}}
+\end{center}
+
+The overlap exceeds the threshold and Box A has the higher confidence.
+A separate helmet detection with low overlap can remain in the output.

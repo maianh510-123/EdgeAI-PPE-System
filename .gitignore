@@ -13,6 +13,12 @@ build/
 dist/
 .cache/
 /docs/reports/week10/tmp/
+/docs/reports/PPE_Phase1_Draft/main.aux
+/docs/reports/PPE_Phase1_Draft/main.fdb_latexmk
+/docs/reports/PPE_Phase1_Draft/main.fls
+/docs/reports/PPE_Phase1_Draft/main.out
+/docs/reports/PPE_Phase1_Draft/main.synctex.gz
+/docs/reports/PPE_Phase1_Draft/main.toc
 /docs/reports/week10/sources/drive_week*.txt
 
 # Local settings and OS files

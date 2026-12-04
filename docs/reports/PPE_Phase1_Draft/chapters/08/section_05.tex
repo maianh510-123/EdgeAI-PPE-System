@@ -1,0 +1,9 @@
+\section{Hardware Deployment Plan}
+Bring up the selected Orin Nano Super with the JetPack and TensorRT
+versions in Section~5.9. Verify the installed versions, build an FP32
+reference engine on the board, and compare detections on the same inputs
+used for the ONNX Runtime reference. Build a separate FP16-enabled engine
+and compare per-class recall and runtime under matched conditions. Use a
+single camera for the first camera-to-alert test and record processed FPS,
+P95 alert latency, utilization, memory, temperature, and power. Board
+compatibility, TensorRT results, and multi-camera capacity remain pending.

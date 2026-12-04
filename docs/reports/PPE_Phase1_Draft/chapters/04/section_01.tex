@@ -1,0 +1,27 @@
+\section{System Overview}
+The architecture connects image acquisition, PPE detection, compliance
+logic, event delivery, and operator review. The detector emits class IDs,
+confidence scores, and bounding boxes. The compliance logic turns relevant
+detections into structured events. The delivery worker forwards those events to
+a backend, and the dashboard presents event status and review actions.
+
+\begin{figure}[htbp]
+\centering
+\small
+\begin{tabular}{@{}c@{}}
+\fbox{\parbox{0.86\linewidth}{\centering\textbf{Image input}\\Camera or recorded-video replay}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.86\linewidth}{\centering\textbf{PPE inference}\\YOLO11n (current checkpoint) or YOLO26n (comparison candidate)\\
+PyTorch or ONNX Runtime FP32 software path; planned TensorRT and conditional Hailo paths in Section~2.6}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.86\linewidth}{\centering\textbf{Compliance and event generation}\\Helmet and vest violation checks $\rightarrow$ structured event}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.86\linewidth}{\centering\textbf{Buffering and delivery}\\RAM queue and SQLite backlog; HTTP, MQTT, or CoAP adapter}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.86\linewidth}{\centering\textbf{Backend and operator review}\\Python backend with SQLite $\rightarrow$ dashboard\\Dashboard options: backend mode or sample-data simulation mode}}
+\end{tabular}
+\caption{Proposed camera-to-dashboard data flow. The components have separate
+test evidence, and the integrated software demonstration is pending.}
+\label{fig:phase1-data-flow}
+\end{figure}
+\href{https://drive.google.com/file/d/10rWZ6r0PnV_606IGmQkWDv0vS-8m9tiq/view}{Week 9 architecture diagrams}

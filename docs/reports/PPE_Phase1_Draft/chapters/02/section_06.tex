@@ -1,0 +1,118 @@
+\section{Edge Computing Hardware}
+The selected edge device is the \textbf{NVIDIA Jetson Orin Nano Super
+Developer Kit (8\,GB)}. Figure~\ref{fig:hardware-runtime-options} shows the
+target hardware layout and the inputs and outputs of the edge device.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+ font=\small,
+ hardware/.style={draw, rounded corners=2pt, align=center, inner sep=5pt},
+ wire/.style={-{Stealth[length=2mm]}, thick}]
+\node[hardware, text width=2.4cm] (camera) at (0,0)
+ {\textbf{USB camera}\\Captures video};
+\node[hardware, text width=3.3cm, draw=blue!65!black, fill=blue!8]
+ (edge) at (5.6,0)
+ {\textbf{Edge device}\\Jetson Orin Nano Super};
+\node[hardware, text width=2.4cm] (monitor) at (11.2,0)
+ {\textbf{Monitor}\\Displays results};
+\node[hardware, above=13mm of edge, text width=6.2cm] (files)
+ {\textbf{Model and settings}\\
+ TensorRT engine (\texttt{.plan}), class labels,\\
+ confidence and postprocessing settings};
+\draw[wire] (files) -- (edge);
+\draw[wire] (camera) -- node[above, font=\footnotesize]{Video frames} (edge);
+\draw[wire] (edge) -- node[above, font=\footnotesize]{Annotated video} (monitor);
+\end{tikzpicture}
+\caption{Hardware setup.}
+\label{fig:hardware-runtime-options}
+\end{figure}
+\begin{itemize}
+\item The \textbf{camera} captures video and sends frames to the Jetson over USB.
+\item The \textbf{model and settings} supply the TensorRT engine, class names
+and detection thresholds. The ONNX model is used to build the engine.
+\item The \textbf{edge device} runs the application on JetPack Linux.
+Python and OpenCV handle frames, TensorRT runs inference, and the
+application filters detections and draws class labels and boxes.
+Non-maximum suppression (NMS) removes lower-confidence boxes that
+overlap a higher-confidence box beyond a set threshold (Appendix~\ref{app:nms}).
+\item The \textbf{monitor} displays the annotated video from the Jetson.
+\end{itemize}
+
+\subsection{Device Advantages}
+\textbf{Benefits of the device}
+\begin{itemize}
+\item \textbf{GPU acceleration:} the NVIDIA GPU handles many neural calculations
+in parallel, making the board suitable for local vision workloads.
+\item \textbf{Integrated software ecosystem:} JetPack provides the NVIDIA
+software stack, including CUDA and TensorRT, for GPU inference deployment.
+\item \textbf{Precision flexibility:} supported TensorRT operations can use
+FP32 or FP16, allowing a choice between numerical precision and efficiency.
+\item \textbf{Compact local processing:} the board combines CPU, GPU, memory
+and camera/display connectivity in one edge platform~\cite{orin-guide}.
+\end{itemize}
+
+\noindent \textbf{Benefits for this project}
+\begin{itemize}
+\item \textbf{Fits the PPE detection pipeline:} GPU inference and CPU-based
+frame handling, NMS and compliance logic can share the same device.
+\item \textbf{Supports the runtime comparison:} FP32 and FP16 options fit the
+project's accuracy--latency trade-off without requiring INT8 as the only
+accelerated format.
+\item \textbf{Supports local monitoring:} processing near the camera reduces
+dependence on continuous video transfer to a remote inference server.
+\item \textbf{Fits the camera-to-display design:} local capture, detection and
+visual feedback can be hosted on one computing platform.
+\end{itemize}
+
+\subsection{Device Limitations}
+The device is judged by sustained processing capability and compatibility
+with the monitoring requirements. Peak compute specifications alone do not
+determine camera FPS, alert latency or detection quality.
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.30\linewidth}>{\raggedright\arraybackslash}p{0.63\linewidth}@{}}
+\hline
+\textbf{Device limitation} & \textbf{Effect on the project requirements}\\
+\hline
+\endhead
+Finite shared memory & The model, input buffers, GPU workspace and application share the 8 GB memory budget. Higher resolution, more camera streams or concurrent services reduce available headroom.\\[5pt]
+Power and thermal limits & Sustained GPU throughput depends on the power profile and cooling. Thermal slowdown can reduce processed FPS and increase P95 alert latency during continuous monitoring.\\[5pt]
+Whole-pipeline bottlenecks & Camera transfer, decoding, CPU preprocessing, NMS and display also consume time. GPU acceleration alone does not guarantee the required camera-to-alert rate, especially with multiple streams.\\[5pt]
+Target-specific software support & TensorRT requires supported operators and a compatible software stack. Engines depend on their target configuration, and reduced precision can change numerical outputs. Compatibility and per-class quality remain conditions of use.\\
+\hline
+\end{longtable}
+}
+
+\subsection{Backup Devices}
+The backup choices are based on execution compatibility and workload fit.
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.20\linewidth}>{\raggedright\arraybackslash}p{0.27\linewidth}>{\raggedright\arraybackslash}p{0.45\linewidth}@{}}
+\hline
+\textbf{Device} & \textbf{Why consider it?} & \textbf{What is needed to switch?}\\
+\hline
+\endhead
+Raspberry Pi 5, 8 GB, CPU & First fallback that can reuse the FP32 ONNX model. &
+\textbullet\ 64-bit OS and ARM64 ONNX Runtime
+\newline \textbullet\ FP32 ONNX model
+\newline \textbullet\ Camera, storage, power supply and cooling
+\newline \textbullet\ Repeat accuracy, FPS and alert latency tests\\[3pt]
+\hline
+\rule{0pt}{13pt} Pi 5 + AI HAT+ 13 TOPS & Hailo-8L offloads supported inference from the CPU. &
+\textbullet\ Pi 5 setup and AI HAT+
+\newline \textbullet\ Hailo runtime and compiler
+\newline \textbullet\ Calibration data and compiled INT8 HEF
+\newline \textbullet\ Adapt model inputs and postprocessing
+\newline \textbullet\ Repeat accuracy and camera pipeline tests\\[3pt]
+\hline
+\rule{0pt}{13pt} Original Jetson Nano & Legacy GPU option for a compatible workload. &
+\textbullet\ Compatible JetPack and TensorRT versions
+\newline \textbullet\ ONNX parser check and re-export if needed
+\newline \textbullet\ TensorRT engine built for the Nano
+\newline \textbullet\ Repeat accuracy, memory and FPS tests\\[3pt]
+\hline
+\end{longtable}
+}

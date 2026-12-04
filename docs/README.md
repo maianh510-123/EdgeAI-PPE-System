@@ -21,6 +21,7 @@ Start here for workspace instructions, benchmark findings, reports and work hist
 
 ## Benchmark review
 
+- [December 2 YOLO11n export, parity check and Mac benchmark](benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md)
 - [Weeks 7–9 commands and method](benchmarks/README.md)
 - [Repeat the paired ONNX recall test](benchmarks/ONNX_RECALL.md)
 - [Completed 208-image ONNX before/after recall](benchmarks/onnx_recall_20261112_local/RESULTS.md)
@@ -34,6 +35,7 @@ Start here for workspace instructions, benchmark findings, reports and work hist
 
 ## Reports and references
 
+- [Phase 1 draft PDF](reports/PPE_Phase1_Draft/main.pdf) and [LaTeX source](reports/PPE_Phase1_Draft/main.tex)
 - [Weekly reporting handoff for the Khuê project](reports/WEEKLY_HANDOFF.md)
 - [Previous local reports](reports/previous_reports/)
 - [Week 10 Chapter 4 handoff](reports/week10/README.md)

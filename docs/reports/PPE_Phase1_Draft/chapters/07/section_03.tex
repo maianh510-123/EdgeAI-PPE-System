@@ -1,0 +1,50 @@
+\section{Inference Runtime Performance}
+\label{sec:runtime-results}
+Table~\ref{tab:dec02-mac} reports the December 2 Mac CPU software execution
+baseline. The prior Week 6 YOLO11n export was rerun on the same host and
+workload for comparison. CPU usage is expressed relative to one logical core,
+and RSS includes the decoded image corpus. FPS is measured over the timed
+loop. The direction of the latency difference changed across blocks, so the
+run does not establish a repeatable checkpoint speed effect.
+
+% Source: docs/benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md.
+\begin{table}[htbp]
+\centering
+\small
+\begin{tabular}{@{}lrr@{}}
+\hline
+Metric & December 1 ONNX & Prior YOLO11n rerun\\
+\hline
+Inference mean / P95 (ms) & 54.70 / 92.75 & 50.56 / 67.78\\
+Pipeline mean / P95 (ms) & 57.07 / 94.87 & 52.64 / 71.55\\
+Measured loop FPS & 17.52 & 18.99\\
+Process CPU (\%) & 341.24 & 370.78\\
+Mean / peak RSS (MiB) & 181.79 / 364.33 & 182.19 / 280.75\\
+ONNX file size (MiB) & 10.08 & 10.08\\
+\hline
+\end{tabular}
+\caption{December 2 Mac CPU software execution baseline at $640\times640$.}
+\label{tab:dec02-mac}
+\end{table}
+
+% Source: ce_project/docs/benchmarks/mac_20261112_controlled/RESULTS.md.
+Table~\ref{tab:historical-mac} gives the historical five-class ONNX Runtime
+comparison on Mac CPU. These results use the earlier checkpoint set.
+Reported FPS is calculated from mean pipeline latency. Process CPU usage is
+reported with 100\% representing one logical core, and RAM is mean process RSS.
+
+\begin{table}[htbp]
+\centering
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrrrr}
+\hline
+Model & Mean (ms) & P95 (ms) & FPS & CPU (\%) & RAM (MiB) & File (MiB) \\
+\hline
+YOLO11n FP32 & 37.03 & 40.95 & 27.00 & 396.9 & 350.5 & 10.08 \\
+YOLO26n FP32 & 30.45 & 36.37 & 32.85 & 396.6 & 328.4 & 9.30 \\
+\hline
+\end{tabular}
+\caption{Earlier Mac CPU software execution baseline using 640-pixel inputs.}
+\label{tab:historical-mac}
+\end{table}

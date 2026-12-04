@@ -1,0 +1,96 @@
+{
+  "dec01": {
+    "blocks": 3,
+    "calls": 423,
+    "warmups_per_block": 20,
+    "inference_mean_ms": 54.70468154373522,
+    "inference_p95_ms": 92.75232079999996,
+    "pipeline_mean_ms": 57.066710505910166,
+    "pipeline_p95_ms": 94.86932889999999,
+    "measured_loop_fps": 17.51824790312244,
+    "pipeline_fps_from_mean_ms": 17.523351024349548,
+    "measured_wall_s": 24.146250374993542,
+    "process_cpu_s": 82.39695861599999,
+    "process_cpu_pct_one_core_is_100": 341.241216902697,
+    "mean_rss_mib": 181.7932338800905,
+    "peak_rss_mib": 364.328125,
+    "rss_samples": 442,
+    "onnx_bytes": 10568354,
+    "onnx_mib": 10.078767776489258,
+    "checkpoint_sha256": "d969b778df237198ee9d6408e3c1ad465d34c2388501462c130b07962320b5b4",
+    "onnx_sha256": "9ad78967ec9d1ef49841d9e9a16bd316a5c30468d627fb8ada20e1736bdf0da5",
+    "block_pipeline_means_ms": [
+      50.3917225106383,
+      46.97664953900709,
+      73.83175946808511
+    ],
+    "block_measured_loop_fps": [
+      19.838942609685393,
+      21.28142115520419,
+      13.540091003099418
+    ],
+    "environment": {
+      "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "machine": "arm64",
+      "logical_cpus": 8,
+      "processor": "arm",
+      "onnxruntime": "1.31.1",
+      "numpy": "2.5.5",
+      "opencv": "5.1.0",
+      "psutil": "7.2.2",
+      "env_threads": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "VECLIB_MAXIMUM_THREADS": null
+      }
+    }
+  },
+  "prior": {
+    "blocks": 3,
+    "calls": 423,
+    "warmups_per_block": 20,
+    "inference_mean_ms": 50.563469938534276,
+    "inference_p95_ms": 67.78047889999999,
+    "pipeline_mean_ms": 52.643718702127664,
+    "pipeline_p95_ms": 71.5485289,
+    "measured_loop_fps": 18.990465932250476,
+    "pipeline_fps_from_mean_ms": 18.99561855913465,
+    "measured_wall_s": 22.27433500099869,
+    "process_cpu_s": 82.58905161599999,
+    "process_cpu_pct_one_core_is_100": 370.7812224800293,
+    "mean_rss_mib": 182.1924715909091,
+    "peak_rss_mib": 280.75,
+    "rss_samples": 418,
+    "onnx_bytes": 10568446,
+    "onnx_mib": 10.078855514526367,
+    "checkpoint_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+    "onnx_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+    "block_pipeline_means_ms": [
+      58.15295685815603,
+      47.40960432624113,
+      52.36859492198581
+    ],
+    "block_measured_loop_fps": [
+      17.19144954941843,
+      21.08672572107608,
+      19.090397504074076
+    ],
+    "environment": {
+      "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+      "platform": "macOS-27.2.1-arm64-arm-64bit",
+      "machine": "arm64",
+      "logical_cpus": 8,
+      "processor": "arm",
+      "onnxruntime": "1.31.1",
+      "numpy": "2.5.5",
+      "opencv": "5.1.0",
+      "psutil": "7.2.2",
+      "env_threads": {
+        "OMP_NUM_THREADS": null,
+        "OPENBLAS_NUM_THREADS": null,
+        "VECLIB_MAXIMUM_THREADS": null
+      }
+    }
+  }
+}

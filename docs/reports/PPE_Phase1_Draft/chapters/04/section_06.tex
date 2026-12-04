@@ -1,0 +1,6 @@
+\section{Communication and Buffering}
+The communication design separates event generation from network delivery.
+The Week 7 testbed used a RAM queue and a SQLite backlog with
+application-level acknowledgments. The sender retains a pending event until
+the receiver acknowledges its message identifier. The protocol adapters and
+the recovery observations are described in Chapters 6 and 7.

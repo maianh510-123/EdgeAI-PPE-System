@@ -1,4 +1,17 @@
-# Week 10 — Chapter 4 handoff
+# Week 10 report
+
+## December 2 update
+
+- [Standalone PDF](output/pdf/week10_dec02.pdf) and [LaTeX source](week10_dec02.tex).
+- [Technical handoff and reproduction commands](../../benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md).
+- [Phase 2 deployment plan](../../benchmarks/2026-12-02_yolo11n_dec01/DEPLOYMENT.md).
+- [Run metadata](../../../experiments/phase1/2026-12-02_yolo11n_dec01/) and [benchmark summary CSV](../../../experiments/phase1/2026-12-02_yolo11n_dec01/benchmark/summary.csv). The raw streams and ONNX binary are kept locally.
+
+The December 2 write-up uses the December 1 checkpoint. Build it from this
+folder with `pdflatex week10_dec02.tex`. The legacy source and PDF below
+record the November 19 Chapter 4 draft.
+
+## November 19 Chapter 4 handoff
 
 Completed on 19 November 2026 for Minh Khuê's Phase 1 draft. English follows the uploaded team reports. The original dated **MỤC TIÊU** schedule assigns Chapter 4 to Week 10 (16–22 November), with draft submission on **20 November 2026**. The separate 15-week PLAN sheet uses a different sequence; this handoff follows the user's requested Week 10 chapter deliverable and the dated objectives rather than silently treating those schedules as identical.
 

@@ -1,0 +1,19 @@
+\section{Edge AI versus Centralized AI}
+\label{sec:architecture-results}
+% The first three subsection titles are proposed; 7.6.4 follows the Phase1 outline.
+\subsection{Comparison Setup}
+Week 9 defined remote centralized, on-site centralized, and distributed edge
+scenarios. The centralized scenarios send video to a common inference host.
+The edge scenario processes video locally and sends structured PPE events.
+\subsection{Network and Runtime Measurements}
+Phase 1 has Mac inference timing and local event delivery results. Matched
+bandwidth and camera-to-alert results across the three deployment scenarios
+are pending.
+\subsection{Trade-offs and Limitations}
+On-site centralized inference can reduce WAN use while video still travels
+on the site network. Edge inference can reduce video traffic on shared links
+at the cost of distributing computation, maintenance, and updates across
+devices. These are expected trade-offs from the Week 9 design.
+\subsection{Multi-Camera Workload Evaluation}
+A simulated multi-camera PC workload is proposed. Sustained capacity on the
+Jetson requires a separate Phase 2 test.

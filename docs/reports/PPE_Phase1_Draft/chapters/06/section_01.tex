@@ -1,0 +1,8 @@
+\section{Event Delivery and Buffering}
+HTTP, MQTT, and CoAP are implemented as candidate communication adapters
+with a common event interface. A valid application acknowledgment identifies
+the accepted event. MQTT also uses a broker-level acknowledgment, which
+serves a different purpose from acceptance by the receiving application. The
+Week 7 testbed evaluated local delivery and queued retries. Its restart
+recovery tests covered events that had reached SQLite.
+\href{https://drive.google.com/file/d/1vG1_KSC9E9tr5r3fP73SBj2doYHC5Dd4/view}{Week 7 communication testbed}

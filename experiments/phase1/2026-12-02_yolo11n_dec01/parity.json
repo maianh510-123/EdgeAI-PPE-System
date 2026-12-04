@@ -1,0 +1,168 @@
+{
+  "command": [
+    "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+    "-u",
+    "-m",
+    "scripts.phase1.yolo11n",
+    "parity",
+    "--out",
+    "experiments/phase1/2026-12-02_yolo11n_dec01"
+  ],
+  "script_sha256": "1b522c929d3b3696c2e0cfd148e7fe84915ade5436d391eba36813b50a8ad01e",
+  "evaluator_sha256": "7dd245d2a7c24f5c8a9a93b4696f6570f5a4339305612950d703aee6b35a21a3",
+  "checkpoint_sha256": "d969b778df237198ee9d6408e3c1ad465d34c2388501462c130b07962320b5b4",
+  "onnx_sha256": "9ad78967ec9d1ef49841d9e9a16bd316a5c30468d627fb8ada20e1736bdf0da5",
+  "manifest_sha256": "279f607da5beca8368c1c836c43da09e9be06b5be0f24ad1150ff80cb5c52009",
+  "images": 208,
+  "class_names": {
+    "0": "helmet",
+    "1": "no_helmet",
+    "2": "person",
+    "3": "vest",
+    "4": "no_vest"
+  },
+  "confidence": 0.17617617617617617,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "box_match_iou": 0.5,
+  "matching": "same-class greedy one-to-one in descending (IoU, first index, second index) order",
+  "coordinates": "square 640 RGB NCHW FP32 letterbox fill 114; shared NMS; invert actual left/top padding and clip to original image",
+  "torch_threads": 4,
+  "ort_intra_op_threads": "automatic",
+  "ort_inter_op_threads": 1,
+  "environment": {
+    "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "versions": {
+      "torch": "2.15.0",
+      "torchvision": "0.29.2",
+      "ultralytics": "8.4.170",
+      "onnx": "1.23.2",
+      "onnxruntime": "1.31.1",
+      "numpy": "2.5.5",
+      "opencv-python": "5.1.0.95",
+      "protobuf": "7.36.2",
+      "ml-dtypes": "0.7.0",
+      "psutil": "7.2.2"
+    }
+  },
+  "detection_counts": {
+    "pytorch": {
+      "helmet": 220,
+      "no_helmet": 126,
+      "no_vest": 146,
+      "person": 335,
+      "vest": 191
+    },
+    "onnxruntime": {
+      "helmet": 220,
+      "no_helmet": 127,
+      "no_vest": 146,
+      "person": 335,
+      "vest": 191
+    }
+  },
+  "detection_totals": {
+    "pytorch": 1018,
+    "onnxruntime": 1019
+  },
+  "matched_boxes": 1018,
+  "unmatched_boxes": {
+    "pytorch": 0,
+    "onnxruntime": 1
+  },
+  "images_with_unmatched": 1,
+  "images_with_disagreeing_matched_labels": 0,
+  "matched_iou": {
+    "min": 0.9999928809058009,
+    "mean": 0.9999992861637641
+  },
+  "absolute_confidence_difference": {
+    "mean": 5.319187589619155e-07,
+    "max": 5.036592483520508e-06
+  },
+  "raw_output_max_delta": {
+    "box_coordinates": 0.00946044921875,
+    "class_scores": 2.9474496841430664e-05
+  },
+  "label_metrics": {
+    "pytorch": {
+      "helmet": {
+        "tp": 171,
+        "fp": 49,
+        "fn": 51,
+        "positives": 222,
+        "recall": 0.7702702702702703
+      },
+      "no_helmet": {
+        "tp": 3,
+        "fp": 123,
+        "fn": 46,
+        "positives": 49,
+        "recall": 0.061224489795918366
+      },
+      "person": {
+        "tp": 217,
+        "fp": 118,
+        "fn": 54,
+        "positives": 271,
+        "recall": 0.8007380073800738
+      },
+      "vest": {
+        "tp": 168,
+        "fp": 23,
+        "fn": 62,
+        "positives": 230,
+        "recall": 0.7304347826086957
+      },
+      "no_vest": {
+        "tp": 40,
+        "fp": 106,
+        "fn": 18,
+        "positives": 58,
+        "recall": 0.6896551724137931
+      }
+    },
+    "onnxruntime": {
+      "helmet": {
+        "tp": 171,
+        "fp": 49,
+        "fn": 51,
+        "positives": 222,
+        "recall": 0.7702702702702703
+      },
+      "no_helmet": {
+        "tp": 3,
+        "fp": 124,
+        "fn": 46,
+        "positives": 49,
+        "recall": 0.061224489795918366
+      },
+      "person": {
+        "tp": 217,
+        "fp": 118,
+        "fn": 54,
+        "positives": 271,
+        "recall": 0.8007380073800738
+      },
+      "vest": {
+        "tp": 168,
+        "fp": 23,
+        "fn": 62,
+        "positives": 230,
+        "recall": 0.7304347826086957
+      },
+      "no_vest": {
+        "tp": 40,
+        "fp": 106,
+        "fn": 18,
+        "positives": 58,
+        "recall": 0.6896551724137931
+      }
+    }
+  },
+  "provisional_engineering_check": "zero unmatched detections, same matched label indices, minimum matched IoU >= 0.99 and max confidence delta <= 0.0001",
+  "provisional_check_passed": false,
+  "flagged_images": 1,
+  "predictions_sha256": "b6b9f3f1cb4a48109b2a64cfc084551c23d4e4370d8489e2ff1fd296eda91a28"
+}

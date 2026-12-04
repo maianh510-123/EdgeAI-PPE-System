@@ -1,0 +1,8 @@
+\section{Network Disruption and Recovery}
+Week 7 reports recovery tests using synthetic events and a local backend.
+The sender retried pending events after the backend became available. In the
+SQLite restart test, both disk-backed events were recovered with their
+original identifiers and FIFO order. Events held only in RAM were outside
+that durability guarantee. The integrated workload still needs its own
+outage and recovery evidence.
+\href{https://drive.google.com/file/d/1vG1_KSC9E9tr5r3fP73SBj2doYHC5Dd4/view}{Week 7 recovery tests}

@@ -1,0 +1,28 @@
+\section{PPE Detection Performance}
+The Week 6 test results in Table~\ref{tab:week6-model-quality} provide a
+historical comparison of the original five-class training runs.
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrr@{}}
+\hline
+Model & Precision (\%) & Recall (\%) & mAP50 (\%) & mAP50--95 (\%)\\
+\hline
+YOLO11n & 69.15 & 63.98 & 64.92 & 31.08\\
+YOLO26n & 73.50 & 70.13 & 71.06 & 33.44\\
+\hline
+\end{tabular}
+\caption{Historical Week 6 five-class detector results on the test split.}
+\label{tab:week6-model-quality}
+\end{table}
+
+On the 208-image labeled evaluation set, the December 1 YOLO11n
+checkpoint achieved missing-helmet recall of 3/49 (6.12\%) and missing-vest
+recall of 40/58 (68.97\%) in both PyTorch and ONNX Runtime. The conversion
+preserved recall at the tested operating point. Missing-helmet recall remained
+low on this set, and known annotation issues limit interpretation. A complete
+same-test-set comparison across candidate checkpoints and updated per-class
+metrics are pending.
+% Source: docs/benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md.

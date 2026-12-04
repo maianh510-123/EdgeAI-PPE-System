@@ -1,0 +1,81 @@
+{
+  "command": [
+    "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+    "-u",
+    "-m",
+    "scripts.phase1.diagnose",
+    "--out",
+    "experiments/phase1/2026-12-02_yolo11n_dec01"
+  ],
+  "default_confidence": 0.17617617617617617,
+  "diagnostic_only": true,
+  "mismatches": [
+    {
+      "image": "dataset/images/evaluation/val__image1369.jpg",
+      "source_backend": "onnxruntime",
+      "raw_anchor": 1564,
+      "extra_detection": {
+        "class_id": 1,
+        "confidence": 0.17617619037628174,
+        "bbox": [
+          532.845263671875,
+          90.6165283203125,
+          614.739599609375,
+          163.819091796875
+        ]
+      },
+      "scores": {
+        "pytorch": 0.17617477476596832,
+        "onnxruntime": 0.17617619037628174
+      },
+      "differences_from_nominal_threshold": {
+        "pytorch": -1.4014102078518942e-06,
+        "onnxruntime": 1.4200105563633159e-08
+      },
+      "float32_comparison_threshold": 0.17617617547512054,
+      "top_class_by_backend": {
+        "pytorch": 1,
+        "onnxruntime": 1
+      },
+      "best_same_class_label_iou": 0.13387131148028303,
+      "threshold_sensitivity": [
+        {
+          "confidence": 0.1761647747659683,
+          "counts": [
+            19,
+            19
+          ],
+          "matched": 19,
+          "unmatched": [
+            0,
+            0
+          ]
+        },
+        {
+          "confidence": 0.17617617617617617,
+          "counts": [
+            18,
+            19
+          ],
+          "matched": 18,
+          "unmatched": [
+            0,
+            1
+          ]
+        },
+        {
+          "confidence": 0.17618619037628175,
+          "counts": [
+            18,
+            18
+          ],
+          "matched": 18,
+          "unmatched": [
+            0,
+            0
+          ]
+        }
+      ]
+    }
+  ]
+}

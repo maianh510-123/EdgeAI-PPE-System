@@ -1,0 +1,86 @@
+{
+  "case": "yolo11n_fp32",
+  "block": 0,
+  "model": "models/yolo11n/yolo11n_best.onnx",
+  "model_sha256": "352b16124f38dd09dd4bb97948a0f6c7517ec1bc8892b772860c5c466f376570",
+  "pt_sha256": "06929aeb61052251dc9cf72e6499512bc9e39fddc5361331deddad862a6adc3c",
+  "model_bytes": 10568446,
+  "input_sha256": "b3f79035431cd12220047aaca9e02038da0bc3a2c6ae567a3775a0957168ce7b",
+  "calls": 141,
+  "warmups": 20,
+  "confidence": 0.17617617617617617,
+  "nms_iou": 0.7,
+  "max_det": 300,
+  "intra_op_threads": 0,
+  "inter_op_threads": 1,
+  "execution_mode": "ORT_SEQUENTIAL",
+  "graph_optimization": "ORT_ENABLE_ALL",
+  "provider": [
+    "CPUExecutionProvider"
+  ],
+  "input_shape": [
+    1,
+    3,
+    640,
+    640
+  ],
+  "input_type": "tensor(float)",
+  "outputs": [
+    {
+      "shape": [
+        1,
+        9,
+        8400
+      ],
+      "type": "tensor(float)"
+    }
+  ],
+  "class_names": {
+    "0": "helmet",
+    "1": "no_helmet",
+    "2": "person",
+    "3": "vest",
+    "4": "no_vest"
+  },
+  "wall_s": 8.201751666994824,
+  "process_cpu_s": 28.16230272,
+  "cpu_percent": 343.3693662456236,
+  "cpu_percent_one_core_is_100": true,
+  "mean_rss_mib": 110.41375411184211,
+  "peak_rss_mib": 164.453125,
+  "mean_ms": 58.15295685815603,
+  "p95_ms": 99.556792,
+  "pipeline_fps": 17.19603015955239,
+  "loop_fps": 17.19144954941843,
+  "environment": {
+    "python": "3.12.16 (main, Oct 25 2026, 18:24:37) [Clang 21.0.0 (clang-2100.3.34.2)]",
+    "platform": "macOS-27.2.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "logical_cpus": 8,
+    "processor": "arm",
+    "onnxruntime": "1.31.1",
+    "numpy": "2.5.5",
+    "opencv": "5.1.0",
+    "psutil": "7.2.2",
+    "env_threads": {
+      "OMP_NUM_THREADS": null,
+      "OPENBLAS_NUM_THREADS": null,
+      "VECLIB_MAXIMUM_THREADS": null
+    }
+  },
+  "measured_utc": "2026-12-02T10:16:01Z",
+  "source_pt": "models/yolo11n/yolo11n_best.pt",
+  "checkpoint_role": "prior",
+  "launch_command": [
+    "/opt/homebrew/Cellar/python@3.12/3.12.16/Frameworks/Python.framework/Versions/3.12/Resources/Python.app/Contents/MacOS/Python",
+    "-u",
+    "-m",
+    "scripts.phase1.benchmark",
+    "--out",
+    "/Users/khuenguyen/Documents/bk/bk_2026-2027/261/ce_project/experiments/phase1/2026-12-02_yolo11n_dec01",
+    "--worker",
+    "prior",
+    "--block",
+    "0"
+  ]
+}

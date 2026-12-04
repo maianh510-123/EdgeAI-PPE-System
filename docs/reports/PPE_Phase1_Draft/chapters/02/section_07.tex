@@ -1,0 +1,551 @@
+\section{Model Optimization and Inference Runtime}
+This section explains how a trained detector becomes an executable model
+for an edge device, the available optimization and runtime choices, and the
+checks used to select them. The methods and equations are theoretical
+background. The explicitly dated project snapshot below distinguishes
+completed measurements from proposed acceptance criteria and pending tests.
+
+\subsection{From Training to Edge Inference}
+The basic lifecycle is shown in Figure~\ref{fig:optimization-workflow}.
+The original checkpoint is retained so that converted versions can be
+compared against the same trained model.
+
+\begin{figure}[H]
+\centering
+\small
+\begin{tabular}{@{}c@{}}
+\fbox{\parbox{0.84\linewidth}{\centering
+\textbf{Train}\\Learn the detector's weights from labeled images.}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.84\linewidth}{\centering
+\textbf{Save model}\\Keep the checkpoint, for example \texttt{best.pt}.}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.84\linewidth}{\centering
+\textbf{Export / optimize}\\Prepare a supported model or engine for the target device.}}\\[2pt]
+$\downarrow$\\[2pt]
+\fbox{\parbox{0.84\linewidth}{\centering
+\textbf{Validate}\\Check prediction quality, compatibility, and measured performance.}}\\[2pt]
+$\downarrow$\\[2pt]
+\fcolorbox{blue!65!black}{blue!8}{\parbox{0.84\linewidth}{\centering
+\textbf{Run inference on the edge device}\\Use the prepared model to predict PPE detections for each frame.}}
+\end{tabular}
+\caption{Model lifecycle.}
+\label{fig:optimization-workflow}
+\end{figure}
+
+\textbf{What is optimization?}
+Optimization changes the model representation or execution plan to reduce
+unnecessary work, storage, memory traffic, or execution time. Examples are
+combining operations and using fewer bits for numerical values. The aim is
+to fit the available device and processing budget while retaining acceptable
+prediction quality. Optimization need not change the detector architecture
+or reduce the number of weights, and it does not guarantee a smaller file.
+
+\textbf{What is inference?}
+Inference runs the trained model on a new image to predict classes,
+confidence scores, and bounding boxes. It normally uses the learned weights
+without updating them. The application preprocesses each camera frame,
+executes the model, then applies NMS and compliance rules to generate events.
+Inference supplies the actual predictions needed by the monitoring system;
+optimization helps execute that prediction process within the device limits.
+A CPU can also run a compatible FP32 model without reducing its precision.
+
+\vspace{1cm}
+\textbf{Model files and their roles} \newline
+Each file represents the trained detector at a different stage. The
+deployment path determines which file the runtime loads.
+
+\begin{itemize}
+\item \texttt{best.pt} is the \textbf{training checkpoint}. It stores the
+detector's learned weights and checkpoint metadata. PyTorch can load it
+for inference, and the export tool uses it to produce the ONNX model.
+\item \texttt{model.onnx} is the \textbf{exported model}. It describes
+the detector's operations and includes its weights. ONNX Runtime loads
+this file for inference. The device-specific build tools also use it as
+input.
+\item \texttt{model.plan} is the \textbf{TensorRT engine} built from the
+ONNX model for a compatible Jetson configuration. TensorRT loads it to
+run inference on the Jetson.
+\item \texttt{model.hef} is the \textbf{Hailo Executable Format} file.
+The Hailo toolchain calibrates and compiles the model for the accelerator.
+HailoRT loads the compiled file for inference.
+\end{itemize}
+
+The project has the PyTorch checkpoint and an FP32 ONNX export. The
+TensorRT and Hailo files are planned deployment outputs. Camera frames
+are supplied separately as inputs to the loaded detector.
+
+\vspace{1cm}
+\noindent\begin{minipage}{\linewidth}
+\textbf{Model preparation}
+\begin{center}
+\small
+\begin{tabular}{@{}c@{\hspace{5pt}}c@{\hspace{5pt}}c@{\hspace{5pt}}c@{\hspace{5pt}}c@{}}
+\fbox{\shortstack{Export\\\texttt{.pt} to \texttt{.onnx}}} &
+$\longrightarrow$ &
+\fbox{\shortstack{Prepare for target\\Build or calibrate as needed}} &
+$\longrightarrow$ &
+\fbox{\shortstack{Validate artifact\\Then load for inference}}
+\end{tabular}
+\end{center}
+The runtime loads the validated artifact and uses it for repeated frame
+processing. Repeat validation after changing the export or build settings.
+\end{minipage}
+
+\subsection{Optimization Methods}
+Optimization aims to reduce the work, memory, or time required for a
+prediction while retaining acceptable detection quality. The methods below
+can be combined. The small diagrams are illustrative examples, not measured
+outputs or speed improvements from the PPE model.
+
+\noindent\textbf{Graph optimization} simplifies the calculation steps without
+requiring a change in numerical precision. Two examples are constant
+folding and layer fusion, explained separately below.
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\textbf{Constant folding: calculate fixed parts in advance.}
+A constant is a value that does not change with the input image. If an
+operation uses only constants, its result can be calculated during model
+preparation and stored in the graph. Each inference then reuses that result
+instead of calculating it again. The image itself cannot be precomputed.
+\begin{center}
+\small
+\begin{tabular}{@{}lc@{}}
+Before & \fbox{$x\times(2\times0.5)$}\\[5pt]
+Prepare once & \fbox{$2\times0.5=1$}\\[5pt]
+After & \fbox{$x\times1$}\ $\longrightarrow$\ \fbox{$x$}
+\end{tabular}
+\end{center}
+Here $x$ changes with the image, while $2$ and $0.5$ are fixed. Folding
+replaces their multiplication with $1$; a further simplification removes
+the multiplication by $1$. The model still processes each new $x$.
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\textbf{Layer fusion: combine consecutive calculation steps.}
+A layer is one processing stage inside the model. When two consecutive
+layers have compatible calculations, a tool may combine them into one
+operation. This can avoid writing and reading an intermediate result and
+reduce execution overhead. Unlike constant folding, the fused operation
+can still depend on the current image and must run for each input.
+\begin{center}
+\small
+\begin{tabular}{@{}lc@{}}
+Before & \fbox{$u=2x+1$}\ $\longrightarrow$\ \fbox{$y=3u-2$}\\[6pt]
+After & \fbox{$y=6x+1$}\\[6pt]
+Same result & $x=4:\quad u=9,\ y=25\qquad 6\times4+1=25$
+\end{tabular}
+\end{center}
+In a detector, a convolution extracts image features and batch normalization
+rescales them. With fixed inference statistics, that rescaling can be
+absorbed into the convolution's weights and bias. The later equations show
+this Conv--BatchNorm case. Fusion depends on supported operations;
+its actual speed benefit must be measured on the target runtime.
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\textbf{FP16 conversion} uses 16 bits instead of 32 bits for eligible
+values. This can reduce storage and speed up supported arithmetic, with
+less numerical precision and a smaller representable range.
+\begin{center}
+\small
+\begin{tabular}{@{}llr@{}}
+\multicolumn{3}{c}{\textbf{Weight storage for 1,000 values}}\\[5pt]
+FP32 & \textcolor{gray!75}{\rule{5cm}{9pt}} & 4,000 bytes\\[5pt]
+FP16 & \textcolor{blue!65!black}{\rule{2.5cm}{9pt}} & 2,000 bytes\\[7pt]
+\multicolumn{3}{c}{\fbox{Value: $1.0001$}\ $\longrightarrow$\ \fbox{$1.0$}}
+\end{tabular}
+\end{center}
+Only the weight payload is halved in this example; runtime and total
+application memory do not necessarily halve.
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\textbf{Mixed precision} uses a lower precision for suitable operations
+and retains FP32 for sensitive calculations. An FP16-enabled engine need
+not execute every layer in FP16.
+\begin{center}
+\small
+\fcolorbox{blue!65!black}{blue!8}{\shortstack{Convolution\\FP16}}
+$\longrightarrow$
+\fbox{\shortstack{Sensitive score calculation\\FP32}}
+$\longrightarrow$
+\fbox{Detections}
+\end{center}
+This is an illustrative precision policy, not a verified layer assignment.
+Later FP32 operations cannot recover detail lost earlier in FP16.
+\end{minipage}
+
+\medskip
+\noindent\begin{minipage}{\linewidth}
+\textbf{INT8 quantization} approximates values using 8-bit integers and a
+scale and zero point. In static post-training quantization, representative
+calibration images help select activation ranges after training; this does
+not retrain the model. Rounding and clipping can change detections.
+\begin{center}
+\small
+\setlength{\arraycolsep}{3pt}
+\renewcommand{\arraystretch}{1.25}
+\begin{tabular}{@{}c@{\hspace{6pt}}c@{\hspace{6pt}}c@{}}
+\textbf{FP32 values} & & \textbf{INT8 values}\\[5pt]
+$\left[\begin{array}{rrrr}
+\colorbox{blue!12}{$0.36$} & -0.24 & 0.81 & 0.04\\
+1.23 & -0.67 & 0.52 & -0.91\\
+0.18 & 0.49 & -0.33 & 1.06\\
+-0.76 & 0.02 & 0.96 & -0.43
+\end{array}\right]$
+& \shortstack{$q=\mathrm{round}(x/0.1)$\\$\longrightarrow$\\$s=0.1,\ z=0$} &
+$\left[\begin{array}{rrrr}
+\colorbox{blue!12}{$4$} & -2 & 8 & 0\\
+12 & -7 & 5 & -9\\
+2 & 5 & -3 & 11\\
+-8 & 0 & 10 & -4
+\end{array}\right]$\\[7pt]
+$4\times4$ values: 64 bytes & & $4\times4$ values: 16 bytes
+\end{tabular}\\[8pt]
+\textbf{Highlighted element:}\quad
+\fbox{$0.36$}\ $\longrightarrow$\ \fbox{Integer $4$}\
+$\longrightarrow$\ \fbox{Reconstructed $4\times0.1=0.4$}\\[5pt]
+Absolute error: $0.04$\\[7pt]
+\fbox{Clip out-of-range: $20$}\ $\longrightarrow$\
+\fbox{Largest representable value: $12.7$}
+\end{center}
+Quantization keeps all 16 matrix positions; it changes the number format,
+not the matrix dimensions. The byte counts include only the values, not
+scale or runtime overhead. Reducing an $8\times8$ grid to $4\times4$ would
+instead be spatial downsampling, such as pooling. All matrix values above
+fit the chosen range, so no clipping is needed for those entries.
+
+At this illustrative scale, signed INT8 covers $[-12.8,12.7]$.
+Calibration on representative bright and dim scenes helps avoid ranges
+chosen for only one lighting condition; labeled evaluation checks accuracy.
+\end{minipage}
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.17\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}>{\raggedright\arraybackslash}p{0.24\linewidth}@{}}
+\hline
+\textbf{Approach} & \textbf{What changes?} & \textbf{Potential benefit} & \textbf{Main check}\\
+\hline
+Graph optimization & Operation sequence; precision can stay the same & Less redundant work and fewer intermediate steps & Output agreement and measured runtime\\[4pt]
+FP32 reference & Retains 32-bit floating-point values & Reference for comparison & Baseline quality and runtime\\[4pt]
+FP16 / mixed precision & Number format for eligible calculations & Lower storage and faster supported arithmetic & Numerical errors and per-class recall\\[4pt]
+INT8 quantization & Integer levels with calibrated scales & Lower storage and efficient supported integer arithmetic & Calibration coverage and per-class recall\\
+\hline
+\end{tabular}
+\end{center}
+
+\subsection{Inference Runtime Options}
+Runtime, format, and hardware are different choices. The relevant options
+have the following roles:
+\begin{description}
+\item[PyTorch] A framework for training and inference. It can run the trained
+checkpoint directly and provides the reference prediction path used in the
+project's backend comparison.
+\item[ONNX] An exchange format that stores the model's operations and
+weights as a graph. Exporting to ONNX changes the representation; it does
+not by itself select a processor or a numerical precision.
+\item[ONNX Runtime] Software that executes an ONNX graph. An execution
+provider connects it to a supported processor, such as a CPU or an NVIDIA
+GPU. The completed Mac timing baseline uses its CPU provider in FP32.
+\item[TensorRT] NVIDIA software for optimizing and executing models on
+supported NVIDIA hardware. The planned Jetson path builds an engine from
+the ONNX graph, then compares FP32 and FP16-enabled execution.
+\end{description}
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.33\linewidth}>{\raggedright\arraybackslash}p{0.37\linewidth}@{}}
+\hline
+\textbf{Path} & \textbf{Model / execution} & \textbf{Project role}\\
+\hline
+PyTorch FP32 & Load checkpoint and run the trained model & Mac prediction reference\\[4pt]
+ONNX Runtime FP32 & ONNX graph on a supported execution provider & Measured Mac CPU baseline; proposed Pi 5 CPU path\\[4pt]
+TensorRT FP32 / FP16 & Build a target-compatible engine & Planned Orin Nano Super comparison\\[4pt]
+Hailo INT8 & Calibrate and compile a compatible HEF & Conditional Pi 5 + AI HAT+ backup\\
+\hline
+\end{tabular}
+\end{center}
+
+\subsection{Evaluation Methodology and Acceptance Criteria}
+\label{sec:runtime-comparison}
+\noindent\textbf{Current test device.}
+The recorded inference tests use an Apple M1 MacBook Air with 8~GiB RAM
+and macOS 27.2.1. PyTorch and ONNX Runtime run on the CPU for the
+prediction comparison. The timing baseline uses ONNX Runtime with the
+FP32 ONNX model. The Jetson is the planned edge target and its measurements
+are pending.
+
+\textbf{Basis for the selection method.}
+MLPerf Inference: Edge pairs each benchmark with a defined workload and
+an output-quality target, then measures performance for the relevant
+inference scenario. NVIDIA's TensorRT benchmarking guide recommends
+warm-up runs, repeated measurements, and explicit timing boundaries
+when comparing engines~\cite{mlcommons-edge,nvidia-trt-benchmark}.
+The evaluation checks runtime compatibility first, then detection quality
+and deployment performance. Backend agreement and per-class recall answer
+different questions because both backends can miss the same violations.
+The Mac baseline also motivates measuring both typical and slow cases.
+Section~\ref{sec:runtime-checks} records the supporting observations.
+
+Comparisons of runtime and precision use the same checkpoint, images,
+preprocessing, thresholds, NMS, and matching procedure. Use development
+data for calibration and tuning, and a separate, audited set for acceptance.
+
+\textbf{Detection quality.}
+Recall measures how many labeled objects are detected; precision measures
+how many detections are correct. For each class $c$,
+\begin{equation}
+ R_c=\frac{TP_c}{TP_c+FN_c},\qquad
+ P_c=\frac{TP_c}{TP_c+FP_c}.
+\end{equation}
+\begin{equation}
+ \Delta R_c=100(R_{c,\mathrm{candidate}}-R_{c,\mathrm{reference}}).
+\end{equation}
+Here $TP$, $FP$, and $FN$ are true positives, false positives, and false
+negatives; $\Delta R_c$ is a percentage-point change. Undefined ratios are
+reported as undefined rather than zero. Missing-helmet and missing-vest
+recall are checked separately because aggregate accuracy can hide missed
+violations. Precision checks false alarms. AP/mAP summarize detection
+quality across confidence thresholds; mAP50--95 also tests stricter box
+overlap levels. The definitions follow the
+\href{https://docs.ultralytics.com/guides/yolo-performance-metrics/}{Ultralytics metrics guide}.
+
+\textbf{Conversion agreement.}
+Compare candidate detections against the reference on exactly the same
+inputs. Record unmatched predictions, matched-label identities, matched-box
+IoU, and confidence differences. This tests whether conversion changes
+behavior. It does not prove that either backend detects PPE accurately:
+two backends can agree while both miss the same violations.
+
+\textbf{Time and throughput.}
+Measure mean and P95 times for inference and the decoded image pipeline.
+Also record sustained processed FPS and dropped frames. P95 is a time below which
+approximately 95\% of the measured calls fall; it exposes slow cases that
+the mean can hide. The deployment decision also needs camera-to-alert
+latency, measured from frame capture to accepted alert. For a measured
+interval of $T$ seconds with $N$ processed frames,
+\begin{equation}
+ \mathrm{FPS}=N/T,\qquad
+ S=\frac{t_{\mathrm{reference}}}{t_{\mathrm{candidate}}}.
+\end{equation}
+The speedup $S$ is meaningful only with matched timing boundaries and
+workloads. Inference latency excludes capture, network delivery, and other
+application stages; it cannot substitute for camera-to-alert latency.
+
+\textbf{Resource and deployment limits.}
+Record artifact size, peak process memory, CPU/GPU load, sustained power,
+and temperature on the actual board. Memory must fit with operating-system
+and application headroom. Power and cooling must support sustained operation
+without unacceptable thermal slowdown. A small file or a high published
+TOPS value alone does not establish usable camera performance.
+
+\textbf{Decision rule.}
+A deployment candidate passes when it meets every applicable criterion
+below on its intended device. The team must approve the limits before the
+final evaluation. If several candidates pass, prefer the simplest supported
+configuration and use measured efficiency to resolve ties.
+
+\begin{itemize}
+\item \textbf{Runtime compatibility.} The artifact loads and produces
+valid outputs on the intended device.
+\item \textbf{Conversion agreement.} Matched detections stay within
+the agreed box and confidence tolerances, with unmatched detections
+within the allowed limit.
+\item \textbf{Recall preservation.} The change in recall for each
+violation class stays within the allowed loss.
+\item \textbf{Absolute detection quality.} Each violation class meets
+the minimum recall and the false-alarm limits on audited data.
+\item \textbf{Processing and alert delivery.} The system meets the
+minimum sustained FPS and maximum P95 camera-to-alert latency.
+\item \textbf{Resource use.} Memory, power, and temperature stay
+within the device limits during sustained operation.
+\end{itemize}
+
+\subsection{Assessment Against Acceptance Criteria}
+\label{sec:runtime-checks}
+Table~\ref{tab:runtime-acceptance} applies the criteria to the recorded
+YOLO11n comparison and CPU baseline. Provisional verdicts apply to the
+software checks. Detailed measurements appear in Chapter~7.
+
+{\small
+\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{0.23\linewidth}>{\raggedright\arraybackslash}p{0.51\linewidth}>{\raggedright\arraybackslash}p{0.21\linewidth}@{}}
+\caption{Current evidence and acceptance verdicts.}
+\label{tab:runtime-acceptance}\\
+\hline
+\textbf{Criterion} & \textbf{Current evidence} & \textbf{Verdict}\\
+\hline
+\endfirsthead
+\hline
+\textbf{Criterion} & \textbf{Current evidence} & \textbf{Verdict}\\
+\hline
+\endhead
+Runtime compatibility &
+The FP32 ONNX graph passed the checker and produced finite outputs on the Mac CPU. No edge engine validation is recorded. &
+Pass on Mac. Edge pending.\\[4pt]
+\hline
+Conversion agreement &
+1,018 detections matched within the proposed box and confidence tolerances. ONNX produced one extra missing-helmet detection, exceeding the provisional zero-unmatched limit. &
+Fails provisional strict parity.\\[4pt]
+\hline
+Recall preservation &
+Recall changed by 0.00 percentage points for both violation classes. &
+Passes proposed zero-loss check.\\[4pt]
+\hline
+Absolute detection quality &
+Both backends found 3 of 49 missing helmets and 40 of 58 missing vests. The labels and false-alarm results still require review against approved limits. &
+Pending label review and limits.\\[4pt]
+\hline
+Processing and alert delivery &
+The Mac loop measured 17.52 FPS. Mean and P95 pipeline latency were 57.07 and 94.87\,ms. The test used decoded images. Camera-to-alert latency and sustained edge FPS remain unmeasured. &
+Pending edge test.\\[4pt]
+\hline
+Resource use &
+Mac peak process RSS was 364.33\,MiB, including the decoded images. Edge memory, sustained power, and temperature remain unmeasured. &
+Pending edge test.\\
+\hline
+\end{longtable}
+}
+
+\textbf{Overall decision.}
+Keep FP32 ONNX Runtime as the software reference. Final edge acceptance is
+pending. Resolve the conversion exception, review missed detections, and
+approve the limits before evaluating TensorRT on the Orin Nano Super.
+% Evidence: docs/benchmarks/2026-12-02_yolo11n_dec01/RESULTS.md and DEPLOYMENT.md.
+
+\clearpage
+\subsection{Selecting the Final Configuration}
+Figure~\ref{fig:runtime-selection} shows the decision procedure. Each
+candidate is a complete device/runtime/precision combination. Failed
+checks lead to revision and retesting rather than automatic selection of a
+smaller format. The blue box marks the current acceptance work; the Mac
+baseline is available, while the downstream edge tests remain pending.
+
+\begin{figure}[H]
+\centering
+\begin{tikzpicture}[
+ font=\footnotesize, node distance=3mm,
+ stagebox/.style={draw, rounded corners=2pt, align=center, text width=6.3cm,
+              inner sep=3pt},
+ gate/.style={draw, diamond, aspect=3.0, align=center, text width=3.1cm,
+              inner sep=1pt},
+ repair/.style={draw, align=center, text width=2.2cm, inner sep=4pt},
+ link/.style={-{Stealth[length=2mm]}, thick}]
+\node[stagebox, draw=blue!65!black, fill=blue!8] (criteria)
+ {\textbf{Set reference and agree acceptance limits}\\
+ FP32 Mac baseline available; parity and quality review pending};
+\node[stagebox, below=of criteria] (choose)
+ {Choose compatible device / runtime / precision\\
+ First board comparison: TensorRT FP32 vs FP16};
+\node[stagebox, below=of choose] (build)
+ {Build candidate; calibrate if required};
+\node[gate, below=of build] (valid) {Loads and produces valid outputs?};
+\node[repair, right=7mm of valid] (fix) {Fix export or software compatibility};
+\node[gate, below=5mm of valid] (quality) {Agreement and quality limits met?};
+\node[repair, right=7mm of quality] (revise)
+ {Review labels / model; revise precision or calibration};
+\node[stagebox, below=5mm of quality] (bench)
+ {Measure on board: FPS, P95 camera-to-alert,\\memory, power, and temperature};
+\node[gate, below=of bench] (limits) {All deployment limits met?};
+\node[repair, right=7mm of limits] (other)
+ {Try another supported configuration};
+\node[stagebox, below=5mm of limits] (final)
+ {Select configuration and record evidence\\Keep original checkpoint and fallback};
+\draw[link] (criteria) -- (choose);
+\draw[link] (choose) -- (build);
+\draw[link] (build) -- (valid);
+\draw[link] (valid) -- node[left]{Yes} (quality);
+\draw[link] (valid) -- node[above]{No} (fix);
+\draw[link] (fix.north) |- (build.east);
+\draw[link] (quality) -- node[left]{Yes} (bench);
+\draw[link] (quality) -- node[above]{No} (revise);
+\draw[link] (revise.east) -- ++(5mm,0) |- (choose.east);
+\draw[link] (bench) -- (limits);
+\draw[link] (limits) -- node[left]{Yes} (final);
+\draw[link] (limits) -- node[above]{No} (other);
+\draw[link] (other.east) -- ++(10mm,0) |- (choose.north east);
+\end{tikzpicture}
+\caption{Configuration selection.}
+\label{fig:runtime-selection}
+\end{figure}
+A new checkpoint requires a new reference comparison. Keep revised
+thresholds and postprocessing fixed before retesting. Confirm the final choice
+on audited held-out data and representative camera conditions.
+
+\subsection{Mathematical Foundations}
+\paragraph{Graph optimization and layer fusion.}
+Graph optimization can eliminate redundant operations, precompute constant
+expressions, and fuse compatible layers. For example, consider a convolution
+followed by batch normalization in inference mode:
+\begin{equation}
+ u_c = W_c * x + b_c, \qquad
+ y_c = \gamma_c\frac{u_c-\mu_c}{\sqrt{\sigma_c^2+\epsilon}}+\beta_c.
+\end{equation}
+Here $c$ indexes output channels, $*$ denotes convolution, $W_c$ and $b_c$
+are its weights and bias, and $\mu_c$, $\sigma_c^2$, $\gamma_c$, and $\beta_c$
+are the fixed batch-normalization running mean, running variance, scale,
+and offset. The positive constant $\epsilon$ provides numerical stability.
+Substitution gives an equivalent fused convolution:
+\begin{equation}
+ W'_c = \frac{\gamma_c}{\sqrt{\sigma_c^2+\epsilon}}W_c, \qquad
+ b'_c = \frac{\gamma_c(b_c-\mu_c)}{\sqrt{\sigma_c^2+\epsilon}}+\beta_c,
+\end{equation}
+\begin{equation}
+ y_c = W'_c * x + b'_c.
+\end{equation}
+These expressions assume fixed statistics in inference mode. They are
+equivalent in exact arithmetic; rounding can cause small differences. This derivation
+follows the \href{https://docs.pytorch.org/tutorials/intermediate/torch_compile_conv_bn_fuser.html}{PyTorch fusion tutorial}.
+The \href{https://onnxruntime.ai/docs/performance/model-optimizations/graph-optimizations.html}{ONNX Runtime graph optimization documentation}
+also lists Conv--BatchNorm fusion and constant folding. This example explains
+the mechanism; it is not a claim that a particular fusion was applied or
+individually benchmarked in the exported project model.
+
+\paragraph{Post-training integer quantization.}
+Uniform affine quantization maps a real-valued tensor element $x$ to an
+integer $q$, then approximates it through dequantization:
+\begin{equation}
+ q = \mathrm{clip}\left(\mathrm{round}(x/s)+z,
+ q_{\min},q_{\max}\right), \qquad \widehat{x}=s(q-z).
+\end{equation}
+Here $s>0$ is the scale, $z$ is the integer zero point, and
+$[q_{\min},q_{\max}]$ is the integer range, for example $[-128,127]$ for
+signed INT8. The clipping operation limits its input to that range. For an
+affine min--max calibration interval $[x_{\min},x_{\max}]$ containing zero,
+with $x_{\max}>x_{\min}$, one parameter choice is
+\begin{equation}
+ s=\frac{x_{\max}-x_{\min}}{q_{\max}-q_{\min}}, \qquad
+ z=\mathrm{clip}\left(
+ \mathrm{round}(q_{\min}-x_{\min}/s),q_{\min},q_{\max}\right).
+\end{equation}
+Static post-training quantization estimates activation ranges from
+representative calibration data. Symmetric quantization and other
+calibration methods can choose different parameters. These definitions
+follow the \href{https://onnxruntime.ai/docs/performance/model-optimizations/quantization.html}{ONNX Runtime quantization guide}.
+They provide general background for an INT8 deployment option; a Hailo HEF
+requires its own supported conversion and calibration workflow.
+
+\paragraph{Reduced precision and ideal weight storage.}
+FP16 conversion rounds values to a floating-point format. It does not use
+the integer mapping above. For $N$ weights stored uniformly at $b$
+bits per weight, the ideal weight payload is
+\begin{equation}
+ M_b=\frac{Nb}{8}\ \mathrm{bytes}, \qquad
+ \frac{M_{16}}{M_{32}}=\frac{1}{2}, \qquad
+ \frac{M_{8}}{M_{32}}=\frac{1}{4}.
+\end{equation}
+These are storage ratios derived from bit widths, not measured model-file,
+process-memory, or latency ratios. Metadata, quantization parameters,
+activations, runtime workspace, and mixed-precision layers add overhead.
+The \href{https://onnxruntime.ai/docs/performance/model-optimizations/float16.html}{ONNX Runtime float16 and mixed-precision documentation}
+provides the conversion background. NVIDIA's
+\href{https://docs.nvidia.com/deeplearning/tensorrt/10.x.x/inference-library/accuracy-considerations.html}{TensorRT 10.x accuracy considerations}
+describes reduced-precision numerical risks. Actual gains depend on the
+hardware, supported operators, and selected execution kernels.

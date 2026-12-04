@@ -1,0 +1,47 @@
+
+[2026-12-04T00:23:35+07:00] Reorganize section 2.6 around selected hardware and backup readiness
+Request: Start with selected device, reasons, reusable work, then disadvantages and proposed fixes, followed by backups and switching prerequisites.
+Actions: Replaced the previous hardware-options figure in PPE_Phase1_Draft/chapters/02/section_06.tex with a selection-first narrative and subsections on rationale/reuse, constraints/mitigations, and backup switching requirements. Preserved Orin Nano Super as the selected development target, distinguished dated arrival status and unmeasured board results, and linked reusable checkpoint/export, prediction evidence and benchmark procedure. Added a breakable constraints/mitigation table; detailed Pi 5 CPU, Pi 5 plus AI HAT+ and borrow-only Nano prerequisites, artifact/runtime changes, and common acceptance checks. Added longtable in main.tex; refreshed main.pdf. Checked official NVIDIA user guide/FAQ, Raspberry Pi AI HAT documentation and ORT installation reference.
+Validation: Final pdflatex passes succeeded with no undefined-reference or overfull warnings; git diff --check passed. Rendered and visually inspected section 2.6, including multi-page table headers and backup text. No procurement, board tests, Prism edits, commit or push.
+
+[2026-12-04T00:43:29+07:00] Focus hardware section on advantages, limitations and backup comparison
+Request: Remove provenance/history from 2.6.1 and list device/project benefits only; make 2.6.2 device limitations based on performance/requirements without price; add hardware/software/input/output diagram; make 2.6.3 concise backup reasons and switching requirements table.
+Actions: Rewrote chapters/02/section_06.tex with camera-to-Jetson-to-monitor target diagram, software placement, ONNX build input/TensorRT engine runtime inputs and result outputs. Correctly routed camera input through the edge detector before monitor output. Added separate device and project advantages lists with no work history/future actions; replaced constraints with performance/requirement limitations; converted backups to three-column device/reason/switch-requirements table. Removed remaining freeze wording in section_07.tex while retaining comparison criteria. Refreshed main.pdf.
+Validation: Final pdflatex passes succeeded with no undefined-reference or overfull warnings; git diff --check passed. Confirmed no freeze/frozen/freezing terms remain in draft TeX sources. Rendered and visually inspected hardware diagram, pros/limitations and backup table, correcting overlapping arrow labels. No device execution, Prism edits, commit or push.
+
+[2026-12-04T00:48:11+07:00] Widen the Phase 1 draft text area
+Request: Increase text width for easier reading.
+Actions: Set the A4 draft text width to 166 mm with 22 mm side margins in PPE_Phase1_Draft/main.tex and refreshed main.pdf.
+Validation: latexmk build completed with no overfull boxes or undefined references. Reviewed rendered page thumbnails across the 29-page draft and sections 2.6 and 2.7 layouts. git diff --check passed.
+
+[2026-12-04T01:22:52+07:00] Add report abbreviations and references and simplify hardware presentation
+Request: Define NMS, add front abbreviations and end references, simplify the diagram with external settings and labeled signal arrows, describe module roles below, and list backup changes as bullets.
+Actions: Added abbreviations.tex and references.tex to the Phase 1 draft and included them in main.tex. Consolidated 22 linked sources, including official NMS and Orin documentation. Updated section 2.6 camera, Jetson, monitor, external model/settings and module descriptions, and made the backup switching column a list. Refreshed main.pdf.
+Validation: latexmk passed with no overfull boxes or undefined references. Rendered and inspected revised diagram, abbreviations, backup table and references. git diff --check passed.
+
+[2026-12-04T01:57:48+07:00] Add NMS appendix and clarify model preparation and test setup
+Request: Put NMS in an appendix, divide backup rows by device, list produced files, diagram preparation, and identify the current device before evaluation.
+Actions: Added Appendix A with class-aware NMS steps and a worked example. Added backup row dividers in 2.6.3. Replaced the file paragraph with a list and illustrated preparation in 2.7.1. Identified the measured Apple M1 MacBook Air CPU setup in 2.7.4 and 7.1, verified against the December 2 benchmark record. Refreshed main.pdf.
+Validation: latexmk completed without overfull boxes or undefined references. Rendered and visually checked affected pages. git diff --check passed.
+
+[2026-12-04T13:08:35+07:00] Attempt to verify Prism sections 2.6 and 2.7
+Request: Inspect and fix formatting in the active Prism copy.
+Actions: Checked connected document sessions, browser discovery, native app fallback, local files and the last successful LaTeX build log.
+Result: No connected document session. Browser access host and native computer-use pipe were unavailable. No current Prism export was found in Downloads. Local build log shows a successful 32-page build without overfull boxes or undefined references. Live project formatting and edits remain unverified. No draft source edits.
+
+[2026-12-04T14:00:30+07:00] Clarify inference model files in section 2.7.1
+Request: Rework the model file list and explain what each format contains and does.
+Actions: Updated PPE_Phase1_Draft/chapters/02/section_07.tex with checkpoint, exported graph, TensorRT engine, and Hailo executable roles. Distinguished files available in the project from planned device artifacts and model files from camera inputs. Checked the deployment handoff and official format documentation. Refreshed the local PDF.
+Validation: latexmk passed without undefined references or overfull boxes. Rendered and reviewed the revised section. Prism was not edited.
+
+[2026-12-04T14:04:16+07:00] Document evidence for the inference selection method
+Request: Explain the evidence behind the comparison and selection procedure in 2.7.4.
+Actions: Updated section_07.tex with MLCommons and NVIDIA benchmarking references, the compatibility, quality, and deployment sequence, and project examples from the paired prediction run and Mac CPU baseline. Added both citations to references.tex and rebuilt main.pdf.
+Validation: Checked figures against the December 2 benchmark record, compiled with latexmk without undefined references or overfull boxes, and inspected the rendered methodology and bibliography. git diff --check passed. No live Prism edits.
+
+[2026-12-04T14:52:48+07:00] Align acceptance criteria and evidence in sections 2.7.4 and 2.7.5
+Request: Use academic titles, explain final standards briefly, and compare each standard with current evidence and a verdict.
+Actions: Renamed both subsections and added six matching criteria in the decision list and assessment table. Moved benchmark figures into the evidence column and shortened the overall decision. Distinguished Mac software and provisional checks from pending final acceptance. Refreshed the local PDF.
+Validation: latexmk passed without undefined references or overfull boxes. Inspected rendered criteria and verdict table. git diff --check passed. No Prism edits.
+
+[2026-12-04T14:54:16.256974+07:00] Misael - file manager: Reviewed Phase 1 LaTeX, Week 10 update, December 2 benchmark summaries and tools for publication on khue. Updated the docs index, documented where raw artifacts remain, fixed the video README command and linked the replacement checkpoint evaluation. Excluded LaTeX scratch files, raw prediction streams and model binaries. Both report builds passed (33 and 3 pages), 16 repository tests passed with 3 optional skips, and 7 evaluator tests passed in the recorded environment. Parsed Phase 1 scripts and JSON and passed staged whitespace checks. Fetched origin/main through 98d725f; dashboard changes were left in main.

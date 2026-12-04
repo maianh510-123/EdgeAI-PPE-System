@@ -1,0 +1,28 @@
+\section{Target Hardware Configuration}
+The selected Phase~2 target is the NVIDIA Jetson Orin Nano Super Developer
+Kit (8\,GB). The planned NVIDIA GPU and TensorRT path supports the project's
+intended FP32 and FP16 engine comparison. Table~\ref{tab:hardware-shortlist}
+summarizes the shortlisted configurations and their estimated bench costs.
+The estimates are based on Vietnamese listings checked on 1 December 2026 and
+exclude a shared USB camera and delivery.
+
+\begin{table}[htbp]
+\centering
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}p{0.34\linewidth}p{0.44\linewidth}r@{}}
+\hline
+Configuration & Status and inference path & VND million\\
+\hline
+Orin Nano Super, 8 GB & Selected. TensorRT plan with 250 GB NVMe storage. & 20.520\\
+Pi 5, 8 GB & Proposed CPU backup. Reuse FP32 ONNX with ONNX Runtime. & 6.885\\
+Pi 5 + AI HAT+ 13 TOPS & Proposed accelerated backup. Compile and evaluate a Hailo INT8 HEF. & 9.477\\
+\hline
+\end{tabular}
+\caption{Estimated bench setup costs for the three shortlisted devices.}
+\label{tab:hardware-shortlist}
+\end{table}
+
+The original Jetson Nano remains a borrow-only legacy option. Its JetPack 4
+and TensorRT parser compatibility would need checking.
+\href{https://docs.google.com/spreadsheets/d/1ks5WaHKA6TLGfHuNN7LqwDbEHFGMwAHrD81HTzTIQ58/edit?gid=0}{Price and compatibility evidence}
